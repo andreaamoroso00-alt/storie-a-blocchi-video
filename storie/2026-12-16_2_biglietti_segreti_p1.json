@@ -1,0 +1,166 @@
+{
+ "titolo": "I biglietti segreti (Parte 1)",
+ "umore": "amore",
+ "gancio": "Qualcuno mi lascia biglietti segreti…",
+ "personaggi": {
+  "marco": {
+   "maglia": "#e67e22",
+   "pantaloni": "#34495e",
+   "capelli": "#5a3a1a"
+  },
+  "sara": {
+   "maglia": "#f06292",
+   "pantaloni": "#6d4c41",
+   "capelli": "#111111"
+  },
+  "elisa": {
+   "maglia": "#4db6ac",
+   "pantaloni": "#37474f",
+   "capelli": "#d4a017"
+  }
+ },
+ "scene": [
+  {
+   "sfondo": "parco_giorno",
+   "durata": 4.5,
+   "attori": [
+    {
+     "chi": "marco",
+     "x": 0.2,
+     "x_fine": 0.5,
+     "azione": "walk",
+     "faccia": "neutral"
+    }
+   ],
+   "testo": "Da una settimana trovo un biglietto nella mia bici."
+  },
+  {
+   "sfondo": "parco_giorno",
+   "durata": 4.5,
+   "attori": [
+    {
+     "chi": "marco",
+     "x": 0.5,
+     "azione": "idle",
+     "faccia": "love"
+    }
+   ],
+   "chat": [
+    [
+     "???",
+     "hai un sorriso stupendo",
+     "#ff6fa0"
+    ]
+   ],
+   "testo": "Nessun nome. Solo un cuoricino rosa.",
+   "effetti": [
+    "cuori"
+   ]
+  },
+  {
+   "sfondo": "parco_giorno",
+   "durata": 4.5,
+   "attori": [
+    {
+     "chi": "marco",
+     "x": 0.35,
+     "azione": "idle",
+     "faccia": "smile"
+    },
+    {
+     "chi": "sara",
+     "x": 0.72,
+     "azione": "wave",
+     "faccia": "smile",
+     "verso": -1
+    }
+   ],
+   "testo": "Sara, la mia vicina di banco, usa una penna rosa…"
+  },
+  {
+   "sfondo": "parco_giorno",
+   "durata": 4.5,
+   "attori": [
+    {
+     "chi": "elisa",
+     "x": 0.25,
+     "azione": "idle",
+     "faccia": "smile"
+    },
+    {
+     "chi": "marco",
+     "x": 0.6,
+     "azione": "idle",
+     "faccia": "neutral",
+     "verso": -1
+    }
+   ],
+   "testo": "Ma anche Elisa, la mia migliore amica, ne ha una."
+  },
+  {
+   "sfondo": "tramonto",
+   "durata": 5,
+   "attori": [
+    {
+     "chi": "marco",
+     "x": 0.2,
+     "x_fine": 0.33,
+     "azione": "walk",
+     "faccia": "love"
+    }
+   ],
+   "chat": [
+    [
+     "???",
+     "domani, tramonto, panchina",
+     "#ff6fa0"
+    ]
+   ],
+   "testo": "L'ultimo biglietto era un appuntamento.",
+   "effetti": [
+    "cuori"
+   ]
+  },
+  {
+   "sfondo": "tramonto",
+   "durata": 5,
+   "attori": [
+    {
+     "chi": "marco",
+     "x": 0.4,
+     "azione": "idle",
+     "faccia": "shock"
+    },
+    {
+     "chi": "sara",
+     "x": 0.15,
+     "azione": "idle",
+     "faccia": "smile",
+     "appare": 0.15
+    },
+    {
+     "chi": "elisa",
+     "x": 0.84,
+     "azione": "idle",
+     "faccia": "smile",
+     "verso": -1,
+     "appare": 0.45
+    }
+   ],
+   "testo": "Sono arrivato. E c'erano tutte e due.",
+   "effetti": [
+    "zoom"
+   ]
+  },
+  {
+   "sfondo": "tramonto",
+   "durata": 3.5,
+   "effetti": [
+    "buio"
+   ],
+   "testo": "Chi è stato? Iscriviti per la parte 2!",
+   "testo_y": 960,
+   "testo_colore": "#ffd23f"
+  }
+ ]
+}

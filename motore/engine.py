@@ -138,6 +138,23 @@ def _(c):
     sky(c, '#ff7a59', '#ffd38a'); sun(c, W/2, 1000, 120); baseplate(c, '#3e7d3a')
     tree(c, 130); tree(c, 950)
 
+@bg('spiaggia')
+def _(c):
+    # cielo arancio del tardo pomeriggio, mare a blocchi e sabbia
+    sky(c, '#ff9a5a', '#ffe0a8'); sun(c, 800, 620, 95)
+    sea_top = 900
+    c.set_source_rgb(*rgb('#1f6fb2')); c.rectangle(0, sea_top, W, GROUND_Y - sea_top); c.fill()
+    for row, y in enumerate(range(sea_top + 30, GROUND_Y, 70)):
+        for x in range(20 + (row % 2) * 60, W, 140):
+            c.set_source_rgba(1, 1, 1, 0.22); c.rectangle(x, y, 70, 10); c.fill()
+    c.set_source_rgba(1, 0.85, 0.5, 0.35); c.rectangle(740, sea_top, 120, GROUND_Y - sea_top); c.fill()
+    # isoletta lontana all'orizzonte
+    box(c, 230, sea_top - 40, 180, 50, (0.85, 0.75, 0.45), 6, shade=False)
+    box(c, 290, sea_top - 120, 26, 85, (0.45, 0.28, 0.15), 3, shade=False)
+    box(c, 245, sea_top - 160, 115, 55, (0.2, 0.55, 0.25), 8, shade=False)
+    baseplate(c, '#e8c77a')
+    box(c, 60, GROUND_Y - 70, 120, 70, (0.55, 0.55, 0.6), 8)  # scoglio
+
 # ---------------- personaggi ----------------
 def avatar(c, x, scale, shirt, pants, t, action='idle', face='smile', facing=1, alpha=1.0, skin=SKIN, hair=None):
     s = scale

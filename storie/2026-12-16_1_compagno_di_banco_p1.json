@@ -1,0 +1,180 @@
+{
+ "titolo": "Il compagno di banco (Parte 1)",
+ "umore": "horror",
+ "hud": "Classe 2B",
+ "gancio": "Solo io vedo il mio compagno di banco…",
+ "personaggi": {
+  "giulia": {
+   "maglia": "#8e44ad",
+   "pantaloni": "#2d2d44",
+   "capelli": "#1a1a1a"
+  },
+  "teo": {
+   "maglia": "#9a9a8a",
+   "pantaloni": "#5b4632",
+   "capelli": "#c9a227",
+   "pelle": "#e9e2c4"
+  },
+  "prof": {
+   "maglia": "#2e7d32",
+   "pantaloni": "#333333",
+   "capelli": "#8a8a8a"
+  }
+ },
+ "scene": [
+  {
+   "sfondo": "scuola",
+   "durata": 4.5,
+   "attori": [
+    {
+     "chi": "giulia",
+     "x": 0.15,
+     "x_fine": 0.35,
+     "azione": "walk",
+     "faccia": "smile"
+    },
+    {
+     "chi": "teo",
+     "x": 0.72,
+     "azione": "idle",
+     "faccia": "smile"
+    }
+   ],
+   "testo": "Oggi in classe è arrivato un ragazzo nuovo: Teo."
+  },
+  {
+   "sfondo": "scuola",
+   "durata": 4.5,
+   "attori": [
+    {
+     "chi": "giulia",
+     "x": 0.35,
+     "azione": "idle",
+     "faccia": "smile"
+    },
+    {
+     "chi": "teo",
+     "x": 0.65,
+     "azione": "wave",
+     "faccia": "smile",
+     "verso": -1
+    }
+   ],
+   "chat": [
+    [
+     "Teo",
+     "ciao! ti aspettavo da tanto",
+     "#c9a227"
+    ]
+   ],
+   "testo": "Gentilissimo. Solo un po' troppo pallido."
+  },
+  {
+   "sfondo": "scuola",
+   "durata": 4.5,
+   "attori": [
+    {
+     "chi": "prof",
+     "x": 0.5,
+     "azione": "idle",
+     "faccia": "neutral"
+    },
+    {
+     "chi": "giulia",
+     "x": 0.2,
+     "azione": "idle",
+     "faccia": "neutral"
+    },
+    {
+     "chi": "teo",
+     "x": 0.82,
+     "azione": "idle",
+     "faccia": "smile"
+    }
+   ],
+   "testo": "La prof ha fatto l'appello. Il nome di Teo non c'era."
+  },
+  {
+   "sfondo": "scuola",
+   "durata": 4.5,
+   "attori": [
+    {
+     "chi": "prof",
+     "x": 0.5,
+     "azione": "idle",
+     "faccia": "shock"
+    },
+    {
+     "chi": "giulia",
+     "x": 0.2,
+     "azione": "idle",
+     "faccia": "shock"
+    }
+   ],
+   "testo": "\"Prof, e Teo?\" Lei mi ha guardata: \"Quale Teo?\"",
+   "effetti": [
+    "zoom"
+   ]
+  },
+  {
+   "sfondo": "scuola",
+   "durata": 5,
+   "attori": [
+    {
+     "chi": "giulia",
+     "x": 0.3,
+     "azione": "scared",
+     "faccia": "shock"
+    },
+    {
+     "chi": "teo",
+     "x": 0.7,
+     "azione": "idle",
+     "faccia": "neutral",
+     "appare": 0.3
+    }
+   ],
+   "testo": "Nella foto di classe del 1996… c'era lui. Identico.",
+   "effetti": [
+    "buio",
+    "zoom"
+   ]
+  },
+  {
+   "sfondo": "scuola",
+   "durata": 4.5,
+   "attori": [
+    {
+     "chi": "teo",
+     "x": 0.5,
+     "scala": 1.4,
+     "azione": "idle",
+     "faccia": "glow"
+    }
+   ],
+   "chat": [
+    [
+     "Teo",
+     "finalmente qualcuno mi vede",
+     "#ff4444"
+    ]
+   ],
+   "testo": "Poi, alle mie spalle, ha sussurrato il mio nome.",
+   "effetti": [
+    "buio",
+    "tremore",
+    "flash_rosso"
+   ]
+  },
+  {
+   "sfondo": "scuola",
+   "durata": 3.5,
+   "effetti": [
+    "buio"
+   ],
+   "testo": "Continua…? Iscriviti per la parte 2!",
+   "testo_y": 960,
+   "testo_colore": "#ffd23f"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+  "titolo": "L'isola del tramonto (Parte 1)",
+  "umore": "avventura",
+  "gancio": "Quest'isola appare solo al tramonto…",
+  "personaggi": {
+    "nico": {"maglia": "#43a047", "pantaloni": "#1b2a49", "capelli": "#222222"},
+    "bea": {"maglia": "#fdd835", "pantaloni": "#c62828", "capelli": "#8d4b2a"}
+  },
+  "scene": [
+    {"sfondo": "interno_buio", "durata": 4.5,
+     "attori": [{"chi": "nico", "x": 0.15, "x_fine": 0.4, "azione": "walk", "faccia": "smile"},
+                {"chi": "bea", "x": 0.72, "azione": "idle", "faccia": "smile", "verso": -1}],
+     "testo": "Nella soffitta del nonno io e Bea abbiamo trovato una mappa."},
+    {"sfondo": "interno_buio", "durata": 4.5,
+     "attori": [{"chi": "nico", "x": 0.4, "azione": "idle", "faccia": "shock"},
+                {"chi": "bea", "x": 0.68, "azione": "idle", "faccia": "shock", "verso": -1}],
+     "chat": [["Mappa", "cercami dove muore il sole", "#ffb347"]],
+     "testo": "Sopra c'era un'isola che non esiste su nessuna cartina.", "effetti": ["zoom"]},
+    {"sfondo": "spiaggia", "durata": 4.5,
+     "attori": [{"chi": "nico", "x": 0.15, "x_fine": 0.45, "azione": "run", "faccia": "smile"},
+                {"chi": "bea", "x": 0.35, "x_fine": 0.7, "azione": "run", "faccia": "smile"}],
+     "testo": "Siamo corsi in spiaggia al tramonto. Ed eccola!"},
+    {"sfondo": "spiaggia", "durata": 4.5,
+     "attori": [{"chi": "nico", "x": 0.45, "azione": "jump", "faccia": "smile"},
+                {"chi": "bea", "x": 0.7, "azione": "wave", "faccia": "smile"}],
+     "testo": "Sull'isola si è accesa una luce. Ci faceva segnali."},
+    {"sfondo": "spiaggia", "durata": 4.5,
+     "attori": [{"chi": "nico", "x": 0.5, "azione": "idle", "faccia": "neutral"},
+                {"chi": "bea", "x": 0.75, "azione": "idle", "faccia": "neutral", "verso": -1}],
+     "testo": "Sulla sabbia, impronte quadrate andavano dritte nel mare."},
+    {"sfondo": "spiaggia", "durata": 4.5,
+     "attori": [{"chi": "nico", "x": 0.4, "azione": "idle", "faccia": "shock"},
+                {"chi": "bea", "x": 0.65, "azione": "idle", "faccia": "shock", "verso": -1}],
+     "testo": "Poi un'onda ci ha portato una bottiglia con un biglietto.", "effetti": ["zoom"]},
+    {"sfondo": "spiaggia", "durata": 5,
+     "attori": [{"chi": "nico", "x": 0.4, "azione": "scared", "faccia": "shock"},
+                {"chi": "bea", "x": 0.65, "azione": "scared", "faccia": "shock", "verso": -1}],
+     "testo": "Era scritto con la MIA calligrafia. E la data era di domani.", "effetti": ["tremore"]},
+    {"sfondo": "spiaggia", "durata": 3.5, "effetti": ["buio"],
+     "testo": "Continua…? Iscriviti per la parte 2!", "testo_y": 960, "testo_colore": "#ffd23f"}
+  ]
+}
