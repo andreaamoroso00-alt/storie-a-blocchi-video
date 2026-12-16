@@ -1,0 +1,385 @@
+"""Motore Shorts a blocchi: da una storia JSON a un MP4 verticale 1080x1920 con musica generata.
+Uso: python3 engine.py storia.json output.mp4
+"""
+import json, math, random, subprocess, sys, wave
+import numpy as np
+import cairocffi as cairo
+
+W, H, FPS = 1080, 1920, 30
+FONT = "DejaVu Sans"
+GROUND_Y = 1380
+
+SKIN = (1.0, 0.82, 0.25)
+
+def rgb(h):
+    h = h.lstrip('#')
+    return tuple(int(h[i:i+2], 16) / 255 for i in (0, 2, 4))
+
+def rrect(c, x, y, w, h, r):
+    c.new_sub_path()
+    c.arc(x + w - r, y + r, r, -math.pi/2, 0)
+    c.arc(x + w - r, y + h - r, r, 0, math.pi/2)
+    c.arc(x + r, y + h - r, r, math.pi/2, math.pi)
+    c.arc(x + r, y + r, r, math.pi, 1.5*math.pi)
+    c.close_path()
+
+def box(c, x, y, w, h, col, r=8, shade=True):
+    rrect(c, x, y, w, h, r)
+    c.set_source_rgb(*col); c.fill_preserve()
+    c.set_source_rgba(0, 0, 0, 0.35); c.set_line_width(4); c.stroke()
+    if shade:
+        rrect(c, x + w*0.62, y + 4, w*0.38 - 4, h - 8, max(2, r-4))
+        c.set_source_rgba(0, 0, 0, 0.12); c.fill()
+
+# ---------------- sfondi ----------------
+def sky(c, top, bottom, stars=False, seed=1):
+    g = cairo.LinearGradient(0, 0, 0, GROUND_Y)
+    g.add_color_stop_rgb(0, *rgb(top)); g.add_color_stop_rgb(1, *rgb(bottom))
+    c.set_source(g); c.rectangle(0, 0, W, GROUND_Y); c.fill()
+    if stars:
+        rnd = random.Random(seed)
+        for _ in range(90):
+            c.set_source_rgba(1, 1, 1, rnd.uniform(0.3, 0.9))
+            s = rnd.choice([4, 6, 8])
+            c.rectangle(rnd.uniform(0, W), rnd.uniform(0, GROUND_Y*0.7), s, s); c.fill()
+
+def baseplate(c, col):
+    base = rgb(col)
+    c.set_source_rgb(*base); c.rectangle(0, GROUND_Y, W, H - GROUND_Y); c.fill()
+    c.set_source_rgba(1, 1, 1, 0.10); c.rectangle(0, GROUND_Y, W, 10); c.fill()
+    for row, y in enumerate(range(GROUND_Y + 50, H, 90)):
+        for x in range(30 + (row % 2) * 45, W, 90):
+            c.arc(x, y, 18, 0, 2*math.pi)
+            c.set_source_rgba(0, 0, 0, 0.18); c.fill()
+            c.arc(x - 3, y - 3, 15, 0, 2*math.pi)
+            c.set_source_rgba(1, 1, 1, 0.10); c.fill()
+
+def moon(c, x, y, r=90):
+    c.set_source_rgba(1, 1, 0.9, 0.15); c.rectangle(x - r*1.5, y - r*1.5, r*3, r*3); c.fill()
+    box(c, x - r, y - r, 2*r, 2*r, (0.95, 0.95, 0.85), 14, shade=False)
+
+def sun(c, x, y, r=90):
+    c.set_source_rgba(1, 0.9, 0.3, 0.25); c.rectangle(x - r*1.5, y - r*1.5, r*3, r*3); c.fill()
+    box(c, x - r, y - r, 2*r, 2*r, (1, 0.85, 0.2), 14, shade=False)
+
+def tree(c, x, night=False):
+    k = 0.55 if night else 1
+    box(c, x - 25, GROUND_Y - 220, 50, 220, (0.45*k, 0.28*k, 0.15*k), 4)
+    box(c, x - 110, GROUND_Y - 420, 220, 220, (0.2*k, 0.55*k, 0.2*k), 10)
+
+def house(c, x, w=560, h=440, col='#8a4b2a', lit=True, night=True):
+    y = GROUND_Y - h
+    box(c, x, y, w, h, rgb(col), 6)
+    # tetto a gradini
+    for i in range(5):
+        box(c, x - 30 + i*40, y - 60 - i*60 + 60, w + 60 - i*80, 62, (0.35, 0.12, 0.1), 4, shade=False)
+    box(c, x + w/2 - 60, GROUND_Y - 220, 120, 220, (0.25, 0.15, 0.08), 4)
+    win = (1, 0.85, 0.4) if lit else (0.1, 0.12, 0.18)
+    for wx in (x + 50, x + w - 170):
+        box(c, wx, y + 80, 120, 110, win, 4, shade=False)
+
+def interior(c, wall='#3b3350', floor='#5a3d26', lamp=True):
+    c.set_source_rgb(*rgb(wall)); c.rectangle(0, 0, W, GROUND_Y); c.fill()
+    for y in range(0, GROUND_Y, 160):
+        c.set_source_rgba(0, 0, 0, 0.12); c.rectangle(0, y, W, 6); c.fill()
+    c.set_source_rgb(*rgb(floor)); c.rectangle(0, GROUND_Y, W, H - GROUND_Y); c.fill()
+    for x in range(0, W, 180):
+        c.set_source_rgba(0, 0, 0, 0.2); c.rectangle(x, GROUND_Y, 6, H - GROUND_Y); c.fill()
+    box(c, 140, 380, 260, 300, (0.08, 0.1, 0.2), 6, shade=False)  # finestra
+    c.set_source_rgba(0.5, 0.6, 1, 0.5); c.rectangle(268, 380, 6, 300); c.fill()
+    box(c, 700, GROUND_Y - 520, 200, 520, (0.28, 0.17, 0.08), 6)  # porta/armadio
+    if lamp:
+        c.set_source_rgba(0.1, 0.1, 0.1, 1); c.rectangle(W/2 - 3, 0, 6, 200); c.fill()
+        box(c, W/2 - 50, 200, 100, 60, (1, 0.9, 0.5), 10, shade=False)
+
+def classroom(c):
+    interior(c, wall='#cfe3d4', floor='#b98a5a', lamp=False)
+    box(c, 140, 300, 800, 380, (0.12, 0.3, 0.2), 8, shade=False)  # lavagna
+    c.set_source_rgba(1, 1, 1, 0.8); c.set_line_width(6)
+    c.move_to(200, 400); c.line_to(420, 400); c.move_to(200, 470); c.line_to(560, 470); c.stroke()
+    for x in (120, 620):
+        box(c, x, GROUND_Y - 200, 340, 40, (0.6, 0.4, 0.2), 4)
+        box(c, x + 20, GROUND_Y - 160, 30, 160, (0.4, 0.4, 0.45), 3)
+        box(c, x + 290, GROUND_Y - 160, 30, 160, (0.4, 0.4, 0.45), 3)
+
+BACKGROUNDS = {}
+def bg(name):
+    def deco(f):
+        BACKGROUNDS[name] = f; return f
+    return deco
+
+@bg('notte_baseplate')
+def _(c):
+    sky(c, '#05060f', '#1c2340', stars=True); moon(c, 820, 720); baseplate(c, '#2f4a2f')
+    tree(c, 150, night=True); tree(c, 960, night=True)
+
+@bg('casa_notte')
+def _(c):
+    sky(c, '#05060f', '#1c2340', stars=True, seed=3); moon(c, 180, 300, 70); baseplate(c, '#2f4a2f')
+    house(c, 260, lit=True); tree(c, 110, night=True)
+
+@bg('interno_buio')
+def _(c):
+    interior(c)
+
+@bg('parco_giorno')
+def _(c):
+    sky(c, '#5ab4ff', '#cdeaff'); sun(c, 860, 300); baseplate(c, '#4caf50')
+    tree(c, 160); tree(c, 900)
+    for cx in (300, 640):
+        box(c, cx, 420 + (cx % 7)*10, 220, 70, (1, 1, 1), 30, shade=False)
+
+@bg('scuola')
+def _(c):
+    classroom(c)
+
+@bg('tramonto')
+def _(c):
+    sky(c, '#ff7a59', '#ffd38a'); sun(c, W/2, 1000, 120); baseplate(c, '#3e7d3a')
+    tree(c, 130); tree(c, 950)
+
+# ---------------- personaggi ----------------
+def avatar(c, x, scale, shirt, pants, t, action='idle', face='smile', facing=1, alpha=1.0, skin=SKIN, hair=None):
+    s = scale
+    bob = 0
+    swing = 0
+    if action == 'walk':
+        swing = math.sin(t * 10) * 0.5; bob = abs(math.sin(t * 10)) * 8
+    elif action == 'run':
+        swing = math.sin(t * 16) * 0.8; bob = abs(math.sin(t * 16)) * 14
+    elif action == 'scared':
+        x += math.sin(t * 60) * 4
+    elif action == 'jump':
+        bob = abs(math.sin(t * 5)) * 120
+    elif action == 'wave':
+        pass
+    c.push_group()
+    feet = GROUND_Y - bob
+    leg_h, leg_w = 150*s, 62*s
+    torso_h, torso_w = 160*s, 130*s
+    arm_w, arm_h = 60*s, 155*s
+    head = 110*s
+    top_torso = feet - leg_h - torso_h
+
+    def limb(px, py, w, h, ang, col):
+        c.save(); c.translate(px, py); c.rotate(ang)
+        box(c, -w/2, 0, w, h, col, 6*s); c.restore()
+
+    limb(x - torso_w/4, feet - leg_h, leg_w, leg_h, swing, pants)
+    limb(x + torso_w/4, feet - leg_h, leg_w, leg_h, -swing, pants)
+    arm_l = -swing
+    arm_r = swing
+    if action == 'scared':
+        arm_l, arm_r = -2.6, 2.6
+    if action == 'wave':
+        arm_r = -2.6 + math.sin(t * 12) * 0.4
+    if action == 'hug':
+        arm_l, arm_r = -1.2, 1.2
+    limb(x - torso_w/2 - arm_w/2, top_torso + 6*s, arm_w, arm_h, arm_l, skin)
+    limb(x + torso_w/2 + arm_w/2, top_torso + 6*s, arm_w, arm_h, arm_r, skin)
+    box(c, x - torso_w/2, top_torso, torso_w, torso_h, shirt, 6*s)
+    hy = top_torso - head + 4
+    box(c, x - head/2 - 6*s, hy - 10, head + 12*s, head, skin, 22*s)
+    if hair:
+        box(c, x - head/2 - 10*s, hy - 22, head + 20*s, 38*s, hair, 10*s, shade=False)
+    # faccia
+    ex = x + facing * 8 * s
+    c.set_source_rgb(0.08, 0.08, 0.08)
+    if face == 'glow':
+        c.set_source_rgb(1, 0.1, 0.1)
+    eye_h = 18*s if face != 'shock' else 26*s
+    if face == 'shock':
+        for dx in (-24*s, 24*s):
+            c.arc(ex + dx, hy + 38*s, 12*s, 0, 2*math.pi); c.fill()
+    else:
+        for dx in (-24*s, 24*s):
+            rrect(c, ex + dx - 6*s, hy + 28*s, 12*s, eye_h, 5*s); c.fill()
+    c.set_line_width(6*s); c.set_line_cap(cairo.LINE_CAP_ROUND)
+    if face in ('smile', 'love'):
+        c.arc(ex, hy + 55*s, 26*s, 0.2*math.pi, 0.8*math.pi); c.stroke()
+    elif face == 'sad':
+        c.arc(ex, hy + 90*s, 24*s, 1.2*math.pi, 1.8*math.pi); c.stroke()
+    elif face == 'shock':
+        c.arc(ex, hy + 78*s, 12*s, 0, 2*math.pi); c.fill()
+    elif face == 'neutral':
+        c.move_to(ex - 20*s, hy + 74*s); c.line_to(ex + 20*s, hy + 74*s); c.stroke()
+    if face == 'love':
+        c.set_source_rgba(1, 0.4, 0.5, 0.6)
+        for dx in (-42*s, 42*s):
+            c.arc(ex + dx, hy + 62*s, 10*s, 0, 2*math.pi); c.fill()
+    c.pop_group_to_source(); c.paint_with_alpha(alpha)
+
+def heart(c, x, y, size, a):
+    c.save(); c.translate(x, y); c.scale(size/100, size/100)
+    c.move_to(0, 30); c.curve_to(0, 0, -50, 0, -50, 30); c.curve_to(-50, 60, 0, 80, 0, 100)
+    c.curve_to(0, 80, 50, 60, 50, 30); c.curve_to(50, 0, 0, 0, 0, 30)
+    c.set_source_rgba(1, 0.25, 0.4, a); c.fill(); c.restore()
+
+# ---------------- testo e interfaccia ----------------
+def wrap(c, text, size, maxw):
+    c.select_font_face(FONT, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD); c.set_font_size(size)
+    words, lines, cur = text.split(), [], ''
+    for w_ in words:
+        test = (cur + ' ' + w_).strip()
+        if c.text_extents(test)[4] > maxw and cur:
+            lines.append(cur); cur = w_
+        else:
+            cur = test
+    if cur: lines.append(cur)
+    return lines
+
+def caption(c, text, y, size=78, a=1.0, col=(1, 1, 1), pop=1.0):
+    lines = wrap(c, text, size*pop, W - 140)
+    c.set_font_size(size*pop)
+    lh = size*pop*1.18
+    y0 = y - lh*(len(lines)-1)/2
+    for i, ln in enumerate(lines):
+        tw = c.text_extents(ln)[4]
+        c.move_to((W - tw)/2, y0 + i*lh)
+        c.text_path(ln)
+        c.set_source_rgba(0, 0, 0, a); c.set_line_width(16); c.set_line_join(cairo.LINE_JOIN_ROUND); c.stroke_preserve()
+        c.set_source_rgba(*col, a); c.fill()
+
+def chat(c, lines, n_visible):
+    if n_visible <= 0: return
+    shown = lines[:n_visible]
+    h = 30 + 62*len(shown)
+    rrect(c, 40, 170, 760, h, 16); c.set_source_rgba(0, 0, 0, 0.55); c.fill()
+    c.select_font_face(FONT, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD); c.set_font_size(38)
+    for i, (who, msg, colr) in enumerate(shown):
+        y = 225 + i*62
+        c.move_to(70, y); c.set_source_rgb(*rgb(colr)); c.show_text(f'[{who}]: ')
+        c.set_source_rgb(1, 1, 1); c.show_text(msg)
+
+def hud(c, label):
+    rrect(c, W - 300, 60, 250, 70, 14); c.set_source_rgba(0, 0, 0, 0.5); c.fill()
+    c.select_font_face(FONT, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD); c.set_font_size(36)
+    c.set_source_rgb(1, 1, 1); c.move_to(W - 280, 108); c.show_text(label)
+
+# ---------------- musica generata ----------------
+NOTE = {'C':0,'C#':1,'D':2,'D#':3,'E':4,'F':5,'F#':6,'G':7,'G#':8,'A':9,'A#':10,'B':11}
+def freq(n, octv):
+    return 440 * 2 ** ((NOTE[n] + 12*(octv - 4) - 9) / 12)
+
+MOODS = {
+    'horror':  dict(chords=[('A',['A','C','E']),('F',['F','A','C']),('D',['D','F','A']),('E',['E','G#','B'])], bpm=60, bright=0.2, pulse='heart'),
+    'amore':   dict(chords=[('C',['C','E','G']),('A',['A','C','E']),('F',['F','A','C']),('G',['G','B','D'])], bpm=80, bright=0.6, pulse='arp'),
+    'commedia':dict(chords=[('C',['C','E','G']),('F',['F','A','C']),('G',['G','B','D']),('C',['C','E','G'])], bpm=120, bright=0.9, pulse='bounce'),
+    'mistero': dict(chords=[('D',['D','F','A']),('A#',['A#','D','F']),('G',['G','A#','D']),('A',['A','C#','E'])], bpm=70, bright=0.35, pulse='arp'),
+    'drammatico':dict(chords=[('A',['A','C','E']),('F',['F','A','C']),('C',['C','E','G']),('G',['G','B','D'])], bpm=72, bright=0.45, pulse='arp'),
+    'avventura':dict(chords=[('D',['D','F#','A']),('G',['G','B','D']),('A',['A','C#','E']),('D',['D','F#','A'])], bpm=110, bright=0.8, pulse='bounce'),
+}
+
+def music(mood, dur, path, seed=0):
+    sr = 44100
+    m = MOODS.get(mood, MOODS['mistero'])
+    n = int(dur * sr); t = np.arange(n) / sr
+    out = np.zeros(n)
+    beat = 60 / m['bpm']; bar = beat * 4
+    rnd = np.random.default_rng(seed)
+    for k in range(int(dur / bar) + 1):
+        root, notes = m['chords'][k % 4]
+        s0 = int(k * bar * sr); s1 = min(n, int((k + 1) * bar * sr))
+        if s0 >= n: break
+        tt = t[s0:s1] - t[s0]
+        env = np.minimum(1, tt / 0.8) * np.minimum(1, (bar - tt) / 0.6)
+        pad = sum(np.sin(2*np.pi*freq(nt, 3)*tt) + 0.5*np.sin(2*np.pi*freq(nt, 3)*1.003*tt) for nt in notes)
+        out[s0:s1] += 0.06 * pad * env
+        out[s0:s1] += 0.10 * np.sin(2*np.pi*freq(root, 2)*tt) * env
+        for b in range(8 if m['pulse'] != 'heart' else 4):
+            step = beat / (2 if m['pulse'] != 'heart' else 1)
+            p0 = s0 + int(b * step * sr); p1 = min(n, p0 + int(0.35 * sr))
+            if p0 >= n: break
+            pt = t[p0:p1] - t[p0]
+            if m['pulse'] == 'heart':
+                for off in (0, 0.18):
+                    q0 = p0 + int(off*sr); q1 = min(n, q0 + int(0.15*sr))
+                    qt = t[q0:q1] - t[q0]
+                    out[q0:q1] += 0.35 * np.sin(2*np.pi*55*qt) * np.exp(-qt*25)
+            else:
+                nt = notes[(b + k) % 3] if m['pulse'] == 'arp' else notes[b % 3]
+                o = 5 if m['bright'] > 0.5 else 4
+                out[p0:p1] += 0.09 * m['bright'] * np.sin(2*np.pi*freq(nt, o)*pt) * np.exp(-pt*7)
+    out += 0.004 * rnd.standard_normal(n) * (1 - m['bright'])
+    fade = np.minimum(1, np.minimum(t / 1.0, (dur - t) / 1.5))
+    out *= fade
+    out = out / (np.max(np.abs(out)) + 1e-9) * 0.7
+    data = (out * 32767).astype(np.int16)
+    with wave.open(path, 'w') as wv:
+        wv.setnchannels(1); wv.setsampwidth(2); wv.setframerate(sr); wv.writeframes(data.tobytes())
+
+# ---------------- rendering ----------------
+def render(story, out_path):
+    scenes = story['scene']
+    total = sum(s['durata'] for s in scenes)
+    bg_cache = {}
+    for s in scenes:
+        if s['sfondo'] not in bg_cache:
+            surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H)
+            BACKGROUNDS[s['sfondo']](cairo.Context(surf)); bg_cache[s['sfondo']] = surf
+    chars = story['personaggi']
+    wav = out_path + '.wav'
+    music(story.get('umore', 'mistero'), total, wav, seed=hash(story['titolo']) % 1000)
+    ff = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'bgra', '-s', f'{W}x{H}',
+                           '-r', str(FPS), '-i', '-', '-i', wav, '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20',
+                           '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '128k', '-shortest', '-movflags', '+faststart', out_path],
+                          stdin=subprocess.PIPE)
+    surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H)
+    c = cairo.Context(surf)
+    gtime = 0.0
+    for si, s in enumerate(scenes):
+        nf = int(s['durata'] * FPS)
+        for f in range(nf):
+            lt = f / FPS; p = lt / s['durata']
+            c.save()
+            fx = s.get('effetti', [])
+            if 'tremore' in fx:
+                c.translate(math.sin(gtime*70)*10, math.cos(gtime*53)*8)
+            if 'zoom' in fx:
+                z = 1 + 0.12*p; c.translate(W/2, H/2); c.scale(z, z); c.translate(-W/2, -H/2)
+            c.set_source_surface(bg_cache[s['sfondo']]); c.paint()
+            for a in s.get('attori', []):
+                ch = chars[a['chi']]
+                x0 = a.get('x', 0.5) * W; x1 = a.get('x_fine', a.get('x', 0.5)) * W
+                x = x0 + (x1 - x0) * min(1, p * 1.0)
+                alpha = 1.0
+                if a.get('appare'): alpha = min(1, max(0, (p - a['appare']) * 5))
+                if a.get('sparisce'): alpha *= 1 - min(1, max(0, (p - a['sparisce']) * 5))
+                if alpha <= 0: continue
+                avatar(c, x, a.get('scala', 1.0), rgb(ch['maglia']), rgb(ch['pantaloni']), gtime,
+                       a.get('azione', 'idle'), a.get('faccia', 'smile'), a.get('verso', 1), alpha,
+                       rgb(ch.get('pelle', '#ffd140')), rgb(ch['capelli']) if ch.get('capelli') else None)
+            if 'cuori' in fx:
+                for i in range(7):
+                    hy = H*0.7 - ((lt*180 + i*170) % 900)
+                    heart(c, 150 + i*130, hy, 70 + (i % 3)*20, 0.8)
+            c.restore()
+            if 'buio' in fx:
+                c.set_source_rgba(0, 0, 0, 0.55); c.paint()
+            if 'sfarfallio' in fx and (int(gtime*12) % 5 in (1, 3) or (int(gtime*7) % 9 == 4)):
+                c.set_source_rgba(0, 0, 0, 0.9); c.paint()
+            if 'flash_rosso' in fx and p > 0.5:
+                c.set_source_rgba(0.6, 0, 0, 0.25 + 0.2*math.sin(gtime*20)); c.paint()
+            if 'nero_finale' in fx:
+                c.set_source_rgba(0, 0, 0, min(1, max(0, (p - 0.4) * 2))); c.paint()
+            if s.get('chat'):
+                nvis = int(len(s['chat']) * min(1, p * 1.6 + 0.01)) + (1 if p > 0.02 else 0)
+                chat(c, [tuple(x) for x in s['chat']], min(nvis, len(s['chat'])))
+            if story.get('hud'): hud(c, story['hud'])
+            if s.get('testo'):
+                pop = 1 + 0.25 * max(0, 1 - lt / 0.18)
+                a_ = min(1, lt / 0.12)
+                caption(c, s['testo'], s.get('testo_y', 1600), s.get('testo_size', 78), a_,
+                        rgb(s['testo_colore']) if s.get('testo_colore') else (1, 1, 1), pop)
+            if si == 0 and story.get('gancio'):
+                caption(c, story['gancio'], 420, 66, 1, (1, 0.9, 0.2))
+            surf.flush()
+            ff.stdin.write(bytes(surf.get_data()))
+            gtime += 1 / FPS
+    ff.stdin.close(); ff.wait()
+    return total
+
+if __name__ == '__main__':
+    story = json.load(open(sys.argv[1]))
+    d = render(story, sys.argv[2])
+    print('ok', sys.argv[2], f'{d:.1f}s')

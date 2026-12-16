@@ -1,0 +1,38 @@
+{
+  "titolo": "Il server con 0 giocatori",
+  "umore": "horror",
+  "hud": "Giocatori: 1",
+  "gancio": "NON entrare in questo server…",
+  "personaggi": {
+    "luca": {"maglia": "#2b6fd6", "pantaloni": "#2e3440", "capelli": "#3a2414"},
+    "ospite": {"maglia": "#111111", "pantaloni": "#111111", "pelle": "#5c5c5c"}
+  },
+  "scene": [
+    {"sfondo": "notte_baseplate", "durata": 4.5,
+     "attori": [{"chi": "luca", "x": 0.15, "x_fine": 0.5, "azione": "walk", "faccia": "smile"}],
+     "testo": "Sono entrato in un server con 0 giocatori."},
+    {"sfondo": "notte_baseplate", "durata": 4.5,
+     "attori": [{"chi": "luca", "x": 0.5, "azione": "idle", "faccia": "neutral"}],
+     "chat": [["Sistema", "Benvenuto, Luca.", "#ffcc33"], ["???", "ti stavo aspettando", "#ff4444"]],
+     "testo": "Ma qualcuno ha scritto in chat…", "effetti": ["zoom"]},
+    {"sfondo": "casa_notte", "durata": 4.5,
+     "attori": [{"chi": "luca", "x": 0.2, "x_fine": 0.5, "azione": "walk", "faccia": "neutral"}],
+     "testo": "C'era solo una casa. Con le luci accese."},
+    {"sfondo": "interno_buio", "durata": 5,
+     "attori": [{"chi": "luca", "x": 0.35, "azione": "idle", "faccia": "neutral"},
+                {"chi": "ospite", "x": 0.75, "azione": "idle", "faccia": "glow", "appare": 0.35}],
+     "testo": "Dentro, qualcuno era dietro di me.", "effetti": ["buio"]},
+    {"sfondo": "interno_buio", "durata": 4,
+     "attori": [{"chi": "luca", "x": 0.35, "azione": "scared", "faccia": "shock", "verso": 1}],
+     "testo": "Mi sono girato. Nessuno.", "effetti": ["buio", "sfarfallio"]},
+    {"sfondo": "interno_buio", "durata": 4.5,
+     "attori": [{"chi": "ospite", "x": 0.5, "scala": 1.5, "azione": "idle", "faccia": "glow"}],
+     "chat": [["???", "ora tocca a te restare qui", "#ff4444"]],
+     "testo": "Poi le luci si sono spente…", "effetti": ["buio", "tremore", "flash_rosso"]},
+    {"sfondo": "interno_buio", "durata": 4,
+     "testo": "Il giorno dopo, nella chat c'era scritto: \"Benvenuto, Luca.\" Ma io non ero entrato.", "testo_y": 960,
+     "effetti": ["nero_finale"]},
+    {"sfondo": "notte_baseplate", "durata": 2.5, "effetti": ["buio"],
+     "testo": "Parte 2? Iscriviti!", "testo_y": 960, "testo_colore": "#ffd23f"}
+  ]
+}
