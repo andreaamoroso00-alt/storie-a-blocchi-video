@@ -1,135 +1,135 @@
 {
- "serie": [
-  {
-   "id": "A",
-   "titolo": "Il compagno di banco",
-   "slug": "compagno_di_banco",
-   "genere": "horror",
-   "personaggi": {
-    "giulia": {
-     "maglia": "#8e44ad",
-     "pantaloni": "#2d2d44",
-     "capelli": "#1a1a1a"
-    },
-    "teo": {
-     "maglia": "#9a9a8a",
-     "pantaloni": "#5b4632",
-     "capelli": "#c9a227",
-     "pelle": "#e9e2c4"
-    },
-    "prof": {
-     "maglia": "#2e7d32",
-     "pantaloni": "#333333",
-     "capelli": "#8a8a8a"
-    }
-   },
-   "ambientazione": "scuola (hud 'Classe 2B')",
-   "scaletta": {
-    "p1": "Arriva Teo, nuovo e pallido; non è nell'appello, nessuno lo vede; Giulia lo trova identico nella foto di classe del 1996; lui le sussurra il nome.",
-    "p2": "Teo racconta che nel 1996 sparì durante un nascondino a scuola e nessuno lo trovò; chiede a Giulia di cercare la sua cartella nel ripostiglio. Colpo: nella cartella c'è la foto di classe di quest'anno... e Giulia nella foto non c'è più.",
-    "p3": "Giulia capisce che sta 'svanendo' al posto di Teo; trova il vecchio nascondiglio dietro la lavagna e grida 'Ti ho trovato!' chiudendo la partita. Teo sorride e svanisce in una luce; Giulia ricompare nella foto. Colpo finale: all'appello la prof legge 'Teo'... e la sedia accanto a Giulia scricchiola (gancio facoltativo stagione 2)."
-   },
-   "parti": [
+  "serie": [
     {
-     "n": 1,
-     "data": "2026-12-16",
-     "ora": "13:00",
-     "file": "2026-12-16_1_compagno_di_banco_p1",
-     "video_id": null,
-     "riassunto": "Teo, ragazzo nuovo e pallido, non risulta nell'appello e solo Giulia lo vede; nella foto di classe del 1996 c'è lui identico; alle spalle di Giulia sussurra il suo nome.",
-     "caricamento": "NON caricato il 16/12: limite Windsor.ai (piano gratuito, 1 upload/giorno) già usato dal video di prova. MP4 pronto in video/."
-    }
-   ],
-   "stato": "in corso"
-  },
-  {
-   "id": "B",
-   "titolo": "I biglietti segreti",
-   "slug": "biglietti_segreti",
-   "genere": "amore",
-   "personaggi": {
-    "marco": {
-     "maglia": "#e67e22",
-     "pantaloni": "#34495e",
-     "capelli": "#5a3a1a"
+      "id": "A",
+      "titolo": "Il compagno di banco",
+      "slug": "compagno_di_banco",
+      "genere": "horror",
+      "personaggi": {
+        "giulia": {
+          "maglia": "#8e44ad",
+          "pantaloni": "#2d2d44",
+          "capelli": "#1a1a1a"
+        },
+        "teo": {
+          "maglia": "#9a9a8a",
+          "pantaloni": "#5b4632",
+          "capelli": "#c9a227",
+          "pelle": "#e9e2c4"
+        },
+        "prof": {
+          "maglia": "#2e7d32",
+          "pantaloni": "#333333",
+          "capelli": "#8a8a8a"
+        }
+      },
+      "ambientazione": "scuola (hud 'Classe 2B')",
+      "scaletta": {
+        "p1": "Arriva Teo, nuovo e pallido; non è nell'appello, nessuno lo vede; Giulia lo trova identico nella foto di classe del 1996; lui le sussurra il nome.",
+        "p2": "Teo racconta che nel 1996 sparì durante un nascondino a scuola e nessuno lo trovò; chiede a Giulia di cercare la sua cartella nel ripostiglio. Colpo: nella cartella c'è la foto di classe di quest'anno... e Giulia nella foto non c'è più.",
+        "p3": "Giulia capisce che sta 'svanendo' al posto di Teo; trova il vecchio nascondiglio dietro la lavagna e grida 'Ti ho trovato!' chiudendo la partita. Teo sorride e svanisce in una luce; Giulia ricompare nella foto. Colpo finale: all'appello la prof legge 'Teo'... e la sedia accanto a Giulia scricchiola (gancio facoltativo stagione 2)."
+      },
+      "parti": [
+        {
+          "n": 1,
+          "data": "2026-12-16",
+          "ora": "13:00",
+          "file": "2026-12-16_1_compagno_di_banco_p1",
+          "video_id": "3rTpcppRTf4",
+          "riassunto": "Teo, ragazzo nuovo e pallido, non risulta nell'appello e solo Giulia lo vede; nella foto di classe del 1996 c'è lui identico; alle spalle di Giulia sussurra il suo nome.",
+          "caricamento": "Caricato il 16/12 da YouTube Studio (limite Windsor), programmato alle 13:00"
+        }
+      ],
+      "stato": "in corso"
     },
-    "sara": {
-     "maglia": "#f06292",
-     "pantaloni": "#6d4c41",
-     "capelli": "#111111"
-    },
-    "elisa": {
-     "maglia": "#4db6ac",
-     "pantaloni": "#37474f",
-     "capelli": "#d4a017"
-    }
-   },
-   "ambientazione": "parco_giorno e tramonto",
-   "scaletta": {
-    "p1": "Marco trova biglietti anonimi con un cuoricino rosa nella bici; sospetta Sara ed Elisa (entrambe hanno penne rosa); all'appuntamento al tramonto ci sono tutte e due.",
-    "p2": "Sara ed Elisa giurano di non averli scritti: anche loro hanno ricevuto biglietti firmati 'Marco'. Indagano insieme. Colpo: la calligrafia corrisponde a quella del quaderno di qualcuno della classe… il timido Leo.",
-    "p3": "Leo confessa: voleva solo far diventare amici tutti e quattro. Ma Marco capisce che il suo cuore batte per Elisa e glielo dice al tramonto alla panchina; cuori. Colpo finale: Elisa tira fuori un biglietto rosa: 'Lo sapevo già'."
-   },
-   "parti": [
     {
-     "n": 1,
-     "data": "2026-12-16",
-     "ora": "18:00",
-     "file": "2026-12-16_2_biglietti_segreti_p1",
-     "video_id": null,
-     "riassunto": "Marco riceve biglietti anonimi con un cuoricino rosa; sospetta Sara e la migliore amica Elisa; all'appuntamento al tramonto alla panchina ci sono entrambe.",
-     "caricamento": "NON caricato il 16/12: limite Windsor.ai (piano gratuito, 1 upload/giorno) già usato dal video di prova. MP4 pronto in video/."
-    }
-   ],
-   "stato": "in corso"
-  },
-  {
-   "id": "C",
-   "titolo": "L'isola del tramonto",
-   "slug": "isola_del_tramonto",
-   "genere": "avventura",
-   "personaggi": {
-    "nico": {
-     "maglia": "#43a047",
-     "pantaloni": "#1b2a49",
-     "capelli": "#222222"
+      "id": "B",
+      "titolo": "I biglietti segreti",
+      "slug": "biglietti_segreti",
+      "genere": "amore",
+      "personaggi": {
+        "marco": {
+          "maglia": "#e67e22",
+          "pantaloni": "#34495e",
+          "capelli": "#5a3a1a"
+        },
+        "sara": {
+          "maglia": "#f06292",
+          "pantaloni": "#6d4c41",
+          "capelli": "#111111"
+        },
+        "elisa": {
+          "maglia": "#4db6ac",
+          "pantaloni": "#37474f",
+          "capelli": "#d4a017"
+        }
+      },
+      "ambientazione": "parco_giorno e tramonto",
+      "scaletta": {
+        "p1": "Marco trova biglietti anonimi con un cuoricino rosa nella bici; sospetta Sara ed Elisa (entrambe hanno penne rosa); all'appuntamento al tramonto ci sono tutte e due.",
+        "p2": "Sara ed Elisa giurano di non averli scritti: anche loro hanno ricevuto biglietti firmati 'Marco'. Indagano insieme. Colpo: la calligrafia corrisponde a quella del quaderno di qualcuno della classe… il timido Leo.",
+        "p3": "Leo confessa: voleva solo far diventare amici tutti e quattro. Ma Marco capisce che il suo cuore batte per Elisa e glielo dice al tramonto alla panchina; cuori. Colpo finale: Elisa tira fuori un biglietto rosa: 'Lo sapevo già'."
+      },
+      "parti": [
+        {
+          "n": 1,
+          "data": "2026-12-16",
+          "ora": "18:00",
+          "file": "2026-12-16_2_biglietti_segreti_p1",
+          "video_id": "45xFclx-r2s",
+          "riassunto": "Marco riceve biglietti anonimi con un cuoricino rosa; sospetta Sara e la migliore amica Elisa; all'appuntamento al tramonto alla panchina ci sono entrambe.",
+          "caricamento": "Caricato il 16/12 da YouTube Studio (limite Windsor), programmato alle 18:00"
+        }
+      ],
+      "stato": "in corso"
     },
-    "bea": {
-     "maglia": "#fdd835",
-     "pantaloni": "#c62828",
-     "capelli": "#8d4b2a"
-    }
-   },
-   "ambientazione": "soffitta (interno_buio) e spiaggia (sfondo aggiunto il 16/12)",
-   "scaletta": {
-    "p1": "Nico e Bea trovano nella soffitta del nonno la mappa di un'isola inesistente; al tramonto l'isola appare, una luce fa segnali, impronte quadrate vanno nel mare; una bottiglia porta un biglietto con la calligrafia di Nico datato domani.",
-    "p2": "Il biglietto dice 'Non prendete la barca blu'. Costruiscono una zattera a blocchi e raggiungono l'isola. Colpo: trovano una vecchia tenda e lo zaino del nonno di 50 anni fa, con la stessa mappa.",
-    "p3": "La luce è un vecchio faro a blocchi che si accende al tramonto. Nel diario del nonno c'è scritto che anche lui ricevette un biglietto dal futuro: Nico capisce che deve scriverlo lui, lo mette nella bottiglia e lo lancia. Tornati, il nonno sorride: 'Allora l'avete trovata anche voi.'"
-   },
-   "parti": [
     {
-     "n": 1,
-     "data": "2026-12-16",
-     "ora": "21:00",
-     "file": "2026-12-16_3_isola_del_tramonto_p1",
-     "video_id": null,
-     "riassunto": "Nico e Bea trovano la mappa di un'isola che appare solo al tramonto; vedono segnali di luce e impronte quadrate; una bottiglia porta un biglietto scritto con la calligrafia di Nico e datato domani.",
-     "caricamento": "NON caricato il 16/12: limite Windsor.ai (piano gratuito, 1 upload/giorno) già usato dal video di prova. MP4 pronto in video/."
+      "id": "C",
+      "titolo": "L'isola del tramonto",
+      "slug": "isola_del_tramonto",
+      "genere": "avventura",
+      "personaggi": {
+        "nico": {
+          "maglia": "#43a047",
+          "pantaloni": "#1b2a49",
+          "capelli": "#222222"
+        },
+        "bea": {
+          "maglia": "#fdd835",
+          "pantaloni": "#c62828",
+          "capelli": "#8d4b2a"
+        }
+      },
+      "ambientazione": "soffitta (interno_buio) e spiaggia (sfondo aggiunto il 16/12)",
+      "scaletta": {
+        "p1": "Nico e Bea trovano nella soffitta del nonno la mappa di un'isola inesistente; al tramonto l'isola appare, una luce fa segnali, impronte quadrate vanno nel mare; una bottiglia porta un biglietto con la calligrafia di Nico datato domani.",
+        "p2": "Il biglietto dice 'Non prendete la barca blu'. Costruiscono una zattera a blocchi e raggiungono l'isola. Colpo: trovano una vecchia tenda e lo zaino del nonno di 50 anni fa, con la stessa mappa.",
+        "p3": "La luce è un vecchio faro a blocchi che si accende al tramonto. Nel diario del nonno c'è scritto che anche lui ricevette un biglietto dal futuro: Nico capisce che deve scriverlo lui, lo mette nella bottiglia e lo lancia. Tornati, il nonno sorride: 'Allora l'avete trovata anche voi.'"
+      },
+      "parti": [
+        {
+          "n": 1,
+          "data": "2026-12-16",
+          "ora": "21:00",
+          "file": "2026-12-16_3_isola_del_tramonto_p1",
+          "video_id": "iUxPxJnyt7Y",
+          "riassunto": "Nico e Bea trovano la mappa di un'isola che appare solo al tramonto; vedono segnali di luce e impronte quadrate; una bottiglia porta un biglietto scritto con la calligrafia di Nico e datato domani.",
+          "caricamento": "Caricato il 16/12 da YouTube Studio (limite Windsor), programmato alle 21:00"
+        }
+      ],
+      "stato": "in corso"
     }
-   ],
-   "stato": "in corso"
-  }
- ],
- "palinsesto_avvio": {
-  "2026-12-19": [
-   "A p2 13:00",
-   "B p2 18:00",
-   "C p2 21:00"
   ],
-  "2026-12-22": [
-   "A p3 13:00",
-   "B p3 18:00",
-   "C p3 21:00"
-  ]
- }
+  "palinsesto_avvio": {
+    "2026-12-19": [
+      "A p2 13:00",
+      "B p2 18:00",
+      "C p2 21:00"
+    ],
+    "2026-12-22": [
+      "A p3 13:00",
+      "B p3 18:00",
+      "C p3 21:00"
+    ]
+  }
 }
