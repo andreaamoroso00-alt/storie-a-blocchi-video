@@ -123,8 +123,8 @@ def profile(path):
     # omino (testa e busto) in basso
     char_at(c, S/2, S + 390, 1.9, shirt=rgb('#2b6fd6'), pants=rgb('#2e3440'), face='smile', hair=rgb('#3a2414'), action='idle')
     # scritta sopra, dentro il cerchio
-    outlined(c, "STORIE", S/2, 215, 118, (1, 0.86, 0.2), lw=24)
-    outlined(c, "A BLOCCHI", S/2, 330, 104, (1, 1, 1), lw=22)
+    outlined(c, "I RACCONTI", S/2, 200, 92, (1, 1, 1), lw=20)
+    outlined(c, "DI CUBO", S/2, 325, 128, (1, 0.86, 0.2), lw=26)
     s.write_to_png(path)
 
 def banner(path, seed=11):
