@@ -1,0 +1,178 @@
+{
+ "titolo": "Nessuno alla mia festa",
+ "umore": "drammatico",
+ "gancio": "Alla mia festa non è venuto nessuno…",
+ "personaggi": {
+  "camilla": {
+   "maglia": "#ffca28",
+   "pantaloni": "#5d4037",
+   "capelli": "#3e2723"
+  },
+  "omar": {
+   "maglia": "#26a69a",
+   "pantaloni": "#212121",
+   "capelli": "#111111",
+   "pelle": "#a8754f"
+  },
+  "pia": {
+   "maglia": "#ec407a",
+   "pantaloni": "#283593",
+   "capelli": "#f4a460"
+  },
+  "samu": {
+   "maglia": "#8d6e63",
+   "pantaloni": "#1565c0",
+   "capelli": "#ffb74d"
+  }
+ },
+ "scene": [
+  {
+   "sfondo": "tramonto",
+   "durata": 4.5,
+   "attori": [
+    {
+     "chi": "camilla",
+     "x": 0.5,
+     "azione": "wave",
+     "faccia": "smile"
+    }
+   ],
+   "testo": "Oggi compio 13 anni. Festa in giardino alle cinque."
+  },
+  {
+   "sfondo": "tramonto",
+   "durata": 4.5,
+   "attori": [
+    {
+     "chi": "camilla",
+     "x": 0.5,
+     "azione": "idle",
+     "faccia": "neutral"
+    }
+   ],
+   "testo": "Le cinque. Le cinque e mezza. Le sei."
+  },
+  {
+   "sfondo": "tramonto",
+   "durata": 4.5,
+   "attori": [
+    {
+     "chi": "camilla",
+     "x": 0.5,
+     "azione": "idle",
+     "faccia": "sad"
+    }
+   ],
+   "testo": "Nessuno. Neanche un messaggio. Mi veniva da piangere.",
+   "effetti": [
+    "buio"
+   ]
+  },
+  {
+   "sfondo": "tramonto",
+   "durata": 4.5,
+   "attori": [
+    {
+     "chi": "camilla",
+     "x": 0.3,
+     "azione": "idle",
+     "faccia": "sad"
+    },
+    {
+     "chi": "omar",
+     "x": 0.95,
+     "azione": "run",
+     "faccia": "shock",
+     "x_fine": 0.65,
+     "verso": -1
+    }
+   ],
+   "testo": "Poi è arrivato Omar, di corsa. In mano aveva gli inviti."
+  },
+  {
+   "sfondo": "tramonto",
+   "durata": 5,
+   "attori": [
+    {
+     "chi": "camilla",
+     "x": 0.3,
+     "azione": "idle",
+     "faccia": "shock"
+    },
+    {
+     "chi": "omar",
+     "x": 0.65,
+     "azione": "idle",
+     "faccia": "sad",
+     "verso": -1
+    }
+   ],
+   "chat": [
+    [
+     "Omar",
+     "dovevo consegnarli io…",
+     "#26a69a"
+    ],
+    [
+     "Omar",
+     "erano ancora nello zaino",
+     "#26a69a"
+    ]
+   ],
+   "testo": "Nessuno sapeva della festa. Non mi avevano dimenticata!",
+   "effetti": [
+    "zoom"
+   ]
+  },
+  {
+   "sfondo": "tramonto",
+   "durata": 4.5,
+   "attori": [
+    {
+     "chi": "omar",
+     "x": 0.15,
+     "azione": "run",
+     "faccia": "smile",
+     "x_fine": 0.9
+    }
+   ],
+   "testo": "Omar ha bussato a ogni porta del quartiere. Di corsa."
+  },
+  {
+   "sfondo": "tramonto",
+   "durata": 5,
+   "attori": [
+    {
+     "chi": "pia",
+     "x": 0.15,
+     "azione": "jump",
+     "faccia": "smile"
+    },
+    {
+     "chi": "camilla",
+     "x": 0.38,
+     "azione": "hug",
+     "faccia": "love"
+    },
+    {
+     "chi": "omar",
+     "x": 0.6,
+     "azione": "hug",
+     "faccia": "love",
+     "verso": -1
+    },
+    {
+     "chi": "samu",
+     "x": 0.85,
+     "azione": "jump",
+     "faccia": "smile",
+     "verso": -1
+    }
+   ],
+   "testo": "Mezz'ora dopo c'era tutta la classe. La festa più bella di sempre.",
+   "effetti": [
+    "cuori"
+   ]
+  }
+ ]
+}

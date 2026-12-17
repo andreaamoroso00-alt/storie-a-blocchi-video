@@ -118,6 +118,51 @@
         }
       ],
       "stato": "in corso"
+    },
+    {
+      "id": "D",
+      "titolo": "Il tasto 13",
+      "slug": "tasto_13",
+      "genere": "mistero",
+      "personaggi": {
+        "luca": {
+          "maglia": "#3949ab",
+          "pantaloni": "#9e9e9e",
+          "capelli": "#6d3b1f"
+        },
+        "irene": {
+          "maglia": "#c0392b",
+          "pantaloni": "#1a237e",
+          "capelli": "#e0a96d"
+        },
+        "ugo": {
+          "maglia": "#795548",
+          "pantaloni": "#3e2723",
+          "capelli": "#eeeeee",
+          "nota": "custode, entra in p2/p3"
+        }
+      },
+      "ambientazione": "ascensore (sfondo aggiunto il 17/12, hud 'Palazzo 7') e corridoio (interno_buio)",
+      "scaletta": {
+        "p1": "Luca si trasferisce nel Palazzo 7 (12 piani) ma l'ascensore ha il tasto 13; Irene gli dice di non premerlo mai; a mezzanotte l'ascensore lo porta da solo al 13: sulla porta c'è una targhetta col suo nome.",
+        "p2": "Dietro la porta c'è una stanza piena di oggetti persi dagli abitanti del palazzo (chiavi, sciarpe, l'orsetto di Irene) e un biglietto: 'Riporta tutto entro l'alba'. Colpo: dall'ombra esce Irene: 'Ci vengo da tre anni. Prima la targhetta aveva il MIO nome.'",
+        "p3": "Luca e Irene riconsegnano gli oggetti porta per porta prima dell'alba; incontrano Ugo, il vecchio custode sparito anni fa, che custodisce il 'piano delle cose perse'. Ugo dà a Luca la chiave: 'Ora tocca a voi'. Colpo finale: il tasto 13 sparisce dalla pulsantiera... e compare un tasto 14 (gancio facoltativo stagione 2)."
+      },
+      "parti": [
+        {
+          "n": 1,
+          "data": "2026-12-17",
+          "ora": "13:00",
+          "file": "2026-12-17_1_tasto_13_p1",
+          "video_id": null,
+          "riassunto": "Luca scopre che l'ascensore del suo palazzo di 12 piani ha il tasto 13; Irene gli dice di non premerlo; a mezzanotte l'ascensore lo porta da solo al 13° piano, dove una porta ha una targhetta col suo nome."
+        }
+      ],
+      "uscite_previste": {
+        "p2": "2026-12-20 18:00",
+        "p3": "2026-12-23 21:00"
+      },
+      "stato": "in corso"
     }
   ],
   "palinsesto_avvio": {
@@ -131,5 +176,35 @@
       "B p3 18:00",
       "C p3 21:00"
     ]
-  }
+  },
+  "autoconclusive": [
+    {
+      "data": "2026-12-17",
+      "ora": "18:00",
+      "file": "2026-12-17_2_nonna_velocissima",
+      "titolo": "Ho sfidato mia nonna",
+      "genere": "commedia",
+      "video_id": null,
+      "trama": "Dario sfida la nonna di 74 anni a una gara di corsa; lei vince e mostra la medaglia d'oro da campionessa regionale 1975; Dario lava i piatti per un mese.",
+      "personaggi": [
+        "dario",
+        "nonna"
+      ]
+    },
+    {
+      "data": "2026-12-17",
+      "ora": "21:00",
+      "file": "2026-12-17_3_festa_vuota",
+      "titolo": "Nessuno alla mia festa",
+      "genere": "amicizia",
+      "video_id": null,
+      "trama": "Alla festa dei 13 anni di Camilla non arriva nessuno; Omar scopre di non aver consegnato gli inviti, bussa a tutte le porte e arriva tutta la classe.",
+      "personaggi": [
+        "camilla",
+        "omar",
+        "pia",
+        "samu"
+      ]
+    }
+  ]
 }

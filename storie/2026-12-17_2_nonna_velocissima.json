@@ -1,0 +1,185 @@
+{
+ "titolo": "Ho sfidato mia nonna",
+ "umore": "commedia",
+ "gancio": "Ho sfidato mia nonna a una gara di corsa…",
+ "personaggi": {
+  "dario": {
+   "maglia": "#ff7043",
+   "pantaloni": "#263238",
+   "capelli": "#212121"
+  },
+  "nonna": {
+   "maglia": "#7e57c2",
+   "pantaloni": "#4e342e",
+   "capelli": "#e0e0e0"
+  }
+ },
+ "scene": [
+  {
+   "sfondo": "parco_giorno",
+   "durata": 4.5,
+   "attori": [
+    {
+     "chi": "dario",
+     "x": 0.3,
+     "azione": "jump",
+     "faccia": "smile"
+    },
+    {
+     "chi": "nonna",
+     "x": 0.7,
+     "azione": "idle",
+     "faccia": "neutral",
+     "verso": -1
+    }
+   ],
+   "testo": "Io, campione di corsa della scuola. Lei, 74 anni."
+  },
+  {
+   "sfondo": "parco_giorno",
+   "durata": 4.5,
+   "attori": [
+    {
+     "chi": "dario",
+     "x": 0.3,
+     "azione": "wave",
+     "faccia": "smile"
+    },
+    {
+     "chi": "nonna",
+     "x": 0.7,
+     "azione": "idle",
+     "faccia": "smile",
+     "verso": -1
+    }
+   ],
+   "chat": [
+    [
+     "Dario",
+     "nonna, chi perde lava i piatti",
+     "#ff7043"
+    ],
+    [
+     "Nonna",
+     "per un mese",
+     "#b39ddb"
+    ]
+   ],
+   "testo": "Scommessa facile, ho pensato."
+  },
+  {
+   "sfondo": "parco_giorno",
+   "durata": 4,
+   "attori": [
+    {
+     "chi": "dario",
+     "x": 0.15,
+     "azione": "run",
+     "faccia": "smile",
+     "x_fine": 0.55
+    },
+    {
+     "chi": "nonna",
+     "x": 0.1,
+     "azione": "walk",
+     "faccia": "smile",
+     "x_fine": 0.25
+    }
+   ],
+   "testo": "Via! Sono partito a razzo."
+  },
+  {
+   "sfondo": "parco_giorno",
+   "durata": 4.5,
+   "attori": [
+    {
+     "chi": "dario",
+     "x": 0.45,
+     "azione": "walk",
+     "faccia": "sad",
+     "x_fine": 0.55
+    },
+    {
+     "chi": "nonna",
+     "x": 0.25,
+     "azione": "run",
+     "faccia": "smile",
+     "x_fine": 0.85
+    }
+   ],
+   "testo": "Dopo dieci secondi… mi ha superato. Salutandomi.",
+   "effetti": [
+    "zoom"
+   ]
+  },
+  {
+   "sfondo": "parco_giorno",
+   "durata": 4.5,
+   "attori": [
+    {
+     "chi": "dario",
+     "x": 0.3,
+     "azione": "idle",
+     "faccia": "shock"
+    },
+    {
+     "chi": "nonna",
+     "x": 0.75,
+     "azione": "jump",
+     "faccia": "smile"
+    }
+   ],
+   "testo": "Ha vinto con tre giri di vantaggio. Senza sudare."
+  },
+  {
+   "sfondo": "parco_giorno",
+   "durata": 5,
+   "attori": [
+    {
+     "chi": "dario",
+     "x": 0.3,
+     "azione": "idle",
+     "faccia": "shock"
+    },
+    {
+     "chi": "nonna",
+     "x": 0.65,
+     "azione": "wave",
+     "faccia": "smile",
+     "verso": -1
+    }
+   ],
+   "chat": [
+    [
+     "Nonna",
+     "campionessa regionale, 1975",
+     "#b39ddb"
+    ]
+   ],
+   "testo": "Poi ha tirato fuori dalla borsa… una medaglia d'oro.",
+   "effetti": [
+    "zoom"
+   ]
+  },
+  {
+   "sfondo": "casa_notte",
+   "durata": 5,
+   "attori": [
+    {
+     "chi": "dario",
+     "x": 0.35,
+     "azione": "idle",
+     "faccia": "sad"
+    },
+    {
+     "chi": "nonna",
+     "x": 0.7,
+     "azione": "jump",
+     "faccia": "smile",
+     "verso": -1
+    }
+   ],
+   "testo": "Ora lavo i piatti per un mese. E lei si allena per la maratona."
+  }
+ ]
+}

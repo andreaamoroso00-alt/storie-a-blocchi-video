@@ -155,6 +155,44 @@ def _(c):
     baseplate(c, '#e8c77a')
     box(c, 60, GROUND_Y - 70, 120, 70, (0.55, 0.55, 0.6), 8)  # scoglio
 
+@bg('ascensore')
+def _(c):
+    # cabina metallica a pannelli, pulsantiera a destra con il misterioso tasto 13
+    g = cairo.LinearGradient(0, 0, W, 0)
+    g.add_color_stop_rgb(0, *rgb('#5d6470')); g.add_color_stop_rgb(0.5, *rgb('#8a929e')); g.add_color_stop_rgb(1, *rgb('#5d6470'))
+    c.set_source(g); c.rectangle(0, 0, W, GROUND_Y); c.fill()
+    for x in range(0, W, 270):
+        c.set_source_rgba(0, 0, 0, 0.25); c.rectangle(x, 0, 8, GROUND_Y); c.fill()
+        c.set_source_rgba(1, 1, 1, 0.12); c.rectangle(x + 8, 0, 4, GROUND_Y); c.fill()
+    c.set_source_rgba(0, 0, 0, 0.3); c.rectangle(0, 980, W, 14); c.fill()  # corrimano
+    c.set_source_rgba(0.85, 0.85, 0.85, 1); c.rectangle(0, 970, W, 12); c.fill()
+    # luce al soffitto
+    box(c, W/2 - 220, 0, 440, 40, (1, 0.97, 0.85), 6, shade=False)
+    # display del piano
+    box(c, 840, 500, 190, 80, (0.05, 0.05, 0.05), 8, shade=False)
+    c.select_font_face(FONT, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD); c.set_font_size(54)
+    c.set_source_rgb(1, 0.3, 0.2); c.move_to(893, 560); c.show_text('--')
+    # pulsantiera
+    box(c, 840, 610, 190, 380, (0.25, 0.27, 0.3), 10)
+    c.set_font_size(28)
+    n = 1
+    for row in range(6, -1, -1):
+        for col in range(2):
+            if n > 13: break
+            bx, by = 862 + col*80, 630 + row*50
+            is13 = n == 13
+            box(c, bx, by, 66, 40, (0.95, 0.55, 0.1) if is13 else (0.75, 0.77, 0.8), 8, shade=False)
+            c.set_source_rgb(0.1, 0.1, 0.1)
+            t = str(n); tw = c.text_extents(t)[4]
+            c.move_to(bx + 33 - tw/2, by + 30); c.show_text(t)
+            n += 1
+    # pavimento a lastre
+    c.set_source_rgb(*rgb('#3a3d44')); c.rectangle(0, GROUND_Y, W, H - GROUND_Y); c.fill()
+    for x in range(0, W, 135):
+        c.set_source_rgba(1, 1, 1, 0.08); c.rectangle(x, GROUND_Y, 4, H - GROUND_Y); c.fill()
+    for y in range(GROUND_Y, H, 135):
+        c.set_source_rgba(1, 1, 1, 0.08); c.rectangle(0, y, W, 4); c.fill()
+
 # ---------------- personaggi ----------------
 def avatar(c, x, scale, shirt, pants, t, action='idle', face='smile', facing=1, alpha=1.0, skin=SKIN, hair=None):
     s = scale
