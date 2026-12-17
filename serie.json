@@ -154,8 +154,10 @@
           "data": "2026-12-17",
           "ora": "13:00",
           "file": "2026-12-17_1_tasto_13_p1",
-          "video_id": null,
-          "riassunto": "Luca scopre che l'ascensore del suo palazzo di 12 piani ha il tasto 13; Irene gli dice di non premerlo; a mezzanotte l'ascensore lo porta da solo al 13° piano, dove una porta ha una targhetta col suo nome."
+          "video_id": "FPkntKX8jhg",
+          "riassunto": "Luca scopre che l'ascensore del suo palazzo di 12 piani ha il tasto 13; Irene gli dice di non premerlo; a mezzanotte l'ascensore lo porta da solo al 13° piano, dove una porta ha una targhetta col suo nome.",
+          "caricamento": "Caricato il 17/12 da YouTube Studio, programmato alle 13:00",
+          "titolo_yt": "🔍 L'ascensore ha il tasto 13… (Parte 1) #shorts"
         }
       ],
       "uscite_previste": {
@@ -184,7 +186,7 @@
       "file": "2026-12-17_2_nonna_velocissima",
       "titolo": "Ho sfidato mia nonna",
       "genere": "commedia",
-      "video_id": null,
+      "video_id": "RXxxvM7j2j8",
       "trama": "Dario sfida la nonna di 74 anni a una gara di corsa; lei vince e mostra la medaglia d'oro da campionessa regionale 1975; Dario lava i piatti per un mese.",
       "personaggi": [
         "dario",
@@ -197,7 +199,7 @@
       "file": "2026-12-17_3_festa_vuota",
       "titolo": "Nessuno alla mia festa",
       "genere": "amicizia",
-      "video_id": null,
+      "video_id": "l8hz8DAinIw",
       "trama": "Alla festa dei 13 anni di Camilla non arriva nessuno; Omar scopre di non aver consegnato gli inviti, bussa a tutte le porte e arriva tutta la classe.",
       "personaggi": [
         "camilla",
@@ -206,5 +208,8 @@
         "samu"
       ]
     }
-  ]
+  ],
+  "statistiche": {
+    "2026-12-17": "Views Studio alle 9:45: A p1 1.088, B p1 1.034, C p1 1.012"
+  }
 }
