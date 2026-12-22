@@ -1,0 +1,217 @@
+{
+ "titolo": "I biglietti segreti (Parte 2)",
+ "umore": "amore",
+ "gancio": "PARTE 2: chi scrive i biglietti?",
+ "personaggi": {
+  "marco": {
+   "maglia": "#e67e22",
+   "pantaloni": "#34495e",
+   "capelli": "#5a3a1a"
+  },
+  "sara": {
+   "maglia": "#f06292",
+   "pantaloni": "#6d4c41",
+   "capelli": "#111111"
+  },
+  "elisa": {
+   "maglia": "#4db6ac",
+   "pantaloni": "#37474f",
+   "capelli": "#d4a017"
+  },
+  "leo": {
+   "maglia": "#7e57c2",
+   "pantaloni": "#212121",
+   "capelli": "#3e2723"
+  }
+ },
+ "scene": [
+  {
+   "sfondo": "tramonto",
+   "durata": 3.5,
+   "attori": [
+    {
+     "chi": "sara",
+     "x": 0.25,
+     "azione": "idle",
+     "faccia": "smile"
+    },
+    {
+     "chi": "marco",
+     "x": 0.5,
+     "azione": "idle",
+     "faccia": "shock"
+    },
+    {
+     "chi": "elisa",
+     "x": 0.75,
+     "azione": "idle",
+     "faccia": "smile",
+     "verso": -1
+    }
+   ],
+   "testo": "Prima: biglietti col cuore. All'appuntamento c'erano Sara ED Elisa."
+  },
+  {
+   "sfondo": "tramonto",
+   "durata": 4.5,
+   "attori": [
+    {
+     "chi": "sara",
+     "x": 0.25,
+     "azione": "idle",
+     "faccia": "shock"
+    },
+    {
+     "chi": "marco",
+     "x": 0.5,
+     "azione": "idle",
+     "faccia": "neutral"
+    },
+    {
+     "chi": "elisa",
+     "x": 0.75,
+     "azione": "idle",
+     "faccia": "shock",
+     "verso": -1
+    }
+   ],
+   "chat": [
+    [
+     "Sara",
+     "non li ho scritti io!",
+     "#f06292"
+    ],
+    [
+     "Elisa",
+     "nemmeno io!",
+     "#4db6ac"
+    ]
+   ],
+   "testo": "Nessuna delle due aveva scritto quei biglietti."
+  },
+  {
+   "sfondo": "tramonto",
+   "durata": 4.5,
+   "attori": [
+    {
+     "chi": "sara",
+     "x": 0.25,
+     "azione": "idle",
+     "faccia": "smile"
+    },
+    {
+     "chi": "marco",
+     "x": 0.5,
+     "azione": "idle",
+     "faccia": "shock"
+    },
+    {
+     "chi": "elisa",
+     "x": 0.75,
+     "azione": "idle",
+     "faccia": "smile",
+     "verso": -1
+    }
+   ],
+   "chat": [
+    [
+     "???",
+     "sei speciale. firmato Marco",
+     "#ff6fa0"
+    ]
+   ],
+   "testo": "Anzi: anche loro ricevevano biglietti… firmati \"Marco\"!",
+   "effetti": [
+    "zoom"
+   ]
+  },
+  {
+   "sfondo": "parco_giorno",
+   "durata": 4.5,
+   "attori": [
+    {
+     "chi": "sara",
+     "x": 0.1,
+     "azione": "walk",
+     "faccia": "smile",
+     "x_fine": 0.3
+    },
+    {
+     "chi": "marco",
+     "x": 0.3,
+     "azione": "walk",
+     "faccia": "smile",
+     "x_fine": 0.5
+    },
+    {
+     "chi": "elisa",
+     "x": 0.5,
+     "azione": "walk",
+     "faccia": "smile",
+     "x_fine": 0.7
+    }
+   ],
+   "testo": "Allora abbiamo deciso di indagare. Insieme."
+  },
+  {
+   "sfondo": "scuola",
+   "durata": 4.5,
+   "attori": [
+    {
+     "chi": "marco",
+     "x": 0.3,
+     "azione": "idle",
+     "faccia": "neutral"
+    },
+    {
+     "chi": "elisa",
+     "x": 0.6,
+     "azione": "idle",
+     "faccia": "neutral",
+     "verso": -1
+    }
+   ],
+   "testo": "Abbiamo confrontato la calligrafia con i quaderni della classe."
+  },
+  {
+   "sfondo": "scuola",
+   "durata": 5,
+   "attori": [
+    {
+     "chi": "marco",
+     "x": 0.2,
+     "azione": "idle",
+     "faccia": "shock"
+    },
+    {
+     "chi": "elisa",
+     "x": 0.4,
+     "azione": "idle",
+     "faccia": "shock"
+    },
+    {
+     "chi": "leo",
+     "x": 0.75,
+     "azione": "idle",
+     "faccia": "sad",
+     "appare": 0.3,
+     "verso": -1
+    }
+   ],
+   "testo": "Identica. Era il quaderno del timido Leo.",
+   "effetti": [
+    "zoom"
+   ]
+  },
+  {
+   "sfondo": "tramonto",
+   "durata": 3.5,
+   "effetti": [
+    "buio"
+   ],
+   "testo": "Perché l'ha fatto? Iscriviti per la parte 3!",
+   "testo_y": 960,
+   "testo_colore": "#ffd23f"
+  }
+ ]
+}

@@ -155,6 +155,30 @@ def _(c):
     baseplate(c, '#e8c77a')
     box(c, 60, GROUND_Y - 70, 120, 70, (0.55, 0.55, 0.6), 8)  # scoglio
 
+@bg('isola')
+def _(c):
+    # piccola isola al tramonto: mare a blocchi sul fondo, palme, vecchia tenda a gradini
+    sky(c, '#ff8a5c', '#ffd59a'); sun(c, 180, 760, 85)
+    sea_top = 980
+    c.set_source_rgb(*rgb('#1f6fb2')); c.rectangle(0, sea_top, W, GROUND_Y - sea_top); c.fill()
+    for row, y in enumerate(range(sea_top + 25, GROUND_Y - 120, 60)):
+        for x in range(10 + (row % 2) * 60, W, 140):
+            c.set_source_rgba(1, 1, 1, 0.22); c.rectangle(x, y, 70, 10); c.fill()
+    box(c, -20, GROUND_Y - 130, W + 40, 140, (0.91, 0.78, 0.48), 10, shade=False)  # riva
+    for px, ph in ((120, 520), (960, 460)):  # palme
+        for i in range(6):
+            box(c, px - 22 + (i % 2) * 6, GROUND_Y - 90 - (i + 1) * ph / 6, 44, ph / 6 + 4, (0.5, 0.32, 0.17), 4, shade=False)
+        top = GROUND_Y - 90 - ph
+        for dx, dy, w_ in ((-150, 10, 160), (0, -30, 150), (110, 10, 160), (-60, -60, 120)):
+            box(c, px + dx - 20, top + dy, w_, 50, (0.18, 0.55, 0.22), 10)
+    # vecchia tenda a gradini (tela scolorita)
+    tx, ty = 600, GROUND_Y - 60
+    for i in range(5):
+        w_ = 300 - i*56
+        box(c, tx + i*28, ty - (i + 1)*56, w_, 58, (0.62, 0.55, 0.38), 4, shade=False)
+    box(c, tx + 120, ty - 120, 60, 120, (0.2, 0.15, 0.1), 4, shade=False)
+    baseplate(c, '#e8c77a')
+
 @bg('ascensore')
 def _(c):
     # cabina metallica a pannelli, pulsantiera a destra con il misterioso tasto 13

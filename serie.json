@@ -38,9 +38,20 @@
           "video_id": "3rTpcppRTf4",
           "riassunto": "Teo, ragazzo nuovo e pallido, non risulta nell'appello e solo Giulia lo vede; nella foto di classe del 1996 c'è lui identico; alle spalle di Giulia sussurra il suo nome.",
           "caricamento": "Caricato il 16/12 da YouTube Studio (limite Windsor), programmato alle 13:00"
+        },
+        {
+          "n": 2,
+          "data": "2026-12-22",
+          "ora": "16:00",
+          "file": "2026-12-22_1_compagno_di_banco_p2",
+          "video_id": null,
+          "riassunto": "Teo racconta di essere sparito nel 1996 durante un nascondino; nella sua cartella Giulia trova la foto di classe di quest'anno, ma lei non c'è più."
         }
       ],
-      "stato": "in corso"
+      "stato": "in corso",
+      "uscite_previste": {
+        "p3": "2026-12-25 13:00"
+      }
     },
     {
       "id": "B",
@@ -62,6 +73,12 @@
           "maglia": "#4db6ac",
           "pantaloni": "#37474f",
           "capelli": "#d4a017"
+        },
+        "leo": {
+          "maglia": "#7e57c2",
+          "pantaloni": "#212121",
+          "capelli": "#3e2723",
+          "nota": "entra in p2"
         }
       },
       "ambientazione": "parco_giorno e tramonto",
@@ -79,9 +96,20 @@
           "video_id": "45xFclx-r2s",
           "riassunto": "Marco riceve biglietti anonimi con un cuoricino rosa; sospetta Sara e la migliore amica Elisa; all'appuntamento al tramonto alla panchina ci sono entrambe.",
           "caricamento": "Caricato il 16/12 da YouTube Studio (limite Windsor), programmato alle 18:00"
+        },
+        {
+          "n": 2,
+          "data": "2026-12-22",
+          "ora": "18:00",
+          "file": "2026-12-22_2_biglietti_segreti_p2",
+          "video_id": null,
+          "riassunto": "Sara ed Elisa non hanno scritto i biglietti e anzi ne ricevevano di firmati 'Marco'; indagando insieme scoprono che la calligrafia è quella del timido Leo."
         }
       ],
-      "stato": "in corso"
+      "stato": "in corso",
+      "uscite_previste": {
+        "p3": "2026-12-25 18:00"
+      }
     },
     {
       "id": "C",
@@ -115,9 +143,20 @@
           "video_id": "iUxPxJnyt7Y",
           "riassunto": "Nico e Bea trovano la mappa di un'isola che appare solo al tramonto; vedono segnali di luce e impronte quadrate; una bottiglia porta un biglietto scritto con la calligrafia di Nico e datato domani.",
           "caricamento": "Caricato il 16/12 da YouTube Studio (limite Windsor), programmato alle 21:00"
+        },
+        {
+          "n": 2,
+          "data": "2026-12-22",
+          "ora": "21:00",
+          "file": "2026-12-22_3_isola_del_tramonto_p2",
+          "video_id": null,
+          "riassunto": "Il biglietto dice 'Non prendete la barca blu'; Nico e Bea raggiungono l'isola su una zattera a blocchi e trovano una vecchia tenda e lo zaino del nonno (estate 1976) con la stessa mappa."
         }
       ],
-      "stato": "in corso"
+      "stato": "in corso",
+      "uscite_previste": {
+        "p3": "2026-12-25 21:00"
+      }
     },
     {
       "id": "D",
@@ -161,10 +200,11 @@
         }
       ],
       "uscite_previste": {
-        "p2": "2026-12-20 18:00",
-        "p3": "2026-12-23 21:00"
+        "p2": "2026-12-23 18:00",
+        "p3": "2026-12-26 21:00"
       },
-      "stato": "in corso"
+      "stato": "in corso",
+      "nota_ritardo": "p2 prevista il 20/12 non prodotta (nessun giro 18-21/12): spostata al 23/12 18:00, p3 al 26/12 21:00"
     }
   ],
   "palinsesto_avvio": {
@@ -174,6 +214,11 @@
       "C p2 21:00"
     ],
     "2026-12-22": [
+      "A p2 16:00 (slot 13:00 già passato)",
+      "B p2 18:00",
+      "C p2 21:00"
+    ],
+    "2026-12-25": [
       "A p3 13:00",
       "B p3 18:00",
       "C p3 21:00"
@@ -211,5 +256,9 @@
   ],
   "statistiche": {
     "2026-12-17": "Views Studio alle 9:45: A p1 1.088, B p1 1.034, C p1 1.012"
+  },
+  "nota_22_12": "I giri del 18-21/12 non sono partiti: nessuna parte 2 era uscita. Il 22/12 escono quindi le PARTI 2 di A, B, C (invece delle parti 3) e le parti 3 slittano al 25/12. La serie del 18/12 e le autoconclusive del 18-21/12 non sono mai state prodotte.",
+  "sfondi_aggiunti": {
+    "2026-12-22": "isola"
   }
 }

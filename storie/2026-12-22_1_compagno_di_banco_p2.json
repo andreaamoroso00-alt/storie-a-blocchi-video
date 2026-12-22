@@ -1,0 +1,178 @@
+{
+ "titolo": "Il compagno di banco (Parte 2)",
+ "umore": "horror",
+ "hud": "Classe 2B",
+ "gancio": "PARTE 2: il segreto di Teo…",
+ "personaggi": {
+  "giulia": {
+   "maglia": "#8e44ad",
+   "pantaloni": "#2d2d44",
+   "capelli": "#1a1a1a"
+  },
+  "teo": {
+   "maglia": "#9a9a8a",
+   "pantaloni": "#5b4632",
+   "capelli": "#c9a227",
+   "pelle": "#e9e2c4"
+  },
+  "prof": {
+   "maglia": "#2e7d32",
+   "pantaloni": "#333333",
+   "capelli": "#8a8a8a"
+  }
+ },
+ "scene": [
+  {
+   "sfondo": "scuola",
+   "durata": 3.5,
+   "attori": [
+    {
+     "chi": "giulia",
+     "x": 0.3,
+     "azione": "idle",
+     "faccia": "neutral"
+    },
+    {
+     "chi": "teo",
+     "x": 0.7,
+     "azione": "idle",
+     "faccia": "smile"
+    }
+   ],
+   "testo": "Prima: solo io vedo Teo. Ed era nella foto del 1996.",
+   "effetti": [
+    "buio"
+   ]
+  },
+  {
+   "sfondo": "scuola",
+   "durata": 4.5,
+   "attori": [
+    {
+     "chi": "giulia",
+     "x": 0.3,
+     "azione": "idle",
+     "faccia": "neutral"
+    },
+    {
+     "chi": "teo",
+     "x": 0.7,
+     "azione": "idle",
+     "faccia": "sad",
+     "verso": -1
+    }
+   ],
+   "chat": [
+    [
+     "Teo",
+     "giocavamo a nascondino...",
+     "#c9a227"
+    ]
+   ],
+   "testo": "Teo mi ha raccontato cosa gli è successo."
+  },
+  {
+   "sfondo": "scuola",
+   "durata": 4.5,
+   "attori": [
+    {
+     "chi": "teo",
+     "x": 0.5,
+     "azione": "idle",
+     "faccia": "sad"
+    }
+   ],
+   "chat": [
+    [
+     "Teo",
+     "mi sono nascosto benissimo",
+     "#c9a227"
+    ],
+    [
+     "Teo",
+     "nessuno mi ha mai trovato",
+     "#c9a227"
+    ]
+   ],
+   "testo": "Quel giorno sparì. Nessuno lo trovò mai più.",
+   "effetti": [
+    "buio",
+    "zoom"
+   ]
+  },
+  {
+   "sfondo": "interno_buio",
+   "durata": 4.5,
+   "attori": [
+    {
+     "chi": "giulia",
+     "x": 0.15,
+     "azione": "walk",
+     "faccia": "neutral",
+     "x_fine": 0.4
+    }
+   ],
+   "chat": [
+    [
+     "Teo",
+     "la mia cartella è ancora lì",
+     "#c9a227"
+    ]
+   ],
+   "testo": "Mi ha chiesto di cercare la sua cartella nel ripostiglio."
+  },
+  {
+   "sfondo": "interno_buio",
+   "durata": 4.5,
+   "attori": [
+    {
+     "chi": "giulia",
+     "x": 0.4,
+     "azione": "scared",
+     "faccia": "shock"
+    }
+   ],
+   "testo": "Dentro c'era una foto di classe. Ma di quest'anno.",
+   "effetti": [
+    "zoom",
+    "sfarfallio"
+   ]
+  },
+  {
+   "sfondo": "interno_buio",
+   "durata": 5,
+   "attori": [
+    {
+     "chi": "giulia",
+     "x": 0.3,
+     "azione": "scared",
+     "faccia": "shock"
+    },
+    {
+     "chi": "teo",
+     "x": 0.72,
+     "azione": "idle",
+     "faccia": "glow",
+     "appare": 0.35,
+     "verso": -1
+    }
+   ],
+   "testo": "C'erano tutti. Tranne me.",
+   "effetti": [
+    "buio",
+    "tremore",
+    "flash_rosso"
+   ]
+  },
+  {
+   "sfondo": "scuola",
+   "durata": 3.5,
+   "effetti": [
+    "buio"
+   ],
+   "testo": "Sto sparendo io? Iscriviti per la parte 3!",
+   "testo_y": 960,
+   "testo_colore": "#ffd23f"
+  }
+ ]
+}

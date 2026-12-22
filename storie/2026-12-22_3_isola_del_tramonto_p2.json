@@ -1,0 +1,188 @@
+{
+ "titolo": "L'isola del tramonto (Parte 2)",
+ "umore": "avventura",
+ "gancio": "PARTE 2: andiamo sull'isola!",
+ "personaggi": {
+  "nico": {
+   "maglia": "#43a047",
+   "pantaloni": "#1b2a49",
+   "capelli": "#222222"
+  },
+  "bea": {
+   "maglia": "#fdd835",
+   "pantaloni": "#c62828",
+   "capelli": "#8d4b2a"
+  }
+ },
+ "scene": [
+  {
+   "sfondo": "spiaggia",
+   "durata": 3.5,
+   "attori": [
+    {
+     "chi": "nico",
+     "x": 0.35,
+     "azione": "idle",
+     "faccia": "shock"
+    },
+    {
+     "chi": "bea",
+     "x": 0.6,
+     "azione": "idle",
+     "faccia": "smile",
+     "verso": -1
+    }
+   ],
+   "testo": "Prima: un'isola che appare al tramonto e un mio biglietto… di domani."
+  },
+  {
+   "sfondo": "spiaggia",
+   "durata": 4.5,
+   "attori": [
+    {
+     "chi": "nico",
+     "x": 0.35,
+     "azione": "idle",
+     "faccia": "neutral"
+    },
+    {
+     "chi": "bea",
+     "x": 0.6,
+     "azione": "idle",
+     "faccia": "shock",
+     "verso": -1
+    }
+   ],
+   "chat": [
+    [
+     "Biglietto",
+     "NON prendete la barca blu",
+     "#ffb347"
+    ]
+   ],
+   "testo": "Il biglietto diceva solo questo."
+  },
+  {
+   "sfondo": "spiaggia",
+   "durata": 4.5,
+   "attori": [
+    {
+     "chi": "nico",
+     "x": 0.4,
+     "azione": "idle",
+     "faccia": "shock"
+    },
+    {
+     "chi": "bea",
+     "x": 0.65,
+     "azione": "idle",
+     "faccia": "shock",
+     "verso": -1
+    }
+   ],
+   "testo": "Sulla riva c'era davvero una barca blu. L'abbiamo lasciata lì."
+  },
+  {
+   "sfondo": "spiaggia",
+   "durata": 4.5,
+   "attori": [
+    {
+     "chi": "nico",
+     "x": 0.35,
+     "azione": "jump",
+     "faccia": "smile"
+    },
+    {
+     "chi": "bea",
+     "x": 0.6,
+     "azione": "jump",
+     "faccia": "smile",
+     "verso": -1
+    }
+   ],
+   "testo": "Così abbiamo costruito una zattera tutta a blocchi."
+  },
+  {
+   "sfondo": "spiaggia",
+   "durata": 4.5,
+   "attori": [
+    {
+     "chi": "nico",
+     "x": 0.2,
+     "azione": "run",
+     "faccia": "smile",
+     "x_fine": 0.55
+    },
+    {
+     "chi": "bea",
+     "x": 0.05,
+     "azione": "run",
+     "faccia": "smile",
+     "x_fine": 0.4
+    }
+   ],
+   "testo": "Al tramonto abbiamo remato fino all'isola."
+  },
+  {
+   "sfondo": "isola",
+   "durata": 4.5,
+   "attori": [
+    {
+     "chi": "nico",
+     "x": 0.2,
+     "azione": "walk",
+     "faccia": "neutral",
+     "x_fine": 0.35
+    },
+    {
+     "chi": "bea",
+     "x": 0.05,
+     "azione": "walk",
+     "faccia": "neutral",
+     "x_fine": 0.2
+    }
+   ],
+   "testo": "Sull'isola c'era una vecchia tenda. E uno zaino."
+  },
+  {
+   "sfondo": "isola",
+   "durata": 5,
+   "attori": [
+    {
+     "chi": "nico",
+     "x": 0.3,
+     "azione": "scared",
+     "faccia": "shock"
+    },
+    {
+     "chi": "bea",
+     "x": 0.15,
+     "azione": "scared",
+     "faccia": "shock"
+    }
+   ],
+   "chat": [
+    [
+     "Zaino",
+     "Nonno Aldo - estate 1976",
+     "#ffb347"
+    ]
+   ],
+   "testo": "Era lo zaino del nonno. Dentro, la stessa mappa.",
+   "effetti": [
+    "zoom",
+    "tremore"
+   ]
+  },
+  {
+   "sfondo": "isola",
+   "durata": 3.5,
+   "effetti": [
+    "buio"
+   ],
+   "testo": "Che ci faceva qui il nonno? Iscriviti per la parte 3!",
+   "testo_y": 960,
+   "testo_colore": "#ffd23f"
+  }
+ ]
+}
