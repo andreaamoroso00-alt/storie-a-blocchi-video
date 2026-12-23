@@ -202,15 +202,78 @@
           "video_id": "FPkntKX8jhg",
           "riassunto": "Luca scopre che l'ascensore del suo palazzo di 12 piani ha il tasto 13; Irene gli dice di non premerlo; a mezzanotte l'ascensore lo porta da solo al 13° piano, dove una porta ha una targhetta col suo nome.",
           "caricamento": "Caricato il 17/12 da YouTube Studio, programmato alle 13:00",
-          "titolo_yt": "🔍 L'ascensore ha il tasto 13… (Parte 1) #shorts"
+          "titolo_yt": "🔍 L'ascensore ha il tasto 13… (Parte 1) #shorts",
+          "nota_descrizione": "23/12: descrizione della p1 riscritta (aggiunto link parte successiva; testo ricostruito)"
+        },
+        {
+          "n": 2,
+          "data": "2026-12-23",
+          "ora": "18:00",
+          "file": "2026-12-23_2_tasto_13_p2",
+          "video_id": "tsjlvgYsW6A",
+          "riassunto": "Al piano 13 Luca trova una stanza piena di oggetti persi dagli inquilini (anche l'orsetto di Irene) e un biglietto: 'Riporta tutto entro l'alba'; dall'ombra esce Irene: ci va da tre anni e prima la targhetta aveva il suo nome.",
+          "titolo_yt": "🔍 Cosa c'è al piano 13? (Parte 2) #shorts",
+          "caricamento": "Caricato il 23/12 da YouTube Studio, programmato con Windsor"
         }
       ],
       "uscite_previste": {
-        "p2": "2026-12-23 18:00",
         "p3": "2026-12-26 21:00"
       },
       "stato": "in corso",
       "nota_ritardo": "p2 prevista il 20/12 non prodotta (nessun giro 18-21/12): spostata al 23/12 18:00, p3 al 26/12 21:00"
+    },
+    {
+      "id": "E",
+      "titolo": "La recita di Natale",
+      "slug": "recita_di_natale",
+      "genere": "scuola",
+      "personaggi": {
+        "nina": {
+          "maglia": "#26c6da",
+          "pantaloni": "#4a148c",
+          "capelli": "#c62828"
+        },
+        "alice": {
+          "maglia": "#aed581",
+          "pantaloni": "#5d4037",
+          "capelli": "#3e2723",
+          "nota": "migliore amica"
+        },
+        "maestra": {
+          "maglia": "#8d6e63",
+          "pantaloni": "#263238",
+          "capelli": "#bdbdbd"
+        },
+        "tommi": {
+          "maglia": "#ffca28",
+          "pantaloni": "#1565c0",
+          "capelli": "#c62828",
+          "nota": "fratellino di Nina, sempre scala 0.75"
+        }
+      },
+      "ambientazione": "scuola (hud 'Classe 2C'), cucina di casa (sfondo 'cucina' aggiunto il 23/12), spogliatoio (interno_buio)",
+      "scaletta": {
+        "p1": "Nina, la più timida, viene scelta come stella della recita di Natale; lo dice al fratellino Tommi che non sorride; spariscono copione e costume; biglietto 'Lascia la parte o dirò il tuo segreto'; il segreto lo sa solo la famiglia.",
+        "p2": "Nina confida ad Alice il segreto: due anni fa, a un'altra recita, si bloccò sul palco e scoppiò a piangere. Preparano una trappola: costume nuovo e brillantini sulla maniglia dell'armadietto. Colpo: la mano piena di brillantini è quella di Tommi.",
+        "p3": "Tommi confessa: voleva proteggerla, aveva paura che piangesse di nuovo e ridessero di lei. Nina lo abbraccia: 'Stavolta ci provo'. Alla recita salta la luce; Nina canta al buio con una torcia e tutti la seguono. Colpo finale: applausi, e in prima fila Tommi alza un cartello 'È MIA SORELLA'."
+      },
+      "parti": [
+        {
+          "n": 1,
+          "data": "2026-12-23",
+          "ora": "13:00",
+          "file": "2026-12-23_1_recita_di_natale_p1",
+          "video_id": "AUFdamr7l_c",
+          "riassunto": "Nina, la più timida della 2C, diventa la stella della recita di Natale; il fratellino Tommi non sorride; spariscono copione e costume; un biglietto minaccia di svelare il suo segreto, che conosce solo la famiglia.",
+          "titolo_yt": "🎭 Qualcuno vuole rovinare la mia recita (Parte 1) #shorts",
+          "caricamento": "Caricato il 23/12 da YouTube Studio, programmato con Windsor"
+        }
+      ],
+      "stato": "in corso",
+      "uscite_previste": {
+        "p2": "2026-12-26 18:00",
+        "p3": "2026-12-29 21:00"
+      }
     }
   ],
   "palinsesto_avvio": {
@@ -258,14 +321,31 @@
         "pia",
         "samu"
       ]
+    },
+    {
+      "data": "2026-12-23",
+      "ora": "21:00",
+      "file": "2026-12-23_3_cenone_segreto",
+      "titolo": "Ho cucinato il cenone di Natale in segreto",
+      "genere": "commedia",
+      "video_id": "-JYl3JeyZg4",
+      "trama": "Gabri prepara di nascosto il cenone di Natale tra mille disastri; alle otto mamma, papà e nonno arrivano ognuno con il proprio cenone segreto: quattro cenoni, invitano tutto il palazzo.",
+      "personaggi": [
+        "gabri",
+        "mamma",
+        "papa",
+        "nonno"
+      ]
     }
   ],
   "statistiche": {
     "2026-12-17": "Views Studio alle 9:45: A p1 1.088, B p1 1.034, C p1 1.012",
-    "2026-12-22": "Views alle 14:30: A p1 1.171, B p1 1.223, C p1 1.085, D p1 966, nonna 1.212, festa 1.175"
+    "2026-12-22": "Views alle 14:30: A p1 1.171, B p1 1.223, C p1 1.085, D p1 966, nonna 1.212, festa 1.175",
+    "2026-12-23": "Views alle 9:45 (Windsor): A p1 1.171, B p1 1.223, C p1 1.085, D p1 967, nonna 1.213, festa 1.175, A p2 225, B p2 432, C p2 192"
   },
   "nota_22_12": "I giri del 18-21/12 non sono partiti: nessuna parte 2 era uscita. Il 22/12 escono quindi le PARTI 2 di A, B, C (invece delle parti 3) e le parti 3 slittano al 25/12. La serie del 18/12 e le autoconclusive del 18-21/12 non sono mai state prodotte.",
   "sfondi_aggiunti": {
-    "2026-12-22": "isola"
+    "2026-12-22": "isola",
+    "2026-12-23": "cucina"
   }
 }
