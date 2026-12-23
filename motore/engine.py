@@ -217,6 +217,46 @@ def _(c):
     for y in range(GROUND_Y, H, 135):
         c.set_source_rgba(1, 1, 1, 0.08); c.rectangle(0, y, W, 4); c.fill()
 
+@bg('cucina')
+def _(c):
+    # cucina di casa la sera di Natale: piastrelle, finestra con neve, piano cottura, alberello a blocchi
+    c.set_source_rgb(*rgb('#f3e3c3')); c.rectangle(0, 0, W, GROUND_Y); c.fill()
+    for y in range(GROUND_Y - 420, GROUND_Y, 70):  # piastrelle
+        for x in range(0, W, 70):
+            c.set_source_rgba(0, 0, 0, 0.06); c.rectangle(x, y, 66, 66); c.fill()
+    # finestra notturna con neve
+    box(c, 90, 520, 300, 300, (0.09, 0.12, 0.25), 6, shade=False)
+    rnd = random.Random(7)
+    for _ in range(40):
+        c.set_source_rgba(1, 1, 1, 0.85); s = rnd.choice([6, 8, 10])
+        c.rectangle(rnd.uniform(100, 380), rnd.uniform(530, 810), s, s); c.fill()
+    c.set_source_rgba(0.95, 0.95, 0.95, 1); c.rectangle(236, 520, 8, 300); c.fill(); c.rectangle(90, 666, 300, 8); c.fill()
+    # festone di lucine sopra la finestra e lungo la parete
+    cols = [(1, 0.25, 0.25), (1, 0.85, 0.2), (0.3, 0.8, 0.35), (0.3, 0.6, 1)]
+    for i, x in enumerate(range(60, W, 70)):
+        c.set_source_rgb(*cols[i % 4]); c.rectangle(x, 470 + (i % 2) * 14, 22, 22); c.fill()
+    # mobili bassi e piano cottura
+    box(c, -10, GROUND_Y - 300, 760, 300, (0.55, 0.36, 0.2), 6)
+    box(c, -10, GROUND_Y - 320, 760, 30, (0.85, 0.85, 0.82), 4, shade=False)
+    box(c, 430, GROUND_Y - 260, 260, 200, (0.15, 0.15, 0.17), 6, shade=False)  # forno
+    box(c, 455, GROUND_Y - 235, 210, 120, (0.95, 0.55, 0.2), 6, shade=False)
+    for x in (80, 250):  # pentole
+        box(c, x, GROUND_Y - 410, 130, 90, (0.7, 0.72, 0.75), 8)
+        box(c, x + 50, GROUND_Y - 430, 30, 22, (0.3, 0.3, 0.3), 4, shade=False)
+    # alberello di Natale a blocchi a destra
+    tx = 900
+    box(c, tx - 22, GROUND_Y - 110, 44, 110, (0.45, 0.28, 0.15), 4)
+    for i, w_ in enumerate((300, 240, 180, 120)):
+        box(c, tx - w_/2, GROUND_Y - 200 - i*110, w_, 120, (0.12, 0.5, 0.22), 8)
+    for i, (dx, dy) in enumerate(((-90, -170), (60, -230), (-40, -300), (50, -390), (-20, -470))):
+        c.set_source_rgb(*cols[i % 4]); c.rectangle(tx + dx, GROUND_Y + dy, 26, 26); c.fill()
+    box(c, tx - 32, GROUND_Y - 590, 64, 64, (1, 0.85, 0.2), 10, shade=False)  # stella
+    # pavimento a scacchi
+    c.set_source_rgb(*rgb('#d9d4cc')); c.rectangle(0, GROUND_Y, W, H - GROUND_Y); c.fill()
+    for row, y in enumerate(range(GROUND_Y, H, 90)):
+        for x in range((row % 2) * 90, W, 180):
+            c.set_source_rgba(0.35, 0.1, 0.1, 0.35); c.rectangle(x, y, 90, 90); c.fill()
+
 # ---------------- personaggi ----------------
 def avatar(c, x, scale, shirt, pants, t, action='idle', face='smile', facing=1, alpha=1.0, skin=SKIN, hair=None):
     s = scale

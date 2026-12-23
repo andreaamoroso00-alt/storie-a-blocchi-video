@@ -1,0 +1,237 @@
+{
+ "titolo": "Il cenone segreto",
+ "umore": "commedia",
+ "gancio": "Ho cucinato il cenone di Natale. In segreto.",
+ "personaggi": {
+  "gabri": {
+   "maglia": "#29b6f6",
+   "pantaloni": "#3e2723",
+   "capelli": "#fbc02d"
+  },
+  "mamma": {
+   "maglia": "#ab47bc",
+   "pantaloni": "#212121",
+   "capelli": "#4e342e"
+  },
+  "papa": {
+   "maglia": "#66bb6a",
+   "pantaloni": "#455a64",
+   "capelli": "#212121"
+  },
+  "nonno": {
+   "maglia": "#8d6e63",
+   "pantaloni": "#37474f",
+   "capelli": "#e0e0e0"
+  }
+ },
+ "scene": [
+  {
+   "sfondo": "cucina",
+   "durata": 4.5,
+   "attori": [
+    {
+     "chi": "gabri",
+     "x": 0.4,
+     "azione": "jump",
+     "faccia": "smile"
+    }
+   ],
+   "testo": "Piano segreto: preparare il cenone da solo e stupire tutti."
+  },
+  {
+   "sfondo": "cucina",
+   "durata": 4.5,
+   "attori": [
+    {
+     "chi": "gabri",
+     "x": 0.2,
+     "azione": "run",
+     "faccia": "smile",
+     "x_fine": 0.6
+    }
+   ],
+   "testo": "Lasagne, arrosto e panettone fatto in casa. Che ci vuole?"
+  },
+  {
+   "sfondo": "cucina",
+   "durata": 4.5,
+   "attori": [
+    {
+     "chi": "gabri",
+     "x": 0.4,
+     "azione": "scared",
+     "faccia": "shock"
+    }
+   ],
+   "testo": "Il forno ha fatto PUF. La cucina era una nuvola.",
+   "effetti": [
+    "tremore",
+    "sfarfallio"
+   ]
+  },
+  {
+   "sfondo": "cucina",
+   "durata": 4.5,
+   "attori": [
+    {
+     "chi": "gabri",
+     "x": 0.4,
+     "azione": "idle",
+     "faccia": "sad"
+    }
+   ],
+   "testo": "Alle otto però era tutto pronto. Più o meno.",
+   "chat": [
+    [
+     "Mamma",
+     "arriviamo alle otto!",
+     "#ce93d8"
+    ]
+   ]
+  },
+  {
+   "sfondo": "cucina",
+   "durata": 4.5,
+   "attori": [
+    {
+     "chi": "gabri",
+     "x": 0.3,
+     "azione": "idle",
+     "faccia": "shock"
+    },
+    {
+     "chi": "mamma",
+     "x": 1.1,
+     "azione": "walk",
+     "faccia": "shock",
+     "x_fine": 0.68,
+     "verso": -1
+    }
+   ],
+   "testo": "Mamma è entrata con… una teglia di lasagne?!"
+  },
+  {
+   "sfondo": "cucina",
+   "durata": 4.5,
+   "attori": [
+    {
+     "chi": "gabri",
+     "x": 0.15,
+     "azione": "idle",
+     "faccia": "shock",
+     "scala": 0.85
+    },
+    {
+     "chi": "mamma",
+     "x": 0.38,
+     "azione": "idle",
+     "faccia": "shock",
+     "scala": 0.85,
+     "verso": -1
+    },
+    {
+     "chi": "papa",
+     "x": 0.62,
+     "azione": "idle",
+     "faccia": "neutral",
+     "scala": 0.85,
+     "verso": -1
+    },
+    {
+     "chi": "nonno",
+     "x": 0.85,
+     "azione": "idle",
+     "faccia": "smile",
+     "scala": 0.85,
+     "verso": -1
+    }
+   ],
+   "testo": "Dietro di lei papà con l'arrosto. E il nonno col panettone.",
+   "effetti": [
+    "zoom"
+   ]
+  },
+  {
+   "sfondo": "cucina",
+   "durata": 4.5,
+   "attori": [
+    {
+     "chi": "gabri",
+     "x": 0.15,
+     "azione": "scared",
+     "faccia": "shock",
+     "scala": 0.85
+    },
+    {
+     "chi": "mamma",
+     "x": 0.38,
+     "azione": "scared",
+     "faccia": "shock",
+     "scala": 0.85,
+     "verso": -1
+    },
+    {
+     "chi": "papa",
+     "x": 0.62,
+     "azione": "scared",
+     "faccia": "shock",
+     "scala": 0.85,
+     "verso": -1
+    },
+    {
+     "chi": "nonno",
+     "x": 0.85,
+     "azione": "scared",
+     "faccia": "shock",
+     "scala": 0.85,
+     "verso": -1
+    }
+   ],
+   "testo": "Avevamo avuto TUTTI la stessa idea segreta.",
+   "effetti": [
+    "tremore"
+   ]
+  },
+  {
+   "sfondo": "cucina",
+   "durata": 5.0,
+   "attori": [
+    {
+     "chi": "gabri",
+     "x": 0.15,
+     "azione": "jump",
+     "faccia": "smile",
+     "scala": 0.85
+    },
+    {
+     "chi": "mamma",
+     "x": 0.38,
+     "azione": "jump",
+     "faccia": "smile",
+     "scala": 0.85,
+     "verso": -1
+    },
+    {
+     "chi": "papa",
+     "x": 0.62,
+     "azione": "jump",
+     "faccia": "smile",
+     "scala": 0.85,
+     "verso": -1
+    },
+    {
+     "chi": "nonno",
+     "x": 0.85,
+     "azione": "wave",
+     "faccia": "smile",
+     "scala": 0.85,
+     "verso": -1
+    }
+   ],
+   "testo": "Quattro cenoni. Abbiamo invitato tutto il palazzo. Buon Natale!",
+   "effetti": [
+    "cuori"
+   ]
+  }
+ ]
+}

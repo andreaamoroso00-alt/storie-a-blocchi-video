@@ -1,0 +1,185 @@
+{
+ "titolo": "La recita di Natale (Parte 1)",
+ "umore": "drammatico",
+ "hud": "Classe 2C",
+ "gancio": "Mi hanno scelta per la recita. Qualcuno non vuole.",
+ "personaggi": {
+  "nina": {
+   "maglia": "#26c6da",
+   "pantaloni": "#4a148c",
+   "capelli": "#c62828"
+  },
+  "alice": {
+   "maglia": "#aed581",
+   "pantaloni": "#5d4037",
+   "capelli": "#3e2723"
+  },
+  "maestra": {
+   "maglia": "#8d6e63",
+   "pantaloni": "#263238",
+   "capelli": "#bdbdbd"
+  },
+  "tommi": {
+   "maglia": "#ffca28",
+   "pantaloni": "#1565c0",
+   "capelli": "#c62828"
+  }
+ },
+ "scene": [
+  {
+   "sfondo": "scuola",
+   "durata": 4.5,
+   "attori": [
+    {
+     "chi": "nina",
+     "x": 0.35,
+     "azione": "idle",
+     "faccia": "sad"
+    },
+    {
+     "chi": "maestra",
+     "x": 0.72,
+     "azione": "idle",
+     "faccia": "neutral",
+     "verso": -1
+    }
+   ],
+   "testo": "Sono Nina, la più timida della classe. Non parlo quasi mai."
+  },
+  {
+   "sfondo": "scuola",
+   "durata": 4.5,
+   "attori": [
+    {
+     "chi": "nina",
+     "x": 0.3,
+     "azione": "idle",
+     "faccia": "shock"
+    },
+    {
+     "chi": "maestra",
+     "x": 0.72,
+     "azione": "wave",
+     "faccia": "smile",
+     "verso": -1
+    }
+   ],
+   "testo": "La stella della recita di Natale? La maestra ha scelto ME.",
+   "chat": [
+    [
+     "Maestra",
+     "la stella sarà… Nina!",
+     "#bcaaa4"
+    ]
+   ],
+   "effetti": [
+    "zoom"
+   ]
+  },
+  {
+   "sfondo": "cucina",
+   "durata": 4.5,
+   "attori": [
+    {
+     "chi": "nina",
+     "x": 0.3,
+     "azione": "jump",
+     "faccia": "smile"
+    },
+    {
+     "chi": "tommi",
+     "x": 0.62,
+     "azione": "idle",
+     "faccia": "neutral",
+     "verso": -1,
+     "scala": 0.75
+    }
+   ],
+   "testo": "L'ho detto a Tommi, il mio fratellino. Lui non ha sorriso."
+  },
+  {
+   "sfondo": "scuola",
+   "durata": 4.5,
+   "attori": [
+    {
+     "chi": "nina",
+     "x": 0.45,
+     "azione": "scared",
+     "faccia": "shock"
+    }
+   ],
+   "testo": "Il giorno dopo, il mio copione era sparito dallo zaino.",
+   "effetti": [
+    "zoom"
+   ]
+  },
+  {
+   "sfondo": "interno_buio",
+   "durata": 4.5,
+   "attori": [
+    {
+     "chi": "nina",
+     "x": 0.35,
+     "azione": "idle",
+     "faccia": "shock"
+    },
+    {
+     "chi": "alice",
+     "x": 0.65,
+     "azione": "idle",
+     "faccia": "sad",
+     "verso": -1
+    }
+   ],
+   "testo": "Poi il mio costume da stella: strappato in due.",
+   "effetti": [
+    "buio",
+    "tremore"
+   ]
+  },
+  {
+   "sfondo": "interno_buio",
+   "durata": 5.0,
+   "attori": [
+    {
+     "chi": "nina",
+     "x": 0.4,
+     "azione": "scared",
+     "faccia": "shock"
+    }
+   ],
+   "testo": "Nell'armadietto un biglietto: LASCIA LA PARTE O DIRÒ IL TUO SEGRETO.",
+   "effetti": [
+    "buio",
+    "zoom"
+   ]
+  },
+  {
+   "sfondo": "interno_buio",
+   "durata": 4.0,
+   "attori": [
+    {
+     "chi": "nina",
+     "x": 0.45,
+     "azione": "idle",
+     "faccia": "sad"
+    }
+   ],
+   "testo": "Ma il mio segreto lo conosce solo… la mia famiglia.",
+   "effetti": [
+    "buio",
+    "sfarfallio"
+   ]
+  },
+  {
+   "sfondo": "interno_buio",
+   "durata": 3.5,
+   "effetti": [
+    "buio"
+   ],
+   "testo": "Chi è stato? Iscriviti per la parte 2!",
+   "testo_y": 960,
+   "testo_colore": "#ffd23f"
+  }
+ ]
+}
