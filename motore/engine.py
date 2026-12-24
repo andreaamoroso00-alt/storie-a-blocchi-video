@@ -257,6 +257,27 @@ def _(c):
         for x in range((row % 2) * 90, W, 180):
             c.set_source_rgba(0.35, 0.1, 0.1, 0.35); c.rectangle(x, y, 90, 90); c.fill()
 
+@bg('neve_notte')
+def _(c):
+    # giardino innevato di notte: casa illuminata col tetto bianco, camino, abeti con la neve, fiocchi
+    sky(c, '#060a1a', '#27365e', stars=True, seed=11); moon(c, 170, 260, 65)
+    house(c, 300, w=520, h=420, col='#7a4a32', lit=True)
+    y = GROUND_Y - 420
+    box(c, 300 + 520 - 140, y - 250, 70, 150, (0.45, 0.2, 0.15), 4)  # camino
+    box(c, 300 + 520 - 150, y - 262, 90, 26, (0.96, 0.97, 1), 6, shade=False)
+    for i in range(5):  # neve sul tetto a gradini
+        box(c, 300 - 30 + i*40, y - i*60 - 6, 520 + 60 - i*80, 18, (0.96, 0.97, 1), 6, shade=False)
+    for tx in (110, 980):  # abeti innevati
+        box(c, tx - 20, GROUND_Y - 120, 40, 120, (0.3, 0.2, 0.12), 4)
+        for i, w_ in enumerate((220, 170, 120)):
+            box(c, tx - w_/2, GROUND_Y - 210 - i*100, w_, 110, (0.1, 0.32, 0.2), 8)
+            box(c, tx - w_/2 + 8, GROUND_Y - 210 - i*100, w_ - 16, 20, (0.95, 0.96, 1), 6, shade=False)
+    rnd = random.Random(5)
+    for _ in range(70):
+        c.set_source_rgba(1, 1, 1, rnd.uniform(0.5, 0.95)); s = rnd.choice([6, 8, 10])
+        c.rectangle(rnd.uniform(0, W), rnd.uniform(0, GROUND_Y - 40), s, s); c.fill()
+    baseplate(c, '#dfe8f2')
+
 # ---------------- personaggi ----------------
 def avatar(c, x, scale, shirt, pants, t, action='idle', face='smile', facing=1, alpha=1.0, skin=SKIN, hair=None):
     s = scale

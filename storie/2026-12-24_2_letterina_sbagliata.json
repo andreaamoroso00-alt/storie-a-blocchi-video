@@ -1,0 +1,166 @@
+{
+ "titolo": "La letterina sbagliata",
+ "umore": "amore",
+ "gancio": "Ho imbucato la letterina nella cassetta sbagliata.",
+ "personaggi": {
+  "ale": {
+   "maglia": "#ef5350",
+   "pantaloni": "#1a237e",
+   "capelli": "#3e2723"
+  },
+  "vale": {
+   "maglia": "#81d4fa",
+   "pantaloni": "#4e342e",
+   "capelli": "#212121"
+  },
+  "dani": {
+   "maglia": "#ffa726",
+   "pantaloni": "#33691e",
+   "capelli": "#6d4c41"
+  }
+ },
+ "scene": [
+  {
+   "sfondo": "interno_buio",
+   "durata": 4.5,
+   "testo": "Quest'anno a Babbo Natale ho chiesto una cosa sola.",
+   "attori": [
+    {
+     "chi": "ale",
+     "x": 0.45,
+     "azione": "idle",
+     "faccia": "smile"
+    }
+   ]
+  },
+  {
+   "sfondo": "interno_buio",
+   "durata": 4.5,
+   "testo": "«Il coraggio di dire a Vale che mi piace.»",
+   "attori": [
+    {
+     "chi": "ale",
+     "x": 0.45,
+     "azione": "idle",
+     "faccia": "love"
+    }
+   ],
+   "effetti": [
+    "zoom"
+   ],
+   "testo_colore": "#ffd54f"
+  },
+  {
+   "sfondo": "casa_notte",
+   "durata": 4.5,
+   "testo": "Mio cugino Dani l'ha imbucata per me. Nella cassetta del 7.",
+   "attori": [
+    {
+     "chi": "dani",
+     "x": 0.15,
+     "azione": "walk",
+     "faccia": "smile",
+     "x_fine": 0.5
+    }
+   ]
+  },
+  {
+   "sfondo": "casa_notte",
+   "durata": 4.5,
+   "testo": "Ma al civico 7… abita Vale!",
+   "attori": [
+    {
+     "chi": "ale",
+     "x": 0.45,
+     "azione": "scared",
+     "faccia": "shock"
+    }
+   ],
+   "effetti": [
+    "tremore"
+   ]
+  },
+  {
+   "sfondo": "interno_buio",
+   "durata": 4.0,
+   "testo": "Non ho dormito tutta la notte.",
+   "attori": [
+    {
+     "chi": "ale",
+     "x": 0.45,
+     "azione": "idle",
+     "faccia": "sad"
+    }
+   ],
+   "effetti": [
+    "buio"
+   ]
+  },
+  {
+   "sfondo": "tramonto",
+   "durata": 4.5,
+   "testo": "Il giorno dopo, Vale mi aspettava fuori. Con la mia letterina.",
+   "attori": [
+    {
+     "chi": "ale",
+     "x": 0.3,
+     "azione": "idle",
+     "faccia": "shock"
+    },
+    {
+     "chi": "vale",
+     "x": 0.7,
+     "azione": "idle",
+     "faccia": "smile",
+     "verso": -1
+    }
+   ]
+  },
+  {
+   "sfondo": "tramonto",
+   "durata": 4.5,
+   "testo": "Ha sorriso: «Anche tu piaci a me.»",
+   "attori": [
+    {
+     "chi": "ale",
+     "x": 0.35,
+     "azione": "idle",
+     "faccia": "love"
+    },
+    {
+     "chi": "vale",
+     "x": 0.65,
+     "azione": "idle",
+     "faccia": "love",
+     "verso": -1
+    }
+   ],
+   "effetti": [
+    "zoom"
+   ]
+  },
+  {
+   "sfondo": "tramonto",
+   "durata": 5.0,
+   "testo": "Il regalo più bello è arrivato prima di Natale.",
+   "attori": [
+    {
+     "chi": "ale",
+     "x": 0.42,
+     "azione": "hug",
+     "faccia": "love"
+    },
+    {
+     "chi": "vale",
+     "x": 0.58,
+     "azione": "hug",
+     "faccia": "love",
+     "verso": -1
+    }
+   ],
+   "effetti": [
+    "cuori"
+   ]
+  }
+ ]
+}

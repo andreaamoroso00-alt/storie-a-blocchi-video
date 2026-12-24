@@ -1,0 +1,212 @@
+{
+ "titolo": "Babbo Natale in giardino",
+ "umore": "avventura",
+ "gancio": "La vigilia ho trovato Babbo Natale incastrato nella neve.",
+ "personaggi": {
+  "rocco": {
+   "maglia": "#455a64",
+   "pantaloni": "#bf360c",
+   "capelli": "#ffcc80"
+  },
+  "babbo": {
+   "maglia": "#d32f2f",
+   "pantaloni": "#d32f2f",
+   "capelli": "#ffffff"
+  },
+  "mamma": {
+   "maglia": "#f48fb1",
+   "pantaloni": "#37474f",
+   "capelli": "#6d4c41"
+  }
+ },
+ "scene": [
+  {
+   "sfondo": "interno_buio",
+   "durata": 4.5,
+   "testo": "Vigilia, mezzanotte. Dal tetto: TUM! Poi un tonfo in giardino.",
+   "attori": [
+    {
+     "chi": "rocco",
+     "x": 0.45,
+     "azione": "scared",
+     "faccia": "shock"
+    }
+   ],
+   "effetti": [
+    "buio",
+    "tremore"
+   ]
+  },
+  {
+   "sfondo": "neve_notte",
+   "durata": 4.5,
+   "testo": "Sono uscito. Nella neve c'era un signore vestito di rosso!",
+   "attori": [
+    {
+     "chi": "rocco",
+     "x": 0.12,
+     "azione": "walk",
+     "faccia": "shock",
+     "x_fine": 0.3
+    },
+    {
+     "chi": "babbo",
+     "x": 0.72,
+     "azione": "scared",
+     "faccia": "shock",
+     "verso": -1
+    }
+   ]
+  },
+  {
+   "sfondo": "neve_notte",
+   "durata": 4.5,
+   "testo": "Era incastrato fino alle ginocchia, con un sacco enorme.",
+   "attori": [
+    {
+     "chi": "rocco",
+     "x": 0.3,
+     "azione": "idle",
+     "faccia": "shock"
+    },
+    {
+     "chi": "babbo",
+     "x": 0.68,
+     "azione": "scared",
+     "faccia": "sad",
+     "verso": -1
+    }
+   ],
+   "effetti": [
+    "zoom"
+   ]
+  },
+  {
+   "sfondo": "neve_notte",
+   "durata": 4.5,
+   "testo": "Ho tirato con tutte le mie forze. Uno, due… TRE!",
+   "attori": [
+    {
+     "chi": "rocco",
+     "x": 0.42,
+     "azione": "hug",
+     "faccia": "shock"
+    },
+    {
+     "chi": "babbo",
+     "x": 0.62,
+     "azione": "hug",
+     "faccia": "shock",
+     "verso": -1
+    }
+   ],
+   "effetti": [
+    "tremore"
+   ]
+  },
+  {
+   "sfondo": "neve_notte",
+   "durata": 4.5,
+   "testo": "Siamo volati nella neve. E la barba gli è caduta…",
+   "attori": [
+    {
+     "chi": "rocco",
+     "x": 0.3,
+     "azione": "jump",
+     "faccia": "shock"
+    },
+    {
+     "chi": "babbo",
+     "x": 0.7,
+     "azione": "jump",
+     "faccia": "shock",
+     "verso": -1
+    }
+   ]
+  },
+  {
+   "sfondo": "cucina",
+   "durata": 4.5,
+   "testo": "Era papà! Voleva farmi una sorpresa. Mamma rideva fortissimo.",
+   "attori": [
+    {
+     "chi": "rocco",
+     "x": 0.2,
+     "azione": "idle",
+     "faccia": "smile"
+    },
+    {
+     "chi": "babbo",
+     "x": 0.45,
+     "azione": "idle",
+     "faccia": "sad",
+     "verso": -1
+    },
+    {
+     "chi": "mamma",
+     "x": 0.72,
+     "azione": "jump",
+     "faccia": "smile",
+     "verso": -1
+    }
+   ]
+  },
+  {
+   "sfondo": "cucina",
+   "durata": 4.5,
+   "testo": "Ma sotto l'albero c'era un pacco in più. «Da: B.N.»",
+   "attori": [
+    {
+     "chi": "rocco",
+     "x": 0.2,
+     "azione": "idle",
+     "faccia": "shock"
+    },
+    {
+     "chi": "babbo",
+     "x": 0.45,
+     "azione": "idle",
+     "faccia": "shock",
+     "verso": -1
+    },
+    {
+     "chi": "mamma",
+     "x": 0.62,
+     "azione": "idle",
+     "faccia": "shock",
+     "verso": -1
+    }
+   ],
+   "effetti": [
+    "zoom"
+   ]
+  },
+  {
+   "sfondo": "cucina",
+   "durata": 5.0,
+   "testo": "Papà giura che non è suo. Fuori, campanelle nel cielo. Buon Natale!",
+   "attori": [
+    {
+     "chi": "rocco",
+     "x": 0.2,
+     "azione": "jump",
+     "faccia": "smile"
+    },
+    {
+     "chi": "babbo",
+     "x": 0.45,
+     "azione": "idle",
+     "faccia": "shock",
+     "verso": -1
+    },
+    {
+     "chi": "mamma",
+     "x": 0.62,
+     "azione": "idle",
+     "faccia": "smile",
+     "verso": -1
+    }
+   ]
+  }
+ ]
+}

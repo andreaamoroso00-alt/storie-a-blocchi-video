@@ -1,0 +1,185 @@
+{
+ "titolo": "Il pupazzo di neve",
+ "umore": "horror",
+ "gancio": "Il nostro pupazzo di neve si avvicina ogni notte.",
+ "personaggi": {
+  "pietro": {
+   "maglia": "#d84315",
+   "pantaloni": "#263238",
+   "capelli": "#4e342e"
+  },
+  "lia": {
+   "maglia": "#ff8a65",
+   "pantaloni": "#6a1b9a",
+   "capelli": "#ffb300"
+  },
+  "pupazzo": {
+   "maglia": "#fafafa",
+   "pantaloni": "#eeeeee",
+   "pelle": "#ffffff",
+   "capelli": "#212121"
+  },
+  "papa": {
+   "maglia": "#546e7a",
+   "pantaloni": "#3e2723",
+   "capelli": "#5d4037"
+  }
+ },
+ "scene": [
+  {
+   "sfondo": "neve_notte",
+   "durata": 4.5,
+   "testo": "Tre giorni fa io e mia sorella Lia abbiamo fatto un pupazzo di neve.",
+   "attori": [
+    {
+     "chi": "pietro",
+     "x": 0.2,
+     "azione": "wave",
+     "faccia": "smile"
+    },
+    {
+     "chi": "lia",
+     "x": 0.4,
+     "azione": "jump",
+     "faccia": "smile",
+     "scala": 0.75
+    },
+    {
+     "chi": "pupazzo",
+     "x": 0.78,
+     "azione": "idle",
+     "faccia": "neutral",
+     "scala": 0.8,
+     "verso": -1
+    }
+   ]
+  },
+  {
+   "sfondo": "neve_notte",
+   "durata": 4.5,
+   "testo": "Ogni mattina era un po' più vicino alla casa.",
+   "attori": [
+    {
+     "chi": "pietro",
+     "x": 0.2,
+     "azione": "idle",
+     "faccia": "shock"
+    },
+    {
+     "chi": "pupazzo",
+     "x": 0.62,
+     "azione": "idle",
+     "faccia": "neutral",
+     "scala": 0.95,
+     "verso": -1
+    }
+   ],
+   "effetti": [
+    "zoom"
+   ]
+  },
+  {
+   "sfondo": "cucina",
+   "durata": 4.5,
+   "testo": "Papà ha riso: «Sarà uno scherzo dei vicini.»",
+   "attori": [
+    {
+     "chi": "pietro",
+     "x": 0.3,
+     "azione": "idle",
+     "faccia": "neutral"
+    },
+    {
+     "chi": "papa",
+     "x": 0.62,
+     "azione": "idle",
+     "faccia": "smile",
+     "verso": -1
+    }
+   ]
+  },
+  {
+   "sfondo": "interno_buio",
+   "durata": 4.5,
+   "testo": "Stanotte non riuscivo a dormire. Ho guardato dalla finestra.",
+   "attori": [
+    {
+     "chi": "pietro",
+     "x": 0.55,
+     "azione": "walk",
+     "faccia": "neutral",
+     "x_fine": 0.35,
+     "verso": -1
+    }
+   ],
+   "effetti": [
+    "buio"
+   ]
+  },
+  {
+   "sfondo": "neve_notte",
+   "durata": 4.5,
+   "testo": "Era proprio sotto la mia finestra. Guardava in su.",
+   "attori": [
+    {
+     "chi": "pupazzo",
+     "x": 0.5,
+     "azione": "idle",
+     "faccia": "neutral",
+     "scala": 1.15
+    }
+   ],
+   "effetti": [
+    "buio",
+    "zoom"
+   ]
+  },
+  {
+   "sfondo": "neve_notte",
+   "durata": 4.5,
+   "testo": "Poi i suoi occhi si sono accesi. Rossi.",
+   "attori": [
+    {
+     "chi": "pupazzo",
+     "x": 0.5,
+     "azione": "idle",
+     "faccia": "glow",
+     "scala": 1.15
+    }
+   ],
+   "effetti": [
+    "buio",
+    "sfarfallio",
+    "tremore"
+   ]
+  },
+  {
+   "sfondo": "interno_buio",
+   "durata": 5.0,
+   "testo": "Sul vetro appannato, scritto da fuori: FAMMI ENTRARE.",
+   "attori": [
+    {
+     "chi": "pietro",
+     "x": 0.5,
+     "azione": "scared",
+     "faccia": "shock"
+    }
+   ],
+   "effetti": [
+    "buio",
+    "zoom"
+   ],
+   "testo_colore": "#ff6e6e"
+  },
+  {
+   "sfondo": "interno_buio",
+   "durata": 3.5,
+   "testo": "Lo faccio entrare? Iscriviti per la parte 2!",
+   "attori": [],
+   "effetti": [
+    "buio"
+   ],
+   "testo_y": 960
+  }
+ ]
+}
