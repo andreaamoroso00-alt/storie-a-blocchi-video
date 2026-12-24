@@ -315,8 +315,10 @@
           "data": "2026-12-24",
           "ora": "20:30",
           "file": "2026-12-24_1_pupazzo_di_neve_p1",
-          "video_id": null,
-          "riassunto": "Il pupazzo di neve di Pietro e Lia si avvicina ogni notte alla casa; stanotte è sotto la finestra di Pietro, gli occhi si accendono rossi e sul vetro appannato compare la scritta 'FAMMI ENTRARE'."
+          "video_id": "wgDkr-vRT0k",
+          "riassunto": "Il pupazzo di neve di Pietro e Lia si avvicina ogni notte alla casa; stanotte è sotto la finestra di Pietro, gli occhi si accendono rossi e sul vetro appannato compare la scritta 'FAMMI ENTRARE'.",
+          "titolo_yt": "☃️ Il pupazzo di neve si avvicina (Parte 1) #shorts",
+          "caricamento": "Caricato il 24/12 con Windsor upload_video (computer di Andrea non collegato), programmato alle 20:30"
         }
       ],
       "stato": "in corso",
@@ -389,7 +391,7 @@
     },
     {
       "data": "2026-12-24",
-      "ora": "21:00",
+      "ora": null,
       "file": "2026-12-24_2_letterina_sbagliata",
       "titolo": "La letterina sbagliata",
       "genere": "amore",
@@ -399,11 +401,12 @@
         "ale",
         "vale",
         "dani"
-      ]
+      ],
+      "caricamento": "DA CARICARE: il 24/12 il browser integrato non era raggiungibile e Windsor permette 1 upload al giorno. Recuperare al giro successivo (gli slot 13/18/21 del 25/12 sono delle parti 3 A, B, C: usare orari extra, es. 15:30 e 23:00)."
     },
     {
       "data": "2026-12-24",
-      "ora": "22:00",
+      "ora": null,
       "file": "2026-12-24_3_babbo_in_giardino",
       "titolo": "Babbo Natale in giardino",
       "genere": "avventura",
@@ -413,7 +416,8 @@
         "rocco",
         "babbo",
         "mamma"
-      ]
+      ],
+      "caricamento": "DA CARICARE: il 24/12 il browser integrato non era raggiungibile e Windsor permette 1 upload al giorno. Recuperare al giro successivo (gli slot 13/18/21 del 25/12 sono delle parti 3 A, B, C: usare orari extra, es. 15:30 e 23:00)."
     }
   ],
   "statistiche": {
@@ -427,5 +431,5 @@
     "2026-12-23": "cucina",
     "2026-12-24": "neve_notte"
   },
-  "nota_24_12": "Giro del 24/12 partito alle 19:20 (slot 13:00 e 18:00 già passati): F p1 alle 20:30, autoconclusive alle 21:00 e 22:00."
+  "nota_24_12": "Giro del 24/12 partito alle 19:20 (slot 13:00 e 18:00 già passati). Computer di Andrea non collegato al bridge: F p1 caricata con Windsor e programmata alle 20:30; letterina_sbagliata e babbo_in_giardino prodotte ma NON caricate (da recuperare)."
 }
