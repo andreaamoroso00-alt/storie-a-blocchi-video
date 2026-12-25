@@ -121,13 +121,13 @@
           "data": "2026-12-25",
           "ora": null,
           "file": "2026-12-25_2_biglietti_segreti_p3",
-          "video_id": null,
+          "video_id": "AvoSR5Vco2I",
           "titolo_yt": "💌 Il biglietto che non era di Leo (Parte 3) #shorts",
           "riassunto": "Leo confessa che voleva far diventare amici tutti e quattro; Marco si dichiara a Elisa al tramonto; lei tira fuori un biglietto rosa scritto da lei: 'Lo sapevo già'.",
-          "caricamento": "DA CARICARE: prodotto il 25/12, non caricato (YouTube Studio chiede 'Verifica la tua identità', Windsor 1 upload/giorno già usato per A p3)"
+          "caricamento": "Caricato e pubblicato il 25/12 alle 22:45 (recupero manuale)"
         }
       ],
-      "stato": "in corso",
+      "stato": "conclusa",
       "uscite_previste": {
         "p3": "da recuperare (primo slot libero)"
       }
@@ -180,13 +180,13 @@
           "data": "2026-12-25",
           "ora": null,
           "file": "2026-12-25_3_isola_del_tramonto_p3",
-          "video_id": null,
+          "video_id": "2dof4B017NI",
           "titolo_yt": "🏝️ Il faro dell'isola del tramonto (Parte 3) #shorts",
           "riassunto": "La luce è un vecchio faro; nel diario del nonno c'è scritto che anche lui ricevette un biglietto dal futuro; Nico capisce che deve scriverlo lui e lo lancia in mare; a casa il nonno sorride: 'Allora l'avete trovata anche voi'.",
-          "caricamento": "DA CARICARE: prodotto il 25/12, non caricato (stesso motivo di B p3)"
+          "caricamento": "Caricato e pubblicato il 25/12 alle 22:45 (recupero manuale)"
         }
       ],
-      "stato": "in corso",
+      "stato": "conclusa",
       "uscite_previste": {
         "p3": "da recuperare (primo slot libero)"
       }
@@ -422,14 +422,14 @@
       "file": "2026-12-24_2_letterina_sbagliata",
       "titolo": "La letterina sbagliata",
       "genere": "amore",
-      "video_id": null,
+      "video_id": "g0qUxyv-5aI",
       "trama": "Ale chiede a Babbo Natale il coraggio di dichiararsi a Vale; il cugino imbuca la letterina proprio nella cassetta di Vale, che il giorno dopo gli risponde: 'Anche tu piaci a me'.",
       "personaggi": [
         "ale",
         "vale",
         "dani"
       ],
-      "caricamento": "DA CARICARE: ancora non caricato al 25/12 (Studio chiede verifica identità, Windsor 1/giorno)."
+      "caricamento": "Caricato e pubblicato il 25/12 alle 22:45 (recupero manuale)"
     },
     {
       "data": "2026-12-24",
@@ -437,14 +437,14 @@
       "file": "2026-12-24_3_babbo_in_giardino",
       "titolo": "Babbo Natale in giardino",
       "genere": "avventura",
-      "video_id": null,
+      "video_id": "d2Jg2cTOSYE",
       "trama": "La vigilia Rocco libera dalla neve un Babbo Natale incastrato: è papà travestito; ma sotto l'albero compare un pacco in più firmato 'B.N.' che nessuno ha messo.",
       "personaggi": [
         "rocco",
         "babbo",
         "mamma"
       ],
-      "caricamento": "DA CARICARE: ancora non caricato al 25/12 (Studio chiede verifica identità, Windsor 1/giorno)."
+      "caricamento": "Caricato e pubblicato il 25/12 alle 22:45 (recupero manuale)"
     }
   ],
   "statistiche": {
@@ -460,5 +460,6 @@
     "2026-12-24": "neve_notte"
   },
   "nota_24_12": "Giro del 24/12 partito alle 19:20 (slot 13:00 e 18:00 già passati). Computer di Andrea non collegato al bridge: F p1 caricata con Windsor e programmata alle 20:30; letterina_sbagliata e babbo_in_giardino prodotte ma NON caricate (da recuperare).",
-  "nota_25_12": "YouTube Studio (browser integrato) mostra 'Verifica la tua identità' al caricamento: auto mode non permette di procedere, serve che Andrea completi la verifica. Caricata solo A p3 via Windsor. Arretrati: B p3, C p3, letterina_sbagliata, babbo_in_giardino. Una bozza '2026 12 25 1 compagno di banco p3' potrebbe essere rimasta in Studio (upload completato ma interrotto dalla verifica). Il canale in Studio risulta rinominato 'I Racconti di Cubo'."
+  "nota_25_12": "YouTube Studio (browser integrato) mostra 'Verifica la tua identità' al caricamento: auto mode non permette di procedere, serve che Andrea completi la verifica. Caricata solo A p3 via Windsor. Arretrati: B p3, C p3, letterina_sbagliata, babbo_in_giardino. Una bozza '2026 12 25 1 compagno di banco p3' potrebbe essere rimasta in Studio (upload completato ma interrotto dalla verifica). Il canale in Studio risulta rinominato 'I Racconti di Cubo'.",
+  "nota_25_12_sera": "Andrea ha rifatto l'accesso a Google nel browser integrato: verifica risolta. Arretrati (B p3, C p3, letterina, babbo) caricati e pubblicati subito; aggiunti i link 'Parte successiva' su B p2 e C p2."
 }
