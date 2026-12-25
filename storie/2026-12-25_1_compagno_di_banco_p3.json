@@ -1,0 +1,220 @@
+{
+ "titolo": "Il compagno di banco (Parte 3)",
+ "umore": "horror",
+ "hud": "Classe 2B",
+ "gancio": "PARTE 3: il finale…",
+ "personaggi": {
+  "giulia": {
+   "maglia": "#8e44ad",
+   "pantaloni": "#2d2d44",
+   "capelli": "#1a1a1a"
+  },
+  "teo": {
+   "maglia": "#9a9a8a",
+   "pantaloni": "#5b4632",
+   "capelli": "#c9a227",
+   "pelle": "#e9e2c4"
+  },
+  "prof": {
+   "maglia": "#2e7d32",
+   "pantaloni": "#333333",
+   "capelli": "#8a8a8a"
+  }
+ },
+ "scene": [
+  {
+   "sfondo": "scuola",
+   "durata": 3.5,
+   "attori": [
+    {
+     "chi": "giulia",
+     "x": 0.3,
+     "azione": "idle",
+     "faccia": "shock"
+    },
+    {
+     "chi": "teo",
+     "x": 0.7,
+     "azione": "idle",
+     "faccia": "sad",
+     "verso": -1
+    }
+   ],
+   "testo": "Prima: Teo sparì nel 1996. E ora io sparisco dalla foto.",
+   "effetti": [
+    "buio"
+   ]
+  },
+  {
+   "sfondo": "scuola",
+   "durata": 4.5,
+   "attori": [
+    {
+     "chi": "giulia",
+     "x": 0.5,
+     "azione": "scared",
+     "faccia": "shock",
+     "sparisce": 0.55
+    }
+   ],
+   "testo": "Le mie amiche non mi vedevano più. Stavo svanendo.",
+   "effetti": [
+    "sfarfallio"
+   ]
+  },
+  {
+   "sfondo": "scuola",
+   "durata": 4.5,
+   "attori": [
+    {
+     "chi": "teo",
+     "x": 0.5,
+     "azione": "idle",
+     "faccia": "sad"
+    }
+   ],
+   "chat": [
+    [
+     "Teo",
+     "nessuno mi ha mai trovato",
+     "#c9a227"
+    ],
+    [
+     "Teo",
+     "qualcuno deve trovarmi",
+     "#c9a227"
+    ]
+   ],
+   "testo": "Il nascondino del 1996 non era mai finito.",
+   "effetti": [
+    "buio"
+   ]
+  },
+  {
+   "sfondo": "scuola",
+   "durata": 4.5,
+   "attori": [
+    {
+     "chi": "giulia",
+     "x": 0.2,
+     "azione": "walk",
+     "faccia": "neutral",
+     "x_fine": 0.65
+    }
+   ],
+   "testo": "Il suo nascondiglio? Dietro la vecchia lavagna.",
+   "effetti": [
+    "zoom"
+   ]
+  },
+  {
+   "sfondo": "scuola",
+   "durata": 4.5,
+   "attori": [
+    {
+     "chi": "giulia",
+     "x": 0.35,
+     "azione": "jump",
+     "faccia": "shock"
+    },
+    {
+     "chi": "teo",
+     "x": 0.72,
+     "azione": "idle",
+     "faccia": "shock",
+     "verso": -1,
+     "appare": 0.2
+    }
+   ],
+   "chat": [
+    [
+     "Giulia",
+     "TI HO TROVATO!",
+     "#c39bd3"
+    ]
+   ],
+   "testo": "Ho gridato quello che nessuno gli aveva mai detto.",
+   "effetti": [
+    "tremore"
+   ]
+  },
+  {
+   "sfondo": "scuola",
+   "durata": 4.5,
+   "attori": [
+    {
+     "chi": "giulia",
+     "x": 0.3,
+     "azione": "idle",
+     "faccia": "smile"
+    },
+    {
+     "chi": "teo",
+     "x": 0.7,
+     "azione": "wave",
+     "faccia": "glow",
+     "verso": -1,
+     "sparisce": 0.6
+    }
+   ],
+   "testo": "Teo ha sorriso. Poi è svanito in una luce.",
+   "effetti": [
+    "zoom"
+   ]
+  },
+  {
+   "sfondo": "scuola",
+   "durata": 4,
+   "attori": [
+    {
+     "chi": "giulia",
+     "x": 0.5,
+     "azione": "jump",
+     "faccia": "smile"
+    }
+   ],
+   "testo": "Nella foto di classe c'ero di nuovo io."
+  },
+  {
+   "sfondo": "scuola",
+   "durata": 4.5,
+   "attori": [
+    {
+     "chi": "prof",
+     "x": 0.7,
+     "azione": "idle",
+     "faccia": "neutral",
+     "verso": -1
+    },
+    {
+     "chi": "giulia",
+     "x": 0.3,
+     "azione": "idle",
+     "faccia": "shock"
+    }
+   ],
+   "chat": [
+    [
+     "Prof",
+     "Teo?",
+     "#66bb6a"
+    ]
+   ],
+   "testo": "Il giorno dopo, all'appello, la prof ha detto un nome…",
+   "effetti": [
+    "sfarfallio"
+   ]
+  },
+  {
+   "sfondo": "scuola",
+   "durata": 3.5,
+   "testo": "E la sedia accanto a me ha scricchiolato. FINE?",
+   "effetti": [
+    "buio",
+    "nero_finale"
+   ],
+   "testo_y": 960,
+   "testo_colore": "#ffd23f"
+  }
+ ]
+}

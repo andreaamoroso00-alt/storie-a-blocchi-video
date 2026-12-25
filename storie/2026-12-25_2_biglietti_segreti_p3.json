@@ -1,0 +1,252 @@
+{
+ "titolo": "I biglietti segreti (Parte 3)",
+ "umore": "amore",
+ "gancio": "PARTE 3: perché proprio Leo?",
+ "personaggi": {
+  "marco": {
+   "maglia": "#e67e22",
+   "pantaloni": "#34495e",
+   "capelli": "#5a3a1a"
+  },
+  "sara": {
+   "maglia": "#f06292",
+   "pantaloni": "#6d4c41",
+   "capelli": "#111111"
+  },
+  "elisa": {
+   "maglia": "#4db6ac",
+   "pantaloni": "#37474f",
+   "capelli": "#d4a017"
+  },
+  "leo": {
+   "maglia": "#7e57c2",
+   "pantaloni": "#212121",
+   "capelli": "#3e2723",
+   "nota": "entra in p2"
+  }
+ },
+ "scene": [
+  {
+   "sfondo": "parco_giorno",
+   "durata": 3.5,
+   "attori": [
+    {
+     "chi": "marco",
+     "x": 0.3,
+     "azione": "idle",
+     "faccia": "shock"
+    },
+    {
+     "chi": "leo",
+     "x": 0.7,
+     "azione": "idle",
+     "faccia": "sad",
+     "verso": -1
+    }
+   ],
+   "testo": "Prima: i biglietti col cuore li scriveva il timido Leo."
+  },
+  {
+   "sfondo": "parco_giorno",
+   "durata": 4.5,
+   "attori": [
+    {
+     "chi": "marco",
+     "x": 0.25,
+     "azione": "idle",
+     "faccia": "neutral"
+    },
+    {
+     "chi": "elisa",
+     "x": 0.45,
+     "azione": "idle",
+     "faccia": "neutral"
+    },
+    {
+     "chi": "sara",
+     "x": 0.62,
+     "azione": "idle",
+     "faccia": "neutral"
+    },
+    {
+     "chi": "leo",
+     "x": 0.82,
+     "azione": "idle",
+     "faccia": "sad",
+     "verso": -1
+    }
+   ],
+   "chat": [
+    [
+     "Leo",
+     "volevo farvi diventare amici",
+     "#b39ddb"
+    ],
+    [
+     "Leo",
+     "tutti e quattro",
+     "#b39ddb"
+    ]
+   ],
+   "testo": "Lo abbiamo trovato al parco. Ha confessato tutto."
+  },
+  {
+   "sfondo": "parco_giorno",
+   "durata": 4.5,
+   "attori": [
+    {
+     "chi": "marco",
+     "x": 0.25,
+     "azione": "jump",
+     "faccia": "smile"
+    },
+    {
+     "chi": "elisa",
+     "x": 0.45,
+     "azione": "jump",
+     "faccia": "smile"
+    },
+    {
+     "chi": "sara",
+     "x": 0.62,
+     "azione": "jump",
+     "faccia": "smile"
+    },
+    {
+     "chi": "leo",
+     "x": 0.82,
+     "azione": "jump",
+     "faccia": "smile",
+     "verso": -1
+    }
+   ],
+   "testo": "Ci è riuscito: da quel giorno siamo inseparabili."
+  },
+  {
+   "sfondo": "parco_giorno",
+   "durata": 4.5,
+   "attori": [
+    {
+     "chi": "marco",
+     "x": 0.35,
+     "azione": "idle",
+     "faccia": "love"
+    },
+    {
+     "chi": "elisa",
+     "x": 0.65,
+     "azione": "idle",
+     "faccia": "smile",
+     "verso": -1
+    }
+   ],
+   "testo": "Ma io avevo capito un'altra cosa. Su Elisa."
+  },
+  {
+   "sfondo": "tramonto",
+   "durata": 4.5,
+   "attori": [
+    {
+     "chi": "marco",
+     "x": 0.15,
+     "azione": "walk",
+     "faccia": "neutral",
+     "x_fine": 0.38
+    },
+    {
+     "chi": "elisa",
+     "x": 0.65,
+     "azione": "idle",
+     "faccia": "smile",
+     "verso": -1
+    }
+   ],
+   "testo": "Al tramonto l'ho aspettata alla solita panchina."
+  },
+  {
+   "sfondo": "tramonto",
+   "durata": 5,
+   "attori": [
+    {
+     "chi": "marco",
+     "x": 0.38,
+     "azione": "idle",
+     "faccia": "love"
+    },
+    {
+     "chi": "elisa",
+     "x": 0.62,
+     "azione": "idle",
+     "faccia": "shock",
+     "verso": -1
+    }
+   ],
+   "chat": [
+    [
+     "Marco",
+     "Elisa… mi piaci tu",
+     "#ffb07a"
+    ]
+   ],
+   "testo": "Gliel'ho detto. Il cuore mi batteva fortissimo.",
+   "effetti": [
+    "zoom"
+   ]
+  },
+  {
+   "sfondo": "tramonto",
+   "durata": 5,
+   "attori": [
+    {
+     "chi": "marco",
+     "x": 0.38,
+     "azione": "idle",
+     "faccia": "shock"
+    },
+    {
+     "chi": "elisa",
+     "x": 0.62,
+     "azione": "idle",
+     "faccia": "love",
+     "verso": -1
+    }
+   ],
+   "chat": [
+    [
+     "Biglietto",
+     "Lo sapevo già ♥",
+     "#ff6fa0"
+    ]
+   ],
+   "testo": "Lei ha tirato fuori un biglietto rosa. Scritto da LEI.",
+   "effetti": [
+    "cuori"
+   ]
+  },
+  {
+   "sfondo": "tramonto",
+   "durata": 4,
+   "attori": [
+    {
+     "chi": "marco",
+     "x": 0.42,
+     "azione": "hug",
+     "faccia": "love"
+    },
+    {
+     "chi": "elisa",
+     "x": 0.58,
+     "azione": "hug",
+     "faccia": "love",
+     "verso": -1
+    }
+   ],
+   "testo": "I biglietti erano di Leo. L'ultimo no. FINE",
+   "effetti": [
+    "cuori"
+   ],
+   "testo_y": 640,
+   "testo_colore": "#ffd23f"
+  }
+ ]
+}

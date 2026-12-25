@@ -1,0 +1,203 @@
+{
+ "titolo": "L'isola del tramonto (Parte 3)",
+ "umore": "avventura",
+ "gancio": "PARTE 3: il segreto del nonno",
+ "personaggi": {
+  "nico": {
+   "maglia": "#43a047",
+   "pantaloni": "#1b2a49",
+   "capelli": "#222222"
+  },
+  "bea": {
+   "maglia": "#fdd835",
+   "pantaloni": "#c62828",
+   "capelli": "#8d4b2a"
+  }
+ },
+ "scene": [
+  {
+   "sfondo": "isola",
+   "durata": 3.5,
+   "attori": [
+    {
+     "chi": "nico",
+     "x": 0.35,
+     "azione": "idle",
+     "faccia": "shock"
+    },
+    {
+     "chi": "bea",
+     "x": 0.6,
+     "azione": "idle",
+     "faccia": "shock",
+     "verso": -1
+    }
+   ],
+   "testo": "Prima: sull'isola c'era lo zaino del nonno. Del 1976."
+  },
+  {
+   "sfondo": "isola",
+   "durata": 4.5,
+   "attori": [
+    {
+     "chi": "nico",
+     "x": 0.15,
+     "azione": "walk",
+     "faccia": "neutral",
+     "x_fine": 0.45
+    },
+    {
+     "chi": "bea",
+     "x": 0.05,
+     "azione": "walk",
+     "faccia": "neutral",
+     "x_fine": 0.3
+    }
+   ],
+   "testo": "Abbiamo seguito la luce che faceva segnali.",
+   "effetti": [
+    "zoom"
+   ]
+  },
+  {
+   "sfondo": "isola",
+   "durata": 4.5,
+   "attori": [
+    {
+     "chi": "nico",
+     "x": 0.35,
+     "azione": "jump",
+     "faccia": "shock"
+    },
+    {
+     "chi": "bea",
+     "x": 0.6,
+     "azione": "jump",
+     "faccia": "smile",
+     "verso": -1
+    }
+   ],
+   "testo": "Era un vecchio faro a blocchi. Si accende solo al tramonto."
+  },
+  {
+   "sfondo": "isola",
+   "durata": 4.5,
+   "attori": [
+    {
+     "chi": "nico",
+     "x": 0.4,
+     "azione": "idle",
+     "faccia": "neutral"
+    },
+    {
+     "chi": "bea",
+     "x": 0.62,
+     "azione": "idle",
+     "faccia": "shock",
+     "verso": -1
+    }
+   ],
+   "chat": [
+    [
+     "Diario",
+     "Ho ricevuto un biglietto dal futuro.",
+     "#ffb347"
+    ],
+    [
+     "Diario",
+     "Era scritto da me.",
+     "#ffb347"
+    ]
+   ],
+   "testo": "Nello zaino c'era anche il diario del nonno."
+  },
+  {
+   "sfondo": "isola",
+   "durata": 4.5,
+   "attori": [
+    {
+     "chi": "nico",
+     "x": 0.45,
+     "azione": "idle",
+     "faccia": "shock"
+    }
+   ],
+   "testo": "Ho capito tutto: quel biglietto dovevo scriverlo IO.",
+   "effetti": [
+    "zoom",
+    "tremore"
+   ]
+  },
+  {
+   "sfondo": "spiaggia",
+   "durata": 4.5,
+   "attori": [
+    {
+     "chi": "nico",
+     "x": 0.4,
+     "azione": "wave",
+     "faccia": "smile"
+    },
+    {
+     "chi": "bea",
+     "x": 0.65,
+     "azione": "idle",
+     "faccia": "smile",
+     "verso": -1
+    }
+   ],
+   "testo": "Ho scritto: 'NON prendete la barca blu'. E via, in mare!"
+  },
+  {
+   "sfondo": "casa_notte",
+   "durata": 4.5,
+   "attori": [
+    {
+     "chi": "nico",
+     "x": 0.3,
+     "azione": "idle",
+     "faccia": "smile"
+    },
+    {
+     "chi": "bea",
+     "x": 0.5,
+     "azione": "idle",
+     "faccia": "smile"
+    }
+   ],
+   "testo": "Tornati a casa, il nonno ci aspettava sulla porta."
+  },
+  {
+   "sfondo": "casa_notte",
+   "durata": 4.5,
+   "attori": [
+    {
+     "chi": "nico",
+     "x": 0.3,
+     "azione": "idle",
+     "faccia": "shock"
+    },
+    {
+     "chi": "bea",
+     "x": 0.5,
+     "azione": "idle",
+     "faccia": "shock"
+    }
+   ],
+   "testo": "Ha sorriso: «Allora l'avete trovata anche voi.»",
+   "effetti": [
+    "zoom"
+   ]
+  },
+  {
+   "sfondo": "tramonto",
+   "durata": 3.5,
+   "testo": "Domani al tramonto, l'isola tornerà. FINE",
+   "effetti": [
+    "nero_finale"
+   ],
+   "testo_y": 960,
+   "testo_colore": "#ffd23f"
+  }
+ ]
+}
