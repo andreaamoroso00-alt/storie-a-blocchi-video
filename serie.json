@@ -48,12 +48,19 @@
           "riassunto": "Teo racconta di essere sparito nel 1996 durante un nascondino; nella sua cartella Giulia trova la foto di classe di quest'anno, ma lei non c'è più.",
           "titolo_yt": "👻 Il segreto del mio compagno di banco (Parte 2) #shorts",
           "caricamento": "Caricato il 22/12 da YouTube Studio, programmato con Windsor"
+        },
+        {
+          "n": 3,
+          "data": "2026-12-25",
+          "ora": "13:00",
+          "file": "2026-12-25_1_compagno_di_banco_p3",
+          "video_id": "Loy3SC79PkE",
+          "titolo_yt": "👻 L'ultimo nascondino di Teo (Parte 3) #shorts",
+          "riassunto": "Giulia sta svanendo; trova il nascondiglio di Teo dietro la lavagna e grida 'Ti ho trovato!'; Teo svanisce sorridendo e lei torna nella foto; il giorno dopo la prof chiama 'Teo' e la sedia accanto scricchiola.",
+          "caricamento": "Windsor upload_video il 25/12 (browser bloccato da 'Verifica la tua identità')"
         }
       ],
-      "stato": "in corso",
-      "uscite_previste": {
-        "p3": "2026-12-25 13:00"
-      }
+      "stato": "conclusa"
     },
     {
       "id": "B",
@@ -108,11 +115,21 @@
           "riassunto": "Sara ed Elisa non hanno scritto i biglietti e anzi ne ricevevano di firmati 'Marco'; indagando insieme scoprono che la calligrafia è quella del timido Leo.",
           "titolo_yt": "💌 Chi scrive i biglietti segreti? (Parte 2) #shorts",
           "caricamento": "Caricato il 22/12 da YouTube Studio, programmato con Windsor"
+        },
+        {
+          "n": 3,
+          "data": "2026-12-25",
+          "ora": null,
+          "file": "2026-12-25_2_biglietti_segreti_p3",
+          "video_id": null,
+          "titolo_yt": "💌 Il biglietto che non era di Leo (Parte 3) #shorts",
+          "riassunto": "Leo confessa che voleva far diventare amici tutti e quattro; Marco si dichiara a Elisa al tramonto; lei tira fuori un biglietto rosa scritto da lei: 'Lo sapevo già'.",
+          "caricamento": "DA CARICARE: prodotto il 25/12, non caricato (YouTube Studio chiede 'Verifica la tua identità', Windsor 1 upload/giorno già usato per A p3)"
         }
       ],
       "stato": "in corso",
       "uscite_previste": {
-        "p3": "2026-12-25 18:00"
+        "p3": "da recuperare (primo slot libero)"
       }
     },
     {
@@ -157,11 +174,21 @@
           "riassunto": "Il biglietto dice 'Non prendete la barca blu'; Nico e Bea raggiungono l'isola su una zattera a blocchi e trovano una vecchia tenda e lo zaino del nonno (estate 1976) con la stessa mappa.",
           "titolo_yt": "🏝️ Siamo sbarcati sull'isola misteriosa (Parte 2) #shorts",
           "caricamento": "Caricato il 22/12 da YouTube Studio, programmato con Windsor"
+        },
+        {
+          "n": 3,
+          "data": "2026-12-25",
+          "ora": null,
+          "file": "2026-12-25_3_isola_del_tramonto_p3",
+          "video_id": null,
+          "titolo_yt": "🏝️ Il faro dell'isola del tramonto (Parte 3) #shorts",
+          "riassunto": "La luce è un vecchio faro; nel diario del nonno c'è scritto che anche lui ricevette un biglietto dal futuro; Nico capisce che deve scriverlo lui e lo lancia in mare; a casa il nonno sorride: 'Allora l'avete trovata anche voi'.",
+          "caricamento": "DA CARICARE: prodotto il 25/12, non caricato (stesso motivo di B p3)"
         }
       ],
       "stato": "in corso",
       "uscite_previste": {
-        "p3": "2026-12-25 21:00"
+        "p3": "da recuperare (primo slot libero)"
       }
     },
     {
@@ -402,7 +429,7 @@
         "vale",
         "dani"
       ],
-      "caricamento": "DA CARICARE: il 24/12 il browser integrato non era raggiungibile e Windsor permette 1 upload al giorno. Recuperare al giro successivo (gli slot 13/18/21 del 25/12 sono delle parti 3 A, B, C: usare orari extra, es. 15:30 e 23:00)."
+      "caricamento": "DA CARICARE: ancora non caricato al 25/12 (Studio chiede verifica identità, Windsor 1/giorno)."
     },
     {
       "data": "2026-12-24",
@@ -417,13 +444,14 @@
         "babbo",
         "mamma"
       ],
-      "caricamento": "DA CARICARE: il 24/12 il browser integrato non era raggiungibile e Windsor permette 1 upload al giorno. Recuperare al giro successivo (gli slot 13/18/21 del 25/12 sono delle parti 3 A, B, C: usare orari extra, es. 15:30 e 23:00)."
+      "caricamento": "DA CARICARE: ancora non caricato al 25/12 (Studio chiede verifica identità, Windsor 1/giorno)."
     }
   ],
   "statistiche": {
     "2026-12-17": "Views Studio alle 9:45: A p1 1.088, B p1 1.034, C p1 1.012",
     "2026-12-22": "Views alle 14:30: A p1 1.171, B p1 1.223, C p1 1.085, D p1 966, nonna 1.212, festa 1.175",
-    "2026-12-23": "Views alle 9:45 (Windsor): A p1 1.171, B p1 1.223, C p1 1.085, D p1 967, nonna 1.213, festa 1.175, A p2 225, B p2 432, C p2 192"
+    "2026-12-23": "Views alle 9:45 (Windsor): A p1 1.171, B p1 1.223, C p1 1.085, D p1 967, nonna 1.213, festa 1.175, A p2 225, B p2 432, C p2 192",
+    "2026-12-25": "Views alle 9:40 (Windsor): A p1 1.173, B p1 1.224, C p1 1.086, D p1 970, nonna 1.214, festa 1.178, A p2 234, B p2 436, C p2 195, E p1 1.004, D p2 316, cenone 1.048, F p1 111"
   },
   "nota_22_12": "I giri del 18-21/12 non sono partiti: nessuna parte 2 era uscita. Il 22/12 escono quindi le PARTI 2 di A, B, C (invece delle parti 3) e le parti 3 slittano al 25/12. La serie del 18/12 e le autoconclusive del 18-21/12 non sono mai state prodotte.",
   "sfondi_aggiunti": {
@@ -431,5 +459,6 @@
     "2026-12-23": "cucina",
     "2026-12-24": "neve_notte"
   },
-  "nota_24_12": "Giro del 24/12 partito alle 19:20 (slot 13:00 e 18:00 già passati). Computer di Andrea non collegato al bridge: F p1 caricata con Windsor e programmata alle 20:30; letterina_sbagliata e babbo_in_giardino prodotte ma NON caricate (da recuperare)."
+  "nota_24_12": "Giro del 24/12 partito alle 19:20 (slot 13:00 e 18:00 già passati). Computer di Andrea non collegato al bridge: F p1 caricata con Windsor e programmata alle 20:30; letterina_sbagliata e babbo_in_giardino prodotte ma NON caricate (da recuperare).",
+  "nota_25_12": "YouTube Studio (browser integrato) mostra 'Verifica la tua identità' al caricamento: auto mode non permette di procedere, serve che Andrea completi la verifica. Caricata solo A p3 via Windsor. Arretrati: B p3, C p3, letterina_sbagliata, babbo_in_giardino. Una bozza '2026 12 25 1 compagno di banco p3' potrebbe essere rimasta in Studio (upload completato ma interrotto dalla verifica). Il canale in Studio risulta rinominato 'I Racconti di Cubo'."
 }
