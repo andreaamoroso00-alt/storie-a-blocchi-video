@@ -1,0 +1,165 @@
+{
+ "titolo": "Lo zaino scambiato",
+ "umore": "amore",
+ "hud": "Classe 3A",
+ "gancio": "Ho preso lo zaino sbagliato. E dentro c'ero io.",
+ "personaggi": {
+  "sofia": {
+   "maglia": "#ec407a",
+   "pantaloni": "#37474f",
+   "capelli": "#4e342e"
+  },
+  "leo": {
+   "maglia": "#42a5f5",
+   "pantaloni": "#5d4037",
+   "capelli": "#212121"
+  }
+ },
+ "scene": [
+  {
+   "sfondo": "scuola",
+   "durata": 4.5,
+   "testo": "Io e Leo abbiamo lo stesso zaino blu. Identico.",
+   "attori": [
+    {
+     "chi": "sofia",
+     "x": 0.32,
+     "azione": "idle",
+     "faccia": "smile"
+    },
+    {
+     "chi": "leo",
+     "x": 0.68,
+     "azione": "idle",
+     "faccia": "neutral",
+     "verso": -1
+    }
+   ]
+  },
+  {
+   "sfondo": "parco_giorno",
+   "durata": 4.5,
+   "testo": "Uscendo di corsa, ho preso il suo. Senza accorgermene.",
+   "attori": [
+    {
+     "chi": "sofia",
+     "x": 0.2,
+     "azione": "run",
+     "faccia": "smile",
+     "x_fine": 0.6
+    }
+   ]
+  },
+  {
+   "sfondo": "interno_buio",
+   "durata": 4.5,
+   "testo": "A casa l'ho aperto per fare i compiti…",
+   "attori": [
+    {
+     "chi": "sofia",
+     "x": 0.45,
+     "azione": "idle",
+     "faccia": "neutral"
+    }
+   ],
+   "effetti": [
+    "zoom"
+   ]
+  },
+  {
+   "sfondo": "interno_buio",
+   "durata": 5.0,
+   "testo": "Dentro c'era un quaderno pieno di disegni. Di me.",
+   "attori": [
+    {
+     "chi": "sofia",
+     "x": 0.45,
+     "azione": "idle",
+     "faccia": "shock"
+    }
+   ],
+   "effetti": [
+    "zoom"
+   ]
+  },
+  {
+   "sfondo": "interno_buio",
+   "durata": 4.5,
+   "testo": "Sotto l'ultimo disegno c'era scritto qualcosa.",
+   "attori": [
+    {
+     "chi": "sofia",
+     "x": 0.45,
+     "azione": "idle",
+     "faccia": "love"
+    }
+   ],
+   "chat": [
+    [
+     "Leo",
+     "domani glielo dico.",
+     "#42a5f5"
+    ],
+    [
+     "Leo",
+     "se ho coraggio…",
+     "#42a5f5"
+    ]
+   ]
+  },
+  {
+   "sfondo": "interno_buio",
+   "durata": 4.5,
+   "testo": "Poi il telefono ha vibrato. Era lui.",
+   "attori": [
+    {
+     "chi": "sofia",
+     "x": 0.45,
+     "azione": "scared",
+     "faccia": "shock"
+    }
+   ],
+   "effetti": [
+    "tremore"
+   ],
+   "chat": [
+    [
+     "Leo",
+     "hai il mio zaino?",
+     "#42a5f5"
+    ],
+    [
+     "Leo",
+     "NON aprirlo!!",
+     "#42a5f5"
+    ]
+   ]
+  },
+  {
+   "sfondo": "tramonto",
+   "durata": 4.5,
+   "testo": "Troppo tardi, Leo. Troppo tardi.",
+   "attori": [
+    {
+     "chi": "sofia",
+     "x": 0.45,
+     "azione": "idle",
+     "faccia": "love"
+    }
+   ],
+   "effetti": [
+    "cuori"
+   ]
+  },
+  {
+   "sfondo": "interno_buio",
+   "durata": 3.5,
+   "testo": "Cosa gli rispondo? Iscriviti per la parte 2!",
+   "attori": [],
+   "effetti": [
+    "buio"
+   ],
+   "testo_y": 960
+  }
+ ]
+}

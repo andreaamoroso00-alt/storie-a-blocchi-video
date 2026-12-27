@@ -1,0 +1,250 @@
+{
+ "titolo": "Il tasto 13 - Parte 3",
+ "umore": "mistero",
+ "hud": "Palazzo 7",
+ "gancio": "PARTE 3 – Il segreto del piano 13",
+ "personaggi": {
+  "luca": {
+   "maglia": "#3949ab",
+   "pantaloni": "#9e9e9e",
+   "capelli": "#6d3b1f"
+  },
+  "irene": {
+   "maglia": "#c0392b",
+   "pantaloni": "#1a237e",
+   "capelli": "#e0a96d"
+  },
+  "ugo": {
+   "maglia": "#795548",
+   "pantaloni": "#3e2723",
+   "capelli": "#eeeeee"
+  }
+ },
+ "scene": [
+  {
+   "sfondo": "ascensore",
+   "durata": 3.0,
+   "testo": "Prima: al piano 13 c'erano tutte le cose perse del palazzo.",
+   "attori": [
+    {
+     "chi": "luca",
+     "x": 0.35,
+     "azione": "idle",
+     "faccia": "neutral"
+    },
+    {
+     "chi": "irene",
+     "x": 0.65,
+     "azione": "idle",
+     "faccia": "neutral",
+     "verso": -1
+    }
+   ],
+   "effetti": [
+    "buio"
+   ]
+  },
+  {
+   "sfondo": "interno_buio",
+   "durata": 4.5,
+   "testo": "Mancavano tre ore all'alba. Abbiamo riempito due borse.",
+   "attori": [
+    {
+     "chi": "luca",
+     "x": 0.3,
+     "azione": "walk",
+     "faccia": "neutral",
+     "x_fine": 0.45
+    },
+    {
+     "chi": "irene",
+     "x": 0.6,
+     "azione": "walk",
+     "faccia": "neutral",
+     "x_fine": 0.7
+    }
+   ],
+   "effetti": [
+    "buio"
+   ]
+  },
+  {
+   "sfondo": "interno_buio",
+   "durata": 4.5,
+   "testo": "Porta dopo porta, ogni oggetto è tornato sullo zerbino giusto.",
+   "attori": [
+    {
+     "chi": "luca",
+     "x": 0.15,
+     "azione": "run",
+     "faccia": "smile",
+     "x_fine": 0.55
+    },
+    {
+     "chi": "irene",
+     "x": 0.35,
+     "azione": "run",
+     "faccia": "smile",
+     "x_fine": 0.75
+    }
+   ],
+   "effetti": [
+    "buio"
+   ]
+  },
+  {
+   "sfondo": "interno_buio",
+   "durata": 4.5,
+   "testo": "All'ultima porta ci aspettava un vecchio con un mazzo di chiavi.",
+   "attori": [
+    {
+     "chi": "luca",
+     "x": 0.25,
+     "azione": "scared",
+     "faccia": "shock"
+    },
+    {
+     "chi": "irene",
+     "x": 0.42,
+     "azione": "idle",
+     "faccia": "shock"
+    },
+    {
+     "chi": "ugo",
+     "x": 0.75,
+     "azione": "idle",
+     "faccia": "neutral",
+     "verso": -1,
+     "appare": 0.2
+    }
+   ],
+   "effetti": [
+    "buio",
+    "sfarfallio"
+   ]
+  },
+  {
+   "sfondo": "interno_buio",
+   "durata": 5.0,
+   "testo": "Irene è impallidita.",
+   "attori": [
+    {
+     "chi": "irene",
+     "x": 0.35,
+     "azione": "idle",
+     "faccia": "shock"
+    },
+    {
+     "chi": "ugo",
+     "x": 0.72,
+     "azione": "idle",
+     "faccia": "neutral",
+     "verso": -1
+    }
+   ],
+   "effetti": [
+    "buio",
+    "zoom"
+   ],
+   "chat": [
+    [
+     "Irene",
+     "è Ugo, il vecchio custode!",
+     "#e0a96d"
+    ],
+    [
+     "Irene",
+     "è sparito vent'anni fa…",
+     "#e0a96d"
+    ]
+   ]
+  },
+  {
+   "sfondo": "interno_buio",
+   "durata": 5.0,
+   "testo": "Mi ha messo in mano una chiave dorata.",
+   "attori": [
+    {
+     "chi": "luca",
+     "x": 0.32,
+     "azione": "idle",
+     "faccia": "shock"
+    },
+    {
+     "chi": "ugo",
+     "x": 0.68,
+     "azione": "wave",
+     "faccia": "smile",
+     "verso": -1
+    }
+   ],
+   "effetti": [
+    "buio"
+   ],
+   "chat": [
+    [
+     "Ugo",
+     "custodisco le cose perse.",
+     "#eeeeee"
+    ],
+    [
+     "Ugo",
+     "ora tocca a voi.",
+     "#eeeeee"
+    ]
+   ]
+  },
+  {
+   "sfondo": "ascensore_14",
+   "durata": 4.5,
+   "testo": "All'alba Ugo era sparito. E il tasto 13… anche.",
+   "attori": [
+    {
+     "chi": "luca",
+     "x": 0.35,
+     "azione": "idle",
+     "faccia": "shock"
+    },
+    {
+     "chi": "irene",
+     "x": 0.65,
+     "azione": "idle",
+     "faccia": "shock",
+     "verso": -1
+    }
+   ],
+   "effetti": [
+    "zoom"
+   ]
+  },
+  {
+   "sfondo": "ascensore_14",
+   "durata": 4.5,
+   "testo": "Al suo posto è comparso un tasto nuovo: 14.",
+   "attori": [
+    {
+     "chi": "luca",
+     "x": 0.4,
+     "azione": "scared",
+     "faccia": "shock"
+    }
+   ],
+   "effetti": [
+    "tremore",
+    "zoom"
+   ],
+   "testo_colore": "#ffd54f"
+  },
+  {
+   "sfondo": "ascensore_14",
+   "durata": 3.5,
+   "testo": "FINE… per ora.",
+   "attori": [],
+   "effetti": [
+    "buio",
+    "nero_finale"
+   ],
+   "testo_y": 760
+  }
+ ]
+}

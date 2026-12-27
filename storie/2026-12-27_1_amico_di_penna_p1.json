@@ -1,0 +1,168 @@
+{
+ "titolo": "L'amico di penna",
+ "umore": "mistero",
+ "gancio": "Il mio amico di penna sa cose impossibili.",
+ "personaggi": {
+  "matteo": {
+   "maglia": "#00897b",
+   "pantaloni": "#424242",
+   "capelli": "#212121"
+  },
+  "kai": {
+   "maglia": "#b0bec5",
+   "pantaloni": "#1b5e20",
+   "capelli": "#fff176"
+  }
+ },
+ "scene": [
+  {
+   "sfondo": "scuola",
+   "durata": 4.5,
+   "testo": "Per un compito ho scritto a un amico di penna sconosciuto.",
+   "attori": [
+    {
+     "chi": "matteo",
+     "x": 0.45,
+     "azione": "wave",
+     "faccia": "smile"
+    }
+   ]
+  },
+  {
+   "sfondo": "parco_giorno",
+   "durata": 4.5,
+   "testo": "Mi ha risposto Kai. Dice che vive dall'altra parte del mondo.",
+   "attori": [
+    {
+     "chi": "matteo",
+     "x": 0.45,
+     "azione": "jump",
+     "faccia": "smile"
+    }
+   ]
+  },
+  {
+   "sfondo": "parco_giorno",
+   "durata": 4.5,
+   "testo": "Ma le sue lettere arrivano senza francobollo.",
+   "attori": [
+    {
+     "chi": "matteo",
+     "x": 0.45,
+     "azione": "idle",
+     "faccia": "neutral"
+    }
+   ],
+   "effetti": [
+    "zoom"
+   ]
+  },
+  {
+   "sfondo": "scuola",
+   "durata": 5.0,
+   "testo": "Oggi avevo davvero la maglia verde. Come fa a saperlo?",
+   "attori": [
+    {
+     "chi": "matteo",
+     "x": 0.45,
+     "azione": "idle",
+     "faccia": "shock"
+    }
+   ],
+   "effetti": [
+    "zoom"
+   ],
+   "chat": [
+    [
+     "Kai",
+     "bella la tua maglia verde",
+     "#fff176"
+    ],
+    [
+     "Kai",
+     "di oggi!",
+     "#fff176"
+    ]
+   ]
+  },
+  {
+   "sfondo": "casa_notte",
+   "durata": 4.5,
+   "testo": "La casa di fronte è vuota da anni. Ma una tenda si è mossa.",
+   "attori": [
+    {
+     "chi": "matteo",
+     "x": 0.25,
+     "azione": "scared",
+     "faccia": "shock"
+    }
+   ],
+   "effetti": [
+    "zoom"
+   ]
+  },
+  {
+   "sfondo": "interno_buio",
+   "durata": 4.5,
+   "testo": "Stasera è arrivata l'ultima lettera.",
+   "attori": [
+    {
+     "chi": "matteo",
+     "x": 0.4,
+     "azione": "idle",
+     "faccia": "shock"
+    }
+   ],
+   "effetti": [
+    "buio"
+   ],
+   "chat": [
+    [
+     "Kai",
+     "domani mi vedrai.",
+     "#fff176"
+    ],
+    [
+     "Kai",
+     "guarda la finestra.",
+     "#fff176"
+    ]
+   ]
+  },
+  {
+   "sfondo": "casa_notte",
+   "durata": 5.0,
+   "testo": "Dalla casa vuota, qualcuno mi salutava.",
+   "attori": [
+    {
+     "chi": "matteo",
+     "x": 0.22,
+     "azione": "idle",
+     "faccia": "shock"
+    },
+    {
+     "chi": "kai",
+     "x": 0.7,
+     "azione": "wave",
+     "faccia": "smile",
+     "scala": 0.7,
+     "verso": -1,
+     "appare": 0.25
+    }
+   ],
+   "effetti": [
+    "zoom"
+   ]
+  },
+  {
+   "sfondo": "interno_buio",
+   "durata": 3.5,
+   "testo": "Chi è Kai? Iscriviti per la parte 2!",
+   "attori": [],
+   "effetti": [
+    "buio"
+   ],
+   "testo_y": 960
+  }
+ ]
+}

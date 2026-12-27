@@ -1,0 +1,160 @@
+{
+ "titolo": "Il cane e i compiti",
+ "umore": "commedia",
+ "hud": "Classe 1B",
+ "gancio": "Il mio cane ha davvero mangiato i compiti.",
+ "personaggi": {
+  "bruno": {
+   "maglia": "#ffb300",
+   "pantaloni": "#1e88e5",
+   "capelli": "#6d4c41"
+  },
+  "prof": {
+   "maglia": "#7e57c2",
+   "pantaloni": "#37474f",
+   "capelli": "#9e9e9e"
+  }
+ },
+ "scene": [
+  {
+   "sfondo": "scuola",
+   "durata": 4.5,
+   "testo": "Prof, il mio cane ha mangiato i compiti. Giuro.",
+   "attori": [
+    {
+     "chi": "bruno",
+     "x": 0.32,
+     "azione": "idle",
+     "faccia": "sad"
+    },
+    {
+     "chi": "prof",
+     "x": 0.68,
+     "azione": "idle",
+     "faccia": "neutral",
+     "verso": -1
+    }
+   ]
+  },
+  {
+   "sfondo": "scuola",
+   "durata": 4.5,
+   "testo": "Tutta la classe è scoppiata a ridere.",
+   "attori": [
+    {
+     "chi": "bruno",
+     "x": 0.4,
+     "azione": "scared",
+     "faccia": "shock"
+    }
+   ],
+   "effetti": [
+    "tremore"
+   ]
+  },
+  {
+   "sfondo": "scuola",
+   "durata": 4.5,
+   "testo": "La prof ha sorriso: 'Allora domani portami il cane.'",
+   "attori": [
+    {
+     "chi": "prof",
+     "x": 0.55,
+     "azione": "idle",
+     "faccia": "smile",
+     "verso": -1
+    }
+   ],
+   "chat": [
+    [
+     "Prof",
+     "e anche i compiti rifatti.",
+     "#b39ddb"
+    ]
+   ]
+  },
+  {
+   "sfondo": "parco_giorno",
+   "durata": 4.5,
+   "testo": "La mattina dopo sono arrivato con Pippo al guinzaglio.",
+   "attori": [
+    {
+     "chi": "bruno",
+     "x": 0.2,
+     "azione": "walk",
+     "faccia": "smile",
+     "x_fine": 0.55
+    }
+   ]
+  },
+  {
+   "sfondo": "scuola",
+   "durata": 5.0,
+   "testo": "Pippo ha annusato la cattedra… e ha mangiato il registro.",
+   "attori": [
+    {
+     "chi": "bruno",
+     "x": 0.32,
+     "azione": "idle",
+     "faccia": "shock"
+    },
+    {
+     "chi": "prof",
+     "x": 0.68,
+     "azione": "scared",
+     "faccia": "shock",
+     "verso": -1
+    }
+   ],
+   "effetti": [
+    "zoom"
+   ]
+  },
+  {
+   "sfondo": "scuola",
+   "durata": 4.5,
+   "testo": "Niente interrogazioni per una settimana.",
+   "attori": [
+    {
+     "chi": "bruno",
+     "x": 0.32,
+     "azione": "jump",
+     "faccia": "smile"
+    },
+    {
+     "chi": "prof",
+     "x": 0.68,
+     "azione": "idle",
+     "faccia": "sad",
+     "verso": -1
+    }
+   ]
+  },
+  {
+   "sfondo": "scuola",
+   "durata": 4.5,
+   "testo": "Ora tutta la classe vuole adottare Pippo.",
+   "attori": [
+    {
+     "chi": "bruno",
+     "x": 0.45,
+     "azione": "wave",
+     "faccia": "smile"
+    }
+   ],
+   "effetti": [
+    "zoom"
+   ]
+  },
+  {
+   "sfondo": "interno_buio",
+   "durata": 3.5,
+   "testo": "Il tuo animale ha mai combinato guai? Scrivilo nei commenti!",
+   "attori": [],
+   "effetti": [
+    "buio"
+   ],
+   "testo_y": 960
+  }
+ ]
+}

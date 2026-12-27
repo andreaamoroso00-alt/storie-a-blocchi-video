@@ -179,9 +179,8 @@ def _(c):
     box(c, tx + 120, ty - 120, 60, 120, (0.2, 0.15, 0.1), 4, shade=False)
     baseplate(c, '#e8c77a')
 
-@bg('ascensore')
-def _(c):
-    # cabina metallica a pannelli, pulsantiera a destra con il misterioso tasto 13
+def _ascensore(c, speciale=13):
+    # cabina metallica a pannelli, pulsantiera a destra con il misterioso tasto speciale (13, o 14 dal 27/12)
     g = cairo.LinearGradient(0, 0, W, 0)
     g.add_color_stop_rgb(0, *rgb('#5d6470')); g.add_color_stop_rgb(0.5, *rgb('#8a929e')); g.add_color_stop_rgb(1, *rgb('#5d6470'))
     c.set_source(g); c.rectangle(0, 0, W, GROUND_Y); c.fill()
@@ -205,9 +204,10 @@ def _(c):
             if n > 13: break
             bx, by = 862 + col*80, 630 + row*50
             is13 = n == 13
+            t = str(speciale) if is13 else str(n)
             box(c, bx, by, 66, 40, (0.95, 0.55, 0.1) if is13 else (0.75, 0.77, 0.8), 8, shade=False)
             c.set_source_rgb(0.1, 0.1, 0.1)
-            t = str(n); tw = c.text_extents(t)[4]
+            tw = c.text_extents(t)[4]
             c.move_to(bx + 33 - tw/2, by + 30); c.show_text(t)
             n += 1
     # pavimento a lastre
@@ -216,6 +216,15 @@ def _(c):
         c.set_source_rgba(1, 1, 1, 0.08); c.rectangle(x, GROUND_Y, 4, H - GROUND_Y); c.fill()
     for y in range(GROUND_Y, H, 135):
         c.set_source_rgba(1, 1, 1, 0.08); c.rectangle(0, y, W, 4); c.fill()
+
+@bg('ascensore')
+def _(c):
+    _ascensore(c, 13)
+
+@bg('ascensore_14')
+def _(c):
+    # aggiunto il 27/12: il tasto 13 è sparito, al suo posto c'è il 14
+    _ascensore(c, 14)
 
 @bg('cucina')
 def _(c):

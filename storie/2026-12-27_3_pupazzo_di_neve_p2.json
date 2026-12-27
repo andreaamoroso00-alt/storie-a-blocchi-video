@@ -1,0 +1,213 @@
+{
+ "titolo": "Il pupazzo di neve - Parte 2",
+ "umore": "horror",
+ "gancio": "PARTE 2 – Il pupazzo è entrato?",
+ "personaggi": {
+  "pietro": {
+   "maglia": "#d84315",
+   "pantaloni": "#263238",
+   "capelli": "#4e342e"
+  },
+  "lia": {
+   "maglia": "#ff8a65",
+   "pantaloni": "#6a1b9a",
+   "capelli": "#ffb300"
+  },
+  "pupazzo": {
+   "maglia": "#fafafa",
+   "pantaloni": "#eeeeee",
+   "pelle": "#ffffff",
+   "capelli": "#212121"
+  },
+  "papa": {
+   "maglia": "#546e7a",
+   "pantaloni": "#3e2723",
+   "capelli": "#5d4037"
+  }
+ },
+ "scene": [
+  {
+   "sfondo": "neve_notte",
+   "durata": 3.0,
+   "testo": "Prima: sul vetro il pupazzo di neve ha scritto FAMMI ENTRARE.",
+   "attori": [
+    {
+     "chi": "pupazzo",
+     "x": 0.5,
+     "azione": "idle",
+     "faccia": "glow",
+     "scala": 1.1
+    }
+   ],
+   "effetti": [
+    "buio"
+   ]
+  },
+  {
+   "sfondo": "interno_buio",
+   "durata": 4.5,
+   "testo": "Non ho aperto. Ma Lia mi ha confessato una cosa.",
+   "attori": [
+    {
+     "chi": "pietro",
+     "x": 0.35,
+     "azione": "idle",
+     "faccia": "neutral"
+    },
+    {
+     "chi": "lia",
+     "x": 0.62,
+     "azione": "idle",
+     "faccia": "sad",
+     "scala": 0.75,
+     "verso": -1
+    }
+   ],
+   "effetti": [
+    "buio"
+   ]
+  },
+  {
+   "sfondo": "interno_buio",
+   "durata": 4.5,
+   "testo": "Lia tremava.",
+   "attori": [
+    {
+     "chi": "pietro",
+     "x": 0.3,
+     "azione": "idle",
+     "faccia": "shock"
+    },
+    {
+     "chi": "lia",
+     "x": 0.62,
+     "azione": "scared",
+     "faccia": "sad",
+     "scala": 0.75,
+     "verso": -1
+    }
+   ],
+   "effetti": [
+    "buio",
+    "sfarfallio"
+   ],
+   "chat": [
+    [
+     "Lia",
+     "l'ho sentito sussurrare…",
+     "#ffb300"
+    ],
+    [
+     "Lia",
+     "\"ho freddo\"",
+     "#ffb300"
+    ]
+   ]
+  },
+  {
+   "sfondo": "neve_notte",
+   "durata": 4.5,
+   "testo": "La mattina dopo, il pupazzo era sparito.",
+   "attori": [
+    {
+     "chi": "pietro",
+     "x": 0.45,
+     "azione": "idle",
+     "faccia": "shock"
+    }
+   ],
+   "effetti": [
+    "zoom"
+   ]
+  },
+  {
+   "sfondo": "cucina",
+   "durata": 4.5,
+   "testo": "In casa c'era una scia d'acqua. Partiva dalla porta.",
+   "attori": [
+    {
+     "chi": "pietro",
+     "x": 0.4,
+     "azione": "scared",
+     "faccia": "shock"
+    }
+   ],
+   "effetti": [
+    "zoom"
+   ]
+  },
+  {
+   "sfondo": "interno_buio",
+   "durata": 4.5,
+   "testo": "Arrivava fino alla camera di Lia.",
+   "attori": [
+    {
+     "chi": "pietro",
+     "x": 0.2,
+     "azione": "walk",
+     "faccia": "shock",
+     "x_fine": 0.5
+    }
+   ],
+   "effetti": [
+    "buio",
+    "sfarfallio"
+   ]
+  },
+  {
+   "sfondo": "interno_buio",
+   "durata": 4.5,
+   "testo": "Lia era seduta sul letto. Sorrideva.",
+   "attori": [
+    {
+     "chi": "lia",
+     "x": 0.5,
+     "azione": "idle",
+     "faccia": "smile",
+     "scala": 0.85
+    }
+   ],
+   "effetti": [
+    "buio",
+    "zoom"
+   ]
+  },
+  {
+   "sfondo": "interno_buio",
+   "durata": 5.0,
+   "testo": "Poi i suoi occhi si sono accesi. Rossi.",
+   "attori": [
+    {
+     "chi": "lia",
+     "x": 0.5,
+     "azione": "idle",
+     "faccia": "glow",
+     "scala": 0.85
+    }
+   ],
+   "effetti": [
+    "buio",
+    "tremore",
+    "flash_rosso"
+   ],
+   "chat": [
+    [
+     "Lia",
+     "ora ho caldo.",
+     "#ff6e6e"
+    ]
+   ],
+   "testo_colore": "#ff6e6e"
+  },
+  {
+   "sfondo": "interno_buio",
+   "durata": 3.5,
+   "testo": "Come la salvo? Iscriviti per la parte 3!",
+   "attori": [],
+   "effetti": [
+    "buio"
+   ],
+   "testo_y": 960
+  }
+ ]
+}

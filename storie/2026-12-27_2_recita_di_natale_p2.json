@@ -1,0 +1,210 @@
+{
+ "titolo": "La recita di Natale - Parte 2",
+ "umore": "drammatico",
+ "hud": "Classe 2C",
+ "gancio": "PARTE 2 – Chi vuole rovinare la recita?",
+ "personaggi": {
+  "nina": {
+   "maglia": "#26c6da",
+   "pantaloni": "#4a148c",
+   "capelli": "#c62828"
+  },
+  "alice": {
+   "maglia": "#aed581",
+   "pantaloni": "#5d4037",
+   "capelli": "#3e2723"
+  },
+  "maestra": {
+   "maglia": "#8d6e63",
+   "pantaloni": "#263238",
+   "capelli": "#bdbdbd"
+  },
+  "tommi": {
+   "maglia": "#ffca28",
+   "pantaloni": "#1565c0",
+   "capelli": "#c62828"
+  }
+ },
+ "scene": [
+  {
+   "sfondo": "scuola",
+   "durata": 3.0,
+   "testo": "Prima: un biglietto minacciava di svelare il mio segreto.",
+   "attori": [
+    {
+     "chi": "nina",
+     "x": 0.45,
+     "azione": "idle",
+     "faccia": "sad"
+    }
+   ]
+  },
+  {
+   "sfondo": "scuola",
+   "durata": 4.5,
+   "testo": "Ho raccontato il mio segreto ad Alice. Solo a lei.",
+   "attori": [
+    {
+     "chi": "nina",
+     "x": 0.32,
+     "azione": "idle",
+     "faccia": "sad"
+    },
+    {
+     "chi": "alice",
+     "x": 0.66,
+     "azione": "idle",
+     "faccia": "neutral",
+     "verso": -1
+    }
+   ]
+  },
+  {
+   "sfondo": "interno_buio",
+   "durata": 5.0,
+   "testo": "Due anni fa, a un'altra recita, mi sono bloccata. E ho pianto.",
+   "attori": [
+    {
+     "chi": "nina",
+     "x": 0.5,
+     "azione": "idle",
+     "faccia": "sad"
+    }
+   ],
+   "effetti": [
+    "buio",
+    "zoom"
+   ]
+  },
+  {
+   "sfondo": "scuola",
+   "durata": 4.5,
+   "testo": "Alice non ha riso. Mi ha detto:",
+   "attori": [
+    {
+     "chi": "nina",
+     "x": 0.32,
+     "azione": "idle",
+     "faccia": "neutral"
+    },
+    {
+     "chi": "alice",
+     "x": 0.66,
+     "azione": "wave",
+     "faccia": "smile",
+     "verso": -1
+    }
+   ],
+   "chat": [
+    [
+     "Alice",
+     "lo scopriamo insieme!",
+     "#aed581"
+    ],
+    [
+     "Alice",
+     "ho un'idea…",
+     "#aed581"
+    ]
+   ]
+  },
+  {
+   "sfondo": "interno_buio",
+   "durata": 4.5,
+   "testo": "Costume nuovo nell'armadietto. E brillantini sulla maniglia.",
+   "attori": [
+    {
+     "chi": "nina",
+     "x": 0.35,
+     "azione": "jump",
+     "faccia": "smile"
+    },
+    {
+     "chi": "alice",
+     "x": 0.62,
+     "azione": "jump",
+     "faccia": "smile",
+     "verso": -1
+    }
+   ],
+   "effetti": [
+    "zoom"
+   ]
+  },
+  {
+   "sfondo": "scuola",
+   "durata": 4.5,
+   "testo": "Il giorno dopo, il costume nuovo era sparito.",
+   "attori": [
+    {
+     "chi": "nina",
+     "x": 0.45,
+     "azione": "scared",
+     "faccia": "shock"
+    }
+   ],
+   "effetti": [
+    "zoom"
+   ]
+  },
+  {
+   "sfondo": "cucina",
+   "durata": 4.5,
+   "testo": "A cena, qualcuno aveva le mani piene di brillantini.",
+   "attori": [
+    {
+     "chi": "nina",
+     "x": 0.3,
+     "azione": "idle",
+     "faccia": "shock"
+    },
+    {
+     "chi": "tommi",
+     "x": 0.65,
+     "azione": "idle",
+     "faccia": "sad",
+     "scala": 0.75,
+     "verso": -1
+    }
+   ],
+   "effetti": [
+    "zoom"
+   ]
+  },
+  {
+   "sfondo": "cucina",
+   "durata": 4.5,
+   "testo": "Era Tommi. Il mio fratellino.",
+   "attori": [
+    {
+     "chi": "nina",
+     "x": 0.3,
+     "azione": "idle",
+     "faccia": "sad"
+    },
+    {
+     "chi": "tommi",
+     "x": 0.62,
+     "azione": "idle",
+     "faccia": "sad",
+     "scala": 0.75,
+     "verso": -1
+    }
+   ],
+   "effetti": [
+    "tremore"
+   ],
+   "testo_colore": "#ffd54f"
+  },
+  {
+   "sfondo": "interno_buio",
+   "durata": 3.5,
+   "testo": "Perché proprio lui? Iscriviti per la parte 3!",
+   "attori": [],
+   "effetti": [
+    "buio"
+   ],
+   "testo_y": 960
+  }
+ ]
+}

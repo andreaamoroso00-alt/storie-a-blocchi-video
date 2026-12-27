@@ -241,10 +241,19 @@
           "riassunto": "Al piano 13 Luca trova una stanza piena di oggetti persi dagli inquilini (anche l'orsetto di Irene) e un biglietto: 'Riporta tutto entro l'alba'; dall'ombra esce Irene: ci va da tre anni e prima la targhetta aveva il suo nome.",
           "titolo_yt": "🔍 Cosa c'è al piano 13? (Parte 2) #shorts",
           "caricamento": "Caricato il 23/12 da YouTube Studio, programmato con Windsor"
+        },
+        {
+          "n": 3,
+          "data": "2026-12-27",
+          "ora": "21:00",
+          "file": "2026-12-27_4_tasto_13_p3",
+          "video_id": null,
+          "riassunto": "Luca e Irene riportano ogni oggetto prima dell'alba; all'ultima porta c'è Ugo, il custode sparito vent'anni fa, che dà a Luca una chiave dorata: 'ora tocca a voi'; all'alba il tasto 13 sparisce e compare un tasto 14.",
+          "titolo_yt": "🔍 Il segreto del piano 13 (Parte 3) #shorts"
         }
       ],
       "uscite_previste": {
-        "p3": "2026-12-26 21:00"
+        "p3": "2026-12-27 21:00 (recupero: il giro del 26/12 non è partito)"
       },
       "stato": "in corso",
       "nota_ritardo": "p2 prevista il 20/12 non prodotta (nessun giro 18-21/12): spostata al 23/12 18:00, p3 al 26/12 21:00"
@@ -294,11 +303,19 @@
           "riassunto": "Nina, la più timida della 2C, diventa la stella della recita di Natale; il fratellino Tommi non sorride; spariscono copione e costume; un biglietto minaccia di svelare il suo segreto, che conosce solo la famiglia.",
           "titolo_yt": "🎭 Qualcuno vuole rovinare la mia recita (Parte 1) #shorts",
           "caricamento": "Caricato il 23/12 da YouTube Studio, programmato con Windsor"
+        },
+        {
+          "n": 2,
+          "data": "2026-12-27",
+          "ora": "15:00",
+          "file": "2026-12-27_2_recita_di_natale_p2",
+          "video_id": null,
+          "riassunto": "Nina confida ad Alice di essersi bloccata e aver pianto a una recita di due anni fa; con una trappola di brillantini scoprono che a far sparire il costume è stato il fratellino Tommi.",
+          "titolo_yt": "🎭 Chi vuole rovinare la mia recita? (Parte 2) #shorts"
         }
       ],
       "stato": "in corso",
       "uscite_previste": {
-        "p2": "2026-12-26 18:00",
         "p3": "2026-12-29 21:00"
       }
     },
@@ -346,13 +363,103 @@
           "riassunto": "Il pupazzo di neve di Pietro e Lia si avvicina ogni notte alla casa; stanotte è sotto la finestra di Pietro, gli occhi si accendono rossi e sul vetro appannato compare la scritta 'FAMMI ENTRARE'.",
           "titolo_yt": "☃️ Il pupazzo di neve si avvicina (Parte 1) #shorts",
           "caricamento": "Caricato il 24/12 con Windsor upload_video (computer di Andrea non collegato), programmato alle 20:30"
+        },
+        {
+          "n": 2,
+          "data": "2026-12-27",
+          "ora": "18:00",
+          "file": "2026-12-27_3_pupazzo_di_neve_p2",
+          "video_id": null,
+          "riassunto": "Lia ha sentito il pupazzo sussurrare 'ho freddo'; al mattino è sparito e una scia d'acqua porta alla camera di Lia, che sorride con gli occhi rossi: 'ora ho caldo'.",
+          "titolo_yt": "☃️ Il pupazzo di neve è entrato in casa (Parte 2) #shorts"
         }
       ],
       "stato": "in corso",
       "uscite_previste": {
-        "p2": "2026-12-27 18:00",
         "p3": "2026-12-30 21:00"
       }
+    },
+    {
+      "id": "G",
+      "titolo": "L'amico di penna",
+      "slug": "amico_di_penna",
+      "genere": "amicizia",
+      "personaggi": {
+        "matteo": {
+          "maglia": "#00897b",
+          "pantaloni": "#424242",
+          "capelli": "#212121",
+          "nota": "maglia verde (citata nella storia)"
+        },
+        "kai": {
+          "maglia": "#b0bec5",
+          "pantaloni": "#1b5e20",
+          "capelli": "#fff176"
+        }
+      },
+      "ambientazione": "scuola, parco_giorno, casa di fronte (casa_notte), cameretta (interno_buio)",
+      "scaletta": {
+        "p1": "Matteo scrive a un amico di penna sconosciuto, Kai, che dice di vivere lontanissimo; le lettere arrivano senza francobollo e Kai sa che oggi ha la maglia verde; nella casa di fronte, vuota da anni, si muove una tenda; ultima lettera 'domani mi vedrai'; dalla finestra di fronte qualcuno lo saluta.",
+        "p2": "Matteo bussa alla casa di fronte: Kai è un ragazzo appena trasferito con la mamma per sistemare la casa della nonna; è timidissimo e non va ancora a scuola, scriveva per farsi un amico senza dover parlare. Diventano amici. Colpo: sul cancello compare il cartello VENDESI: Kai ripartirà tra una settimana.",
+        "p3": "Matteo coinvolge tutta la classe: ognuno scrive una lettera a Kai e la imbuca nella sua cassetta; il giorno della partenza la classe è davanti a casa sua. La mamma di Kai vede il figlio felice e toglie il cartello: restano. Colpo finale: nella cassetta di Matteo arriva una nuova lettera senza francobollo, firmata da qualcuno che non conosce (gancio facoltativo stagione 2)."
+      },
+      "parti": [
+        {
+          "n": 1,
+          "data": "2026-12-27",
+          "ora": "13:00",
+          "file": "2026-12-27_1_amico_di_penna_p1",
+          "video_id": null,
+          "riassunto": "Matteo ha un amico di penna, Kai, che dice di vivere lontano ma manda lettere senza francobollo e sa che maglia indossa; dalla casa di fronte, vuota da anni, qualcuno lo saluta.",
+          "titolo_yt": "✉️ Il mio amico di penna sa troppo (Parte 1) #shorts"
+        }
+      ],
+      "stato": "in corso",
+      "uscite_previste": {
+        "p2": "2026-12-30 18:00",
+        "p3": "2027-01-02 21:00"
+      }
+    },
+    {
+      "id": "H",
+      "titolo": "Lo zaino scambiato",
+      "slug": "zaino_scambiato",
+      "genere": "amore",
+      "personaggi": {
+        "sofia": {
+          "maglia": "#ec407a",
+          "pantaloni": "#37474f",
+          "capelli": "#4e342e"
+        },
+        "leo": {
+          "maglia": "#42a5f5",
+          "pantaloni": "#5d4037",
+          "capelli": "#212121"
+        }
+      },
+      "ambientazione": "scuola (hud 'Classe 3A'), parco_giorno, cameretta (interno_buio), tramonto",
+      "scaletta": {
+        "p1": "Sofia e Leo hanno lo stesso zaino blu; Sofia prende per sbaglio quello di Leo e dentro trova un quaderno pieno di disegni di lei con scritto 'domani glielo dico'; Leo le scrive in chat 'NON aprirlo!!'.",
+        "p2": "Sofia fa finta di non aver visto niente e riconsegna lo zaino; Leo è rosso come un pomodoro. Per capire se lei sa, Leo organizza un 'compito di gruppo' con tutta la classe. Colpo: nel quaderno di Sofia, che Leo prende per sbaglio, c'è un disegno di LUI.",
+        "p3": "Entrambi sanno, nessuno parla; la classe se ne accorge e organizza un piano: scambiano di nuovo gli zaini con dentro un biglietto 'al tramonto, alla panchina'. Al tramonto si incontrano e si dichiarano. Colpo finale: i due zaini identici ora hanno un portachiavi a metà cuore ciascuno."
+      },
+      "parti": [
+        {
+          "n": 1,
+          "data": "2026-12-27",
+          "ora": "16:30",
+          "file": "2026-12-27_5_zaino_scambiato_p1",
+          "video_id": null,
+          "riassunto": "Sofia prende per sbaglio lo zaino identico di Leo e dentro trova un quaderno pieno di disegni di lei con scritto 'domani glielo dico'; Leo le scrive 'NON aprirlo!!'.",
+          "titolo_yt": "🎒 Ho preso lo zaino sbagliato… (Parte 1) #shorts"
+        }
+      ],
+      "stato": "in corso",
+      "uscite_previste": {
+        "p2": "2026-12-29 18:00",
+        "p3": "2027-01-01 21:00"
+      },
+      "nota": "serie che sarebbe partita il 26/12 (giro non partito), recuperata il 27/12 alle 16:30"
     }
   ],
   "palinsesto_avvio": {
@@ -445,6 +552,19 @@
         "mamma"
       ],
       "caricamento": "Caricato e pubblicato il 25/12 alle 22:45 (recupero manuale)"
+    },
+    {
+      "data": "2026-12-27",
+      "ora": "19:30",
+      "file": "2026-12-27_6_cane_compiti",
+      "titolo": "Il cane e i compiti",
+      "genere": "commedia",
+      "video_id": null,
+      "trama": "Bruno giura che il cane ha mangiato i compiti; la prof gli chiede di portarlo in classe; Pippo mangia il registro: niente interrogazioni per una settimana.",
+      "personaggi": [
+        "bruno",
+        "prof"
+      ]
     }
   ],
   "statistiche": {
@@ -457,9 +577,11 @@
   "sfondi_aggiunti": {
     "2026-12-22": "isola",
     "2026-12-23": "cucina",
-    "2026-12-24": "neve_notte"
+    "2026-12-24": "neve_notte",
+    "2026-12-27": "ascensore_14 (pulsantiera con tasto 14 al posto del 13)"
   },
   "nota_24_12": "Giro del 24/12 partito alle 19:20 (slot 13:00 e 18:00 già passati). Computer di Andrea non collegato al bridge: F p1 caricata con Windsor e programmata alle 20:30; letterina_sbagliata e babbo_in_giardino prodotte ma NON caricate (da recuperare).",
   "nota_25_12": "YouTube Studio (browser integrato) mostra 'Verifica la tua identità' al caricamento: auto mode non permette di procedere, serve che Andrea completi la verifica. Caricata solo A p3 via Windsor. Arretrati: B p3, C p3, letterina_sbagliata, babbo_in_giardino. Una bozza '2026 12 25 1 compagno di banco p3' potrebbe essere rimasta in Studio (upload completato ma interrotto dalla verifica). Il canale in Studio risulta rinominato 'I Racconti di Cubo'.",
-  "nota_25_12_sera": "Andrea ha rifatto l'accesso a Google nel browser integrato: verifica risolta. Arretrati (B p3, C p3, letterina, babbo) caricati e pubblicati subito; aggiunti i link 'Parte successiva' su B p2 e C p2."
+  "nota_25_12_sera": "Andrea ha rifatto l'accesso a Google nel browser integrato: verifica risolta. Arretrati (B p3, C p3, letterina, babbo) caricati e pubblicati subito; aggiunti i link 'Parte successiva' su B p2 e C p2.",
+  "nota_27_12": "Il giro del 27/12 (lanciato alle 9:57) ha prodotto G p1, E p2, F p2, D p3 ma non ha potuto fare push (permesso GitHub mancante nell'attività programmata); recuperati dalla patch nel progetto e caricati a mano dalla chat. Su richiesta di Andrea il 27/12 escono 6 Short: G p1 13:00, E p2 15:00, H p1 16:30 (serie del 26/12), F p2 18:00, autoconclusiva cane 19:30, D p3 21:00."
 }
