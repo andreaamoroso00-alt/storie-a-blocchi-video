@@ -247,15 +247,16 @@
           "data": "2026-12-27",
           "ora": "21:00",
           "file": "2026-12-27_4_tasto_13_p3",
-          "video_id": null,
+          "video_id": "3fAAFNyRxos",
           "riassunto": "Luca e Irene riportano ogni oggetto prima dell'alba; all'ultima porta c'è Ugo, il custode sparito vent'anni fa, che dà a Luca una chiave dorata: 'ora tocca a voi'; all'alba il tasto 13 sparisce e compare un tasto 14.",
-          "titolo_yt": "🔍 Il segreto del piano 13 (Parte 3) #shorts"
+          "titolo_yt": "🔍 Il segreto del piano 13 (Parte 3) #shorts",
+          "caricamento": "Caricato il 27/12 a mano dalla chat (YouTube Studio), programmato con Windsor"
         }
       ],
       "uscite_previste": {
         "p3": "2026-12-27 21:00 (recupero: il giro del 26/12 non è partito)"
       },
-      "stato": "in corso",
+      "stato": "conclusa",
       "nota_ritardo": "p2 prevista il 20/12 non prodotta (nessun giro 18-21/12): spostata al 23/12 18:00, p3 al 26/12 21:00"
     },
     {
@@ -309,9 +310,10 @@
           "data": "2026-12-27",
           "ora": "15:00",
           "file": "2026-12-27_2_recita_di_natale_p2",
-          "video_id": null,
+          "video_id": "z3ququODLs8",
           "riassunto": "Nina confida ad Alice di essersi bloccata e aver pianto a una recita di due anni fa; con una trappola di brillantini scoprono che a far sparire il costume è stato il fratellino Tommi.",
-          "titolo_yt": "🎭 Chi vuole rovinare la mia recita? (Parte 2) #shorts"
+          "titolo_yt": "🎭 Chi vuole rovinare la mia recita? (Parte 2) #shorts",
+          "caricamento": "Caricato il 27/12 a mano dalla chat (YouTube Studio), programmato con Windsor"
         }
       ],
       "stato": "in corso",
@@ -369,9 +371,10 @@
           "data": "2026-12-27",
           "ora": "18:00",
           "file": "2026-12-27_3_pupazzo_di_neve_p2",
-          "video_id": null,
+          "video_id": "1xrxY7c2tdM",
           "riassunto": "Lia ha sentito il pupazzo sussurrare 'ho freddo'; al mattino è sparito e una scia d'acqua porta alla camera di Lia, che sorride con gli occhi rossi: 'ora ho caldo'.",
-          "titolo_yt": "☃️ Il pupazzo di neve è entrato in casa (Parte 2) #shorts"
+          "titolo_yt": "☃️ Il pupazzo di neve è entrato in casa (Parte 2) #shorts",
+          "caricamento": "Caricato il 27/12 a mano dalla chat (YouTube Studio), programmato con Windsor"
         }
       ],
       "stato": "in corso",
@@ -409,9 +412,10 @@
           "data": "2026-12-27",
           "ora": "13:00",
           "file": "2026-12-27_1_amico_di_penna_p1",
-          "video_id": null,
+          "video_id": "o4SvdNcrfTI",
           "riassunto": "Matteo ha un amico di penna, Kai, che dice di vivere lontano ma manda lettere senza francobollo e sa che maglia indossa; dalla casa di fronte, vuota da anni, qualcuno lo saluta.",
-          "titolo_yt": "✉️ Il mio amico di penna sa troppo (Parte 1) #shorts"
+          "titolo_yt": "✉️ Il mio amico di penna sa troppo (Parte 1) #shorts",
+          "caricamento": "Caricato il 27/12 a mano dalla chat (YouTube Studio), programmato con Windsor"
         }
       ],
       "stato": "in corso",
@@ -449,9 +453,10 @@
           "data": "2026-12-27",
           "ora": "16:30",
           "file": "2026-12-27_5_zaino_scambiato_p1",
-          "video_id": null,
+          "video_id": "UapSPubRrNU",
           "riassunto": "Sofia prende per sbaglio lo zaino identico di Leo e dentro trova un quaderno pieno di disegni di lei con scritto 'domani glielo dico'; Leo le scrive 'NON aprirlo!!'.",
-          "titolo_yt": "🎒 Ho preso lo zaino sbagliato… (Parte 1) #shorts"
+          "titolo_yt": "🎒 Ho preso lo zaino sbagliato… (Parte 1) #shorts",
+          "caricamento": "Caricato il 27/12 a mano dalla chat (YouTube Studio), programmato con Windsor"
         }
       ],
       "stato": "in corso",
@@ -559,12 +564,13 @@
       "file": "2026-12-27_6_cane_compiti",
       "titolo": "Il cane e i compiti",
       "genere": "commedia",
-      "video_id": null,
+      "video_id": "j7s1DUpWR8w",
       "trama": "Bruno giura che il cane ha mangiato i compiti; la prof gli chiede di portarlo in classe; Pippo mangia il registro: niente interrogazioni per una settimana.",
       "personaggi": [
         "bruno",
         "prof"
-      ]
+      ],
+      "caricamento": "Caricato il 27/12 a mano dalla chat, programmato alle 19:30"
     }
   ],
   "statistiche": {
