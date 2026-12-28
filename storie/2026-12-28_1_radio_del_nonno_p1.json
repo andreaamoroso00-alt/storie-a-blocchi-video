@@ -51,7 +51,12 @@
    "chat": [
     [
      "Radio",
-     "domani pioverà alle 15:03",
+     "domani pioverà",
+     "#80deea"
+    ],
+    [
+     "Radio",
+     "alle 15:03",
      "#80deea"
     ]
    ]
