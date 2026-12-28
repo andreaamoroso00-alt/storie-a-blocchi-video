@@ -1,0 +1,174 @@
+{
+ "titolo": "La sciarpa troppo lunga",
+ "umore": "amore",
+ "gancio": "Ho fatto una sciarpa per lui. È venuta un disastro.",
+ "personaggi": {
+  "bianca": {
+   "maglia": "#ef5350",
+   "pantaloni": "#5d4037",
+   "capelli": "#fff59d"
+  },
+  "enea": {
+   "maglia": "#0d47a1",
+   "pantaloni": "#9e9e9e",
+   "capelli": "#3e2723"
+  }
+ },
+ "scene": [
+  {
+   "sfondo": "cucina",
+   "durata": 4.5,
+   "testo": "Per Natale volevo regalare a Enea una sciarpa fatta da me.",
+   "attori": [
+    {
+     "chi": "bianca",
+     "x": 0.45,
+     "azione": "idle",
+     "faccia": "smile"
+    }
+   ]
+  },
+  {
+   "sfondo": "cucina",
+   "durata": 4.5,
+   "testo": "Ho lavorato a maglia tutte le sere. Senza mai fermarmi.",
+   "attori": [
+    {
+     "chi": "bianca",
+     "x": 0.45,
+     "azione": "jump",
+     "faccia": "smile"
+    }
+   ],
+   "effetti": [
+    "zoom"
+   ]
+  },
+  {
+   "sfondo": "cucina",
+   "durata": 4.5,
+   "testo": "Risultato: una sciarpa lunga QUATTRO metri.",
+   "attori": [
+    {
+     "chi": "bianca",
+     "x": 0.45,
+     "azione": "idle",
+     "faccia": "shock"
+    }
+   ],
+   "effetti": [
+    "tremore"
+   ],
+   "testo_colore": "#ffd54f"
+  },
+  {
+   "sfondo": "neve_notte",
+   "durata": 4.5,
+   "testo": "Gliel'ho data lo stesso, rossa come un pomodoro.",
+   "attori": [
+    {
+     "chi": "bianca",
+     "x": 0.3,
+     "azione": "idle",
+     "faccia": "sad"
+    },
+    {
+     "chi": "enea",
+     "x": 0.68,
+     "azione": "idle",
+     "faccia": "neutral",
+     "verso": -1
+    }
+   ]
+  },
+  {
+   "sfondo": "neve_notte",
+   "durata": 5.0,
+   "testo": "Lui l'ha srotolata. E srotolata. E srotolata ancora.",
+   "attori": [
+    {
+     "chi": "bianca",
+     "x": 0.3,
+     "azione": "idle",
+     "faccia": "sad"
+    },
+    {
+     "chi": "enea",
+     "x": 0.68,
+     "azione": "idle",
+     "faccia": "shock",
+     "verso": -1
+    }
+   ],
+   "effetti": [
+    "zoom"
+   ],
+   "chat": [
+    [
+     "Enea",
+     "ma è infinita!",
+     "#90caf9"
+    ]
+   ]
+  },
+  {
+   "sfondo": "neve_notte",
+   "durata": 5.0,
+   "testo": "Poi l'ha avvolta intorno a tutti e due.",
+   "attori": [
+    {
+     "chi": "bianca",
+     "x": 0.4,
+     "azione": "idle",
+     "faccia": "love"
+    },
+    {
+     "chi": "enea",
+     "x": 0.58,
+     "azione": "hug",
+     "faccia": "love",
+     "verso": -1
+    }
+   ],
+   "effetti": [
+    "cuori"
+   ],
+   "chat": [
+    [
+     "Enea",
+     "così è perfetta.",
+     "#90caf9"
+    ],
+    [
+     "Enea",
+     "ci stiamo in due.",
+     "#90caf9"
+    ]
+   ]
+  },
+  {
+   "sfondo": "tramonto",
+   "durata": 4.0,
+   "testo": "La sciarpa più brutta del mondo. Il regalo più bello.",
+   "attori": [
+    {
+     "chi": "bianca",
+     "x": 0.42,
+     "azione": "hug",
+     "faccia": "love"
+    },
+    {
+     "chi": "enea",
+     "x": 0.58,
+     "azione": "hug",
+     "faccia": "love",
+     "verso": -1
+    }
+   ],
+   "effetti": [
+    "cuori",
+    "nero_finale"
+   ]
+  }
+ ]
+}

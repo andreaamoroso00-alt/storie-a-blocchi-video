@@ -465,6 +465,46 @@
         "p3": "2027-01-01 21:00"
       },
       "nota": "serie che sarebbe partita il 26/12 (giro non partito), recuperata il 27/12 alle 16:30"
+    },
+    {
+      "id": "I",
+      "titolo": "La radio del nonno",
+      "slug": "radio_del_nonno",
+      "genere": "mistero",
+      "personaggi": {
+        "greta": {
+          "maglia": "#f06292",
+          "pantaloni": "#283593",
+          "capelli": "#8d6e63"
+        },
+        "davide": {
+          "maglia": "#ffa726",
+          "pantaloni": "#37474f",
+          "capelli": "#212121"
+        }
+      },
+      "ambientazione": "soffitta (interno_buio), parco_giorno",
+      "scaletta": {
+        "p1": "Greta trova in soffitta la radio del nonno che a mezzanotte annuncia cosa succederà il giorno dopo (pioggia alle 15:03, Davide che cade dalla bici: lei lo salva); poi la radio dice 'Greta, domani NON salire in soffitta' e accanto c'è un biglietto con la sua calligrafia.",
+        "p2": "Greta ascolta la radio insieme a Davide: la voce è quella di Greta da grande, che manda messaggi per evitarle un errore di cui si pente ancora. Colpo: la radio annuncia 'il 31 dicembre Davide partirà per sempre' e Davide confessa che la sua famiglia si trasferisce.",
+        "p3": "Greta smette di aver paura del futuro: organizza con la classe una festa d'addio, lei e Davide si promettono di scriversi e si danno un abbraccio alla stazione. Colpo finale: la radio trasmette un ultimo messaggio con DUE voci adulte, Greta e Davide insieme: 'grazie. ora siamo felici'; poi si spegne per sempre."
+      },
+      "parti": [
+        {
+          "n": 1,
+          "data": "2026-12-28",
+          "ora": "13:00",
+          "file": "2026-12-28_1_radio_del_nonno_p1",
+          "video_id": null,
+          "riassunto": "Greta trova la radio del nonno che predice il giorno dopo; salva Davide da una caduta; la radio le dice di non salire in soffitta e accanto c'è un biglietto con la sua calligrafia.",
+          "titolo_yt": "📻 La radio del nonno predice il futuro (Parte 1) #shorts"
+        }
+      ],
+      "stato": "in corso",
+      "uscite_previste": {
+        "p2": "2026-12-31 18:00",
+        "p3": "2027-01-03 21:00"
+      }
     }
   ],
   "palinsesto_avvio": {
@@ -571,6 +611,33 @@
         "prof"
       ],
       "caricamento": "Caricato il 27/12 a mano dalla chat, programmato alle 19:30"
+    },
+    {
+      "data": "2026-12-28",
+      "ora": "18:00",
+      "file": "2026-12-28_2_specchio_in_ritardo",
+      "titolo": "Lo specchio in ritardo",
+      "genere": "horror",
+      "video_id": null,
+      "trama": "Il riflesso di Edo si muove un secondo dopo di lui, poi scrive 'girati' sul vetro; dietro non c'è nessuno e quando torna a guardare lo specchio è vuoto, per sempre.",
+      "personaggi": [
+        "edo"
+      ],
+      "titolo_yt": "🪞 Il mio riflesso è in ritardo #shorts"
+    },
+    {
+      "data": "2026-12-28",
+      "ora": "21:00",
+      "file": "2026-12-28_3_sciarpa_troppo_lunga",
+      "titolo": "La sciarpa troppo lunga",
+      "genere": "amore",
+      "video_id": null,
+      "trama": "Bianca lavora a maglia una sciarpa per Enea ma viene lunga quattro metri; lui la srotola ridendo e la avvolge intorno a tutti e due: 'così ci stiamo in due'.",
+      "personaggi": [
+        "bianca",
+        "enea"
+      ],
+      "titolo_yt": "🧣 Gli ho regalato una sciarpa di 4 metri #shorts"
     }
   ],
   "statistiche": {
@@ -589,5 +656,6 @@
   "nota_24_12": "Giro del 24/12 partito alle 19:20 (slot 13:00 e 18:00 già passati). Computer di Andrea non collegato al bridge: F p1 caricata con Windsor e programmata alle 20:30; letterina_sbagliata e babbo_in_giardino prodotte ma NON caricate (da recuperare).",
   "nota_25_12": "YouTube Studio (browser integrato) mostra 'Verifica la tua identità' al caricamento: auto mode non permette di procedere, serve che Andrea completi la verifica. Caricata solo A p3 via Windsor. Arretrati: B p3, C p3, letterina_sbagliata, babbo_in_giardino. Una bozza '2026 12 25 1 compagno di banco p3' potrebbe essere rimasta in Studio (upload completato ma interrotto dalla verifica). Il canale in Studio risulta rinominato 'I Racconti di Cubo'.",
   "nota_25_12_sera": "Andrea ha rifatto l'accesso a Google nel browser integrato: verifica risolta. Arretrati (B p3, C p3, letterina, babbo) caricati e pubblicati subito; aggiunti i link 'Parte successiva' su B p2 e C p2.",
-  "nota_27_12": "Il giro del 27/12 (lanciato alle 9:57) ha prodotto G p1, E p2, F p2, D p3 ma non ha potuto fare push (permesso GitHub mancante nell'attività programmata); recuperati dalla patch nel progetto e caricati a mano dalla chat. Su richiesta di Andrea il 27/12 escono 6 Short: G p1 13:00, E p2 15:00, H p1 16:30 (serie del 26/12), F p2 18:00, autoconclusiva cane 19:30, D p3 21:00."
+  "nota_27_12": "Il giro del 27/12 (lanciato alle 9:57) ha prodotto G p1, E p2, F p2, D p3 ma non ha potuto fare push (permesso GitHub mancante nell'attività programmata); recuperati dalla patch nel progetto e caricati a mano dalla chat. Su richiesta di Andrea il 27/12 escono 6 Short: G p1 13:00, E p2 15:00, H p1 16:30 (serie del 26/12), F p2 18:00, autoconclusiva cane 19:30, D p3 21:00.",
+  "nota_28_12": "Giro del 28/12: push su GitHub di nuovo rifiutato (repo non autorizzato per l'attività programmata). Lavoro salvato come patch nel progetto claude.ai 'Andrea' (claude/storie-a-blocchi/arretrati_2026-12-28.patch). Senza push i video non hanno URL pubblico: caricamento non eseguito, da recuperare."
 }

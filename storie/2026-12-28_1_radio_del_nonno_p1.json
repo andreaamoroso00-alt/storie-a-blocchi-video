@@ -1,0 +1,184 @@
+{
+ "titolo": "La radio del nonno",
+ "umore": "mistero",
+ "gancio": "La radio del nonno sa cosa succederà domani.",
+ "personaggi": {
+  "greta": {
+   "maglia": "#f06292",
+   "pantaloni": "#283593",
+   "capelli": "#8d6e63"
+  },
+  "davide": {
+   "maglia": "#ffa726",
+   "pantaloni": "#37474f",
+   "capelli": "#212121"
+  }
+ },
+ "scene": [
+  {
+   "sfondo": "interno_buio",
+   "durata": 4.5,
+   "testo": "In soffitta ho trovato la vecchia radio del nonno.",
+   "attori": [
+    {
+     "chi": "greta",
+     "x": 0.45,
+     "azione": "walk",
+     "faccia": "smile",
+     "x_fine": 0.5
+    }
+   ],
+   "effetti": [
+    "buio"
+   ]
+  },
+  {
+   "sfondo": "interno_buio",
+   "durata": 5.0,
+   "testo": "A mezzanotte si è accesa da sola.",
+   "attori": [
+    {
+     "chi": "greta",
+     "x": 0.45,
+     "azione": "scared",
+     "faccia": "shock"
+    }
+   ],
+   "effetti": [
+    "buio",
+    "zoom"
+   ],
+   "chat": [
+    [
+     "Radio",
+     "domani pioverà alle 15:03",
+     "#80deea"
+    ]
+   ]
+  },
+  {
+   "sfondo": "parco_giorno",
+   "durata": 4.5,
+   "testo": "Il giorno dopo, alle 15:03 in punto... ha piovuto.",
+   "attori": [
+    {
+     "chi": "greta",
+     "x": 0.45,
+     "azione": "idle",
+     "faccia": "shock"
+    }
+   ],
+   "effetti": [
+    "zoom"
+   ]
+  },
+  {
+   "sfondo": "interno_buio",
+   "durata": 5.0,
+   "testo": "La notte dopo ha parlato del mio migliore amico.",
+   "attori": [
+    {
+     "chi": "greta",
+     "x": 0.45,
+     "azione": "idle",
+     "faccia": "shock"
+    }
+   ],
+   "effetti": [
+    "buio",
+    "zoom"
+   ],
+   "chat": [
+    [
+     "Radio",
+     "Davide cadrà dalla bici",
+     "#80deea"
+    ],
+    [
+     "Radio",
+     "alle 16:20",
+     "#80deea"
+    ]
+   ]
+  },
+  {
+   "sfondo": "parco_giorno",
+   "durata": 4.5,
+   "testo": "Alle 16:20 l'ho fermato un attimo prima della buca.",
+   "attori": [
+    {
+     "chi": "greta",
+     "x": 0.25,
+     "azione": "run",
+     "faccia": "shock",
+     "x_fine": 0.45
+    },
+    {
+     "chi": "davide",
+     "x": 0.7,
+     "azione": "idle",
+     "faccia": "shock",
+     "verso": -1
+    }
+   ]
+  },
+  {
+   "sfondo": "interno_buio",
+   "durata": 5.0,
+   "testo": "Stanotte la radio ha detto il mio nome.",
+   "attori": [
+    {
+     "chi": "greta",
+     "x": 0.45,
+     "azione": "scared",
+     "faccia": "shock"
+    }
+   ],
+   "effetti": [
+    "buio",
+    "tremore"
+   ],
+   "chat": [
+    [
+     "Radio",
+     "Greta, domani",
+     "#80deea"
+    ],
+    [
+     "Radio",
+     "NON salire in soffitta",
+     "#80deea"
+    ]
+   ]
+  },
+  {
+   "sfondo": "interno_buio",
+   "durata": 5.0,
+   "testo": "Accanto alla radio c'era un biglietto. Con la MIA calligrafia.",
+   "attori": [
+    {
+     "chi": "greta",
+     "x": 0.45,
+     "azione": "idle",
+     "faccia": "shock"
+    }
+   ],
+   "effetti": [
+    "buio",
+    "zoom",
+    "flash_rosso"
+   ],
+   "testo_colore": "#ffd54f"
+  },
+  {
+   "sfondo": "interno_buio",
+   "durata": 3.5,
+   "testo": "Chi parla nella radio? Iscriviti per la parte 2!",
+   "attori": [],
+   "effetti": [
+    "buio"
+   ],
+   "testo_y": 960
+  }
+ ]
+}

@@ -1,0 +1,169 @@
+{
+ "titolo": "Lo specchio in ritardo",
+ "umore": "horror",
+ "gancio": "Il mio riflesso è in ritardo.",
+ "personaggi": {
+  "edo": {
+   "maglia": "#8e24aa",
+   "pantaloni": "#212121",
+   "capelli": "#ffcc80"
+  },
+  "riflesso": {
+   "maglia": "#8e24aa",
+   "pantaloni": "#212121",
+   "capelli": "#ffcc80"
+  }
+ },
+ "scene": [
+  {
+   "sfondo": "interno_buio",
+   "durata": 4.5,
+   "testo": "Ieri sera mi stavo lavando i denti davanti allo specchio.",
+   "attori": [
+    {
+     "chi": "edo",
+     "x": 0.3,
+     "azione": "idle",
+     "faccia": "smile"
+    },
+    {
+     "chi": "riflesso",
+     "x": 0.7,
+     "azione": "idle",
+     "faccia": "smile",
+     "verso": -1
+    }
+   ],
+   "effetti": [
+    "buio"
+   ]
+  },
+  {
+   "sfondo": "interno_buio",
+   "durata": 4.5,
+   "testo": "Ho alzato la mano. Il mio riflesso... un secondo dopo.",
+   "attori": [
+    {
+     "chi": "edo",
+     "x": 0.3,
+     "azione": "wave",
+     "faccia": "neutral"
+    },
+    {
+     "chi": "riflesso",
+     "x": 0.7,
+     "azione": "idle",
+     "faccia": "neutral",
+     "verso": -1
+    }
+   ],
+   "effetti": [
+    "buio",
+    "zoom"
+   ]
+  },
+  {
+   "sfondo": "interno_buio",
+   "durata": 4.5,
+   "testo": "Mi sono fermato. Lui ha continuato a salutare.",
+   "attori": [
+    {
+     "chi": "edo",
+     "x": 0.3,
+     "azione": "idle",
+     "faccia": "shock"
+    },
+    {
+     "chi": "riflesso",
+     "x": 0.7,
+     "azione": "wave",
+     "faccia": "smile",
+     "verso": -1
+    }
+   ],
+   "effetti": [
+    "buio",
+    "sfarfallio"
+   ]
+  },
+  {
+   "sfondo": "interno_buio",
+   "durata": 5.0,
+   "testo": "Poi sul vetro appannato è comparsa una scritta.",
+   "attori": [
+    {
+     "chi": "edo",
+     "x": 0.3,
+     "azione": "scared",
+     "faccia": "shock"
+    },
+    {
+     "chi": "riflesso",
+     "x": 0.7,
+     "azione": "idle",
+     "faccia": "smile",
+     "verso": -1
+    }
+   ],
+   "effetti": [
+    "buio",
+    "tremore"
+   ],
+   "chat": [
+    [
+     "Specchio",
+     "girati.",
+     "#ff6e6e"
+    ]
+   ]
+  },
+  {
+   "sfondo": "interno_buio",
+   "durata": 4.5,
+   "testo": "Mi sono girato. Dietro di me non c'era nessuno.",
+   "attori": [
+    {
+     "chi": "edo",
+     "x": 0.45,
+     "azione": "idle",
+     "faccia": "shock",
+     "verso": -1
+    }
+   ],
+   "effetti": [
+    "buio",
+    "zoom"
+   ]
+  },
+  {
+   "sfondo": "interno_buio",
+   "durata": 5.0,
+   "testo": "Sono tornato a guardare lo specchio. Ed era vuoto.",
+   "attori": [
+    {
+     "chi": "edo",
+     "x": 0.3,
+     "azione": "scared",
+     "faccia": "shock"
+    }
+   ],
+   "effetti": [
+    "buio",
+    "flash_rosso",
+    "tremore"
+   ],
+   "testo_colore": "#ff6e6e"
+  },
+  {
+   "sfondo": "interno_buio",
+   "durata": 4.0,
+   "testo": "Da quella sera, nel mio specchio non c'è più nessuno.",
+   "attori": [],
+   "effetti": [
+    "buio",
+    "nero_finale"
+   ],
+   "testo_y": 960
+  }
+ ]
+}
