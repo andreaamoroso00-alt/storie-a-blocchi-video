@@ -495,9 +495,10 @@
           "data": "2026-12-28",
           "ora": "13:00",
           "file": "2026-12-28_1_radio_del_nonno_p1",
-          "video_id": null,
+          "video_id": "--Jjf5l9ZnU",
           "riassunto": "Greta trova la radio del nonno che predice il giorno dopo; salva Davide da una caduta; la radio le dice di non salire in soffitta e accanto c'è un biglietto con la sua calligrafia.",
-          "titolo_yt": "📻 La radio del nonno predice il futuro (Parte 1) #shorts"
+          "titolo_yt": "📻 La radio del nonno predice il futuro (Parte 1) #shorts",
+          "caricamento": "Caricato il 28/12 da YouTube Studio (recupero dalla chat), programmato con Windsor"
         }
       ],
       "stato": "in corso",
@@ -618,12 +619,13 @@
       "file": "2026-12-28_2_specchio_in_ritardo",
       "titolo": "Lo specchio in ritardo",
       "genere": "horror",
-      "video_id": null,
+      "video_id": "-GwW_rJUnAY",
       "trama": "Il riflesso di Edo si muove un secondo dopo di lui, poi scrive 'girati' sul vetro; dietro non c'è nessuno e quando torna a guardare lo specchio è vuoto, per sempre.",
       "personaggi": [
         "edo"
       ],
-      "titolo_yt": "🪞 Il mio riflesso è in ritardo #shorts"
+      "titolo_yt": "🪞 Il mio riflesso è in ritardo #shorts",
+      "caricamento": "Caricato il 28/12 da YouTube Studio (recupero dalla chat), programmato con Windsor"
     },
     {
       "data": "2026-12-28",
@@ -631,13 +633,14 @@
       "file": "2026-12-28_3_sciarpa_troppo_lunga",
       "titolo": "La sciarpa troppo lunga",
       "genere": "amore",
-      "video_id": null,
+      "video_id": "POt7EYN8UPA",
       "trama": "Bianca lavora a maglia una sciarpa per Enea ma viene lunga quattro metri; lui la srotola ridendo e la avvolge intorno a tutti e due: 'così ci stiamo in due'.",
       "personaggi": [
         "bianca",
         "enea"
       ],
-      "titolo_yt": "🧣 Gli ho regalato una sciarpa di 4 metri #shorts"
+      "titolo_yt": "🧣 Gli ho regalato una sciarpa di 4 metri #shorts",
+      "caricamento": "Caricato il 28/12 da YouTube Studio (recupero dalla chat), programmato con Windsor"
     }
   ],
   "statistiche": {
@@ -657,5 +660,5 @@
   "nota_25_12": "YouTube Studio (browser integrato) mostra 'Verifica la tua identità' al caricamento: auto mode non permette di procedere, serve che Andrea completi la verifica. Caricata solo A p3 via Windsor. Arretrati: B p3, C p3, letterina_sbagliata, babbo_in_giardino. Una bozza '2026 12 25 1 compagno di banco p3' potrebbe essere rimasta in Studio (upload completato ma interrotto dalla verifica). Il canale in Studio risulta rinominato 'I Racconti di Cubo'.",
   "nota_25_12_sera": "Andrea ha rifatto l'accesso a Google nel browser integrato: verifica risolta. Arretrati (B p3, C p3, letterina, babbo) caricati e pubblicati subito; aggiunti i link 'Parte successiva' su B p2 e C p2.",
   "nota_27_12": "Il giro del 27/12 (lanciato alle 9:57) ha prodotto G p1, E p2, F p2, D p3 ma non ha potuto fare push (permesso GitHub mancante nell'attività programmata); recuperati dalla patch nel progetto e caricati a mano dalla chat. Su richiesta di Andrea il 27/12 escono 6 Short: G p1 13:00, E p2 15:00, H p1 16:30 (serie del 26/12), F p2 18:00, autoconclusiva cane 19:30, D p3 21:00.",
-  "nota_28_12": "Giro del 28/12: push su GitHub di nuovo rifiutato (repo non autorizzato per l'attività programmata). Lavoro salvato come patch nel progetto claude.ai 'Andrea' (claude/storie-a-blocchi/arretrati_2026-12-28.patch). Senza push i video non hanno URL pubblico: caricamento non eseguito, da recuperare."
+  "nota_28_12": "Giro del 28/12: push su GitHub di nuovo rifiutato (repo non autorizzato per l'attività programmata). Lavoro salvato come patch nel progetto claude.ai 'Andrea' (claude/storie-a-blocchi/arretrati_2026-12-28.patch). Senza push i video non hanno URL pubblico: caricamento non eseguito, da recuperare. RISOLTO: patch applicata dalla chat il 28/12 mattina, i 3 Short caricati e programmati alle 13:00, 18:00 e 21:00; attività programmata ricreata."
 }
