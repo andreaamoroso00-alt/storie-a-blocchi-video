@@ -1,0 +1,235 @@
+{
+ "titolo": "La recita di Natale - Parte 3",
+ "umore": "drammatico",
+ "hud": "Classe 2C",
+ "gancio": "PARTE 3 – Perché l'hai fatto, Tommi?",
+ "personaggi": {
+  "nina": {
+   "maglia": "#26c6da",
+   "pantaloni": "#4a148c",
+   "capelli": "#c62828"
+  },
+  "alice": {
+   "maglia": "#aed581",
+   "pantaloni": "#5d4037",
+   "capelli": "#3e2723"
+  },
+  "maestra": {
+   "maglia": "#8d6e63",
+   "pantaloni": "#263238",
+   "capelli": "#bdbdbd"
+  },
+  "tommi": {
+   "maglia": "#ffca28",
+   "pantaloni": "#1565c0",
+   "capelli": "#c62828"
+  }
+ },
+ "scene": [
+  {
+   "sfondo": "cucina",
+   "durata": 3.5,
+   "testo": "Prima: a rovinare la mia recita era Tommi, il mio fratellino.",
+   "attori": [
+    {
+     "chi": "nina",
+     "x": 0.3,
+     "azione": "idle",
+     "faccia": "sad"
+    },
+    {
+     "chi": "tommi",
+     "x": 0.62,
+     "azione": "idle",
+     "faccia": "sad",
+     "scala": 0.75,
+     "verso": -1
+    }
+   ]
+  },
+  {
+   "sfondo": "cucina",
+   "durata": 5,
+   "testo": "Aveva paura che finisse come due anni fa.",
+   "attori": [
+    {
+     "chi": "nina",
+     "x": 0.3,
+     "azione": "idle",
+     "faccia": "shock"
+    },
+    {
+     "chi": "tommi",
+     "x": 0.62,
+     "azione": "idle",
+     "faccia": "sad",
+     "scala": 0.75,
+     "verso": -1
+    }
+   ],
+   "chat": [
+    [
+     "Tommi",
+     "quel giorno piangevi…",
+     "#ffca28"
+    ],
+    [
+     "Tommi",
+     "volevo proteggerti",
+     "#ffca28"
+    ]
+   ]
+  },
+  {
+   "sfondo": "cucina",
+   "durata": 4.5,
+   "testo": "L'ho abbracciato forte. «Stavolta ci provo.»",
+   "attori": [
+    {
+     "chi": "nina",
+     "x": 0.4,
+     "azione": "hug",
+     "faccia": "smile"
+    },
+    {
+     "chi": "tommi",
+     "x": 0.56,
+     "azione": "hug",
+     "faccia": "smile",
+     "scala": 0.75,
+     "verso": -1
+    }
+   ],
+   "effetti": [
+    "zoom"
+   ]
+  },
+  {
+   "sfondo": "scuola",
+   "durata": 4.5,
+   "testo": "La sera della recita. Tocca a me. Mi tremano le gambe.",
+   "attori": [
+    {
+     "chi": "nina",
+     "x": 0.5,
+     "azione": "scared",
+     "faccia": "sad"
+    },
+    {
+     "chi": "alice",
+     "x": 0.82,
+     "azione": "wave",
+     "faccia": "smile",
+     "scala": 0.85,
+     "verso": -1
+    }
+   ]
+  },
+  {
+   "sfondo": "scuola",
+   "durata": 4,
+   "testo": "E all'improvviso… salta la luce.",
+   "attori": [
+    {
+     "chi": "nina",
+     "x": 0.5,
+     "azione": "idle",
+     "faccia": "shock"
+    }
+   ],
+   "effetti": [
+    "buio",
+    "sfarfallio"
+   ]
+  },
+  {
+   "sfondo": "scuola",
+   "durata": 4.5,
+   "testo": "Al buio nessuno mi guardava. Così ho cominciato a cantare.",
+   "attori": [
+    {
+     "chi": "nina",
+     "x": 0.5,
+     "azione": "idle",
+     "faccia": "smile"
+    }
+   ],
+   "effetti": [
+    "buio",
+    "zoom"
+   ]
+  },
+  {
+   "sfondo": "scuola",
+   "durata": 4.5,
+   "testo": "Quando la luce è tornata, erano tutti in piedi.",
+   "attori": [
+    {
+     "chi": "nina",
+     "x": 0.5,
+     "azione": "idle",
+     "faccia": "shock"
+    },
+    {
+     "chi": "alice",
+     "x": 0.2,
+     "azione": "jump",
+     "faccia": "smile"
+    },
+    {
+     "chi": "maestra",
+     "x": 0.8,
+     "azione": "jump",
+     "faccia": "smile",
+     "verso": -1
+    }
+   ]
+  },
+  {
+   "sfondo": "scuola",
+   "durata": 5,
+   "testo": "In prima fila Tommi alzava un cartello: «È MIA SORELLA!»",
+   "attori": [
+    {
+     "chi": "nina",
+     "x": 0.32,
+     "azione": "idle",
+     "faccia": "love"
+    },
+    {
+     "chi": "tommi",
+     "x": 0.66,
+     "azione": "jump",
+     "faccia": "smile",
+     "scala": 0.75,
+     "verso": -1
+    }
+   ],
+   "testo_colore": "#ffd54f"
+  },
+  {
+   "sfondo": "neve_notte",
+   "durata": 4.5,
+   "testo": "Non ho più paura del palco. Ho il mio fan numero uno.",
+   "attori": [
+    {
+     "chi": "nina",
+     "x": 0.42,
+     "azione": "hug",
+     "faccia": "love"
+    },
+    {
+     "chi": "tommi",
+     "x": 0.58,
+     "azione": "hug",
+     "faccia": "smile",
+     "scala": 0.75,
+     "verso": -1
+    }
+   ],
+   "effetti": [
+    "cuori"
+   ]
+  }
+ ]
+}

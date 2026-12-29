@@ -1,0 +1,202 @@
+{
+ "titolo": "L'uovo sotto la scuola (Parte 1)",
+ "umore": "avventura",
+ "hud": "Classe 1B",
+ "gancio": "Sotto la mia scuola c'è qualcosa di vivo.",
+ "personaggi": {
+  "zeno": {
+   "maglia": "#7cb342",
+   "pantaloni": "#4e342e",
+   "capelli": "#e65100"
+  },
+  "ambra": {
+   "maglia": "#ab47bc",
+   "pantaloni": "#263238",
+   "capelli": "#1b1b1b"
+  },
+  "brace": {
+   "maglia": "#43a047",
+   "pantaloni": "#2e7d32",
+   "pelle": "#66bb6a",
+   "capelli": "#ff7043"
+  }
+ },
+ "scene": [
+  {
+   "sfondo": "scuola",
+   "durata": 4.5,
+   "testo": "La mia scuola non ha i termosifoni. Eppure fa sempre caldo.",
+   "attori": [
+    {
+     "chi": "zeno",
+     "x": 0.45,
+     "azione": "idle",
+     "faccia": "smile"
+    }
+   ],
+   "testo_y": 1600
+  },
+  {
+   "sfondo": "scuola",
+   "durata": 4.5,
+   "testo": "Ieri, sotto il pavimento, qualcosa ha bussato. Tre colpi.",
+   "attori": [
+    {
+     "chi": "zeno",
+     "x": 0.45,
+     "azione": "scared",
+     "faccia": "shock"
+    }
+   ],
+   "effetti": [
+    "tremore"
+   ]
+  },
+  {
+   "sfondo": "scuola",
+   "durata": 4.5,
+   "testo": "Non ero l'unico ad averli sentiti.",
+   "attori": [
+    {
+     "chi": "zeno",
+     "x": 0.32,
+     "azione": "idle",
+     "faccia": "neutral"
+    },
+    {
+     "chi": "ambra",
+     "x": 0.68,
+     "azione": "idle",
+     "faccia": "shock",
+     "verso": -1
+    }
+   ],
+   "chat": [
+    [
+     "Ambra",
+     "veniva da SOTTO!",
+     "#ce93d8"
+    ],
+    [
+     "Zeno",
+     "restiamo dopo?",
+     "#7cb342"
+    ]
+   ]
+  },
+  {
+   "sfondo": "scuola",
+   "durata": 4.5,
+   "testo": "Sotto la cattedra c'era una botola. E una scala.",
+   "attori": [
+    {
+     "chi": "zeno",
+     "x": 0.32,
+     "azione": "idle",
+     "faccia": "shock"
+    },
+    {
+     "chi": "ambra",
+     "x": 0.66,
+     "azione": "idle",
+     "faccia": "neutral",
+     "verso": -1
+    }
+   ],
+   "effetti": [
+    "buio",
+    "zoom"
+   ]
+  },
+  {
+   "sfondo": "grotta",
+   "durata": 5,
+   "testo": "In fondo, una grotta. E un uovo più grande di noi.",
+   "attori": [
+    {
+     "chi": "zeno",
+     "x": 0.2,
+     "azione": "walk",
+     "faccia": "shock",
+     "x_fine": 0.3
+    },
+    {
+     "chi": "ambra",
+     "x": 0.36,
+     "azione": "walk",
+     "faccia": "shock",
+     "x_fine": 0.48
+    }
+   ]
+  },
+  {
+   "sfondo": "grotta",
+   "durata": 4.5,
+   "testo": "Era bollente. Poi ha fatto: CRAC.",
+   "attori": [
+    {
+     "chi": "zeno",
+     "x": 0.22,
+     "azione": "scared",
+     "faccia": "shock"
+    },
+    {
+     "chi": "ambra",
+     "x": 0.44,
+     "azione": "scared",
+     "faccia": "shock"
+    }
+   ],
+   "effetti": [
+    "tremore",
+    "zoom"
+   ],
+   "testo_colore": "#ffd54f"
+  },
+  {
+   "sfondo": "grotta",
+   "durata": 5,
+   "testo": "È uscito un cucciolo di drago. E ci ha chiamati…",
+   "attori": [
+    {
+     "chi": "zeno",
+     "x": 0.22,
+     "azione": "idle",
+     "faccia": "shock"
+    },
+    {
+     "chi": "ambra",
+     "x": 0.44,
+     "azione": "idle",
+     "faccia": "love"
+    },
+    {
+     "chi": "brace",
+     "x": 0.74,
+     "azione": "wave",
+     "faccia": "smile",
+     "scala": 0.75,
+     "verso": -1,
+     "appare": 0.05
+    }
+   ],
+   "chat": [
+    [
+     "???",
+     "…mamma?",
+     "#ff7043"
+    ]
+   ]
+  },
+  {
+   "sfondo": "interno_buio",
+   "durata": 3.5,
+   "testo": "Dove lo nascondiamo? La parte 2 arriva: iscriviti!",
+   "attori": [],
+   "effetti": [
+    "buio"
+   ],
+   "testo_y": 960
+  }
+ ]
+}

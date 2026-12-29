@@ -1,0 +1,214 @@
+{
+ "titolo": "Lo zaino scambiato - Parte 2",
+ "umore": "amore",
+ "hud": "Classe 3A",
+ "gancio": "PARTE 2 – So il suo segreto. Lui non lo sa.",
+ "personaggi": {
+  "sofia": {
+   "maglia": "#ec407a",
+   "pantaloni": "#37474f",
+   "capelli": "#4e342e"
+  },
+  "leo": {
+   "maglia": "#42a5f5",
+   "pantaloni": "#5d4037",
+   "capelli": "#212121"
+  },
+  "leo_rosso": {
+   "maglia": "#42a5f5",
+   "pantaloni": "#5d4037",
+   "capelli": "#212121",
+   "pelle": "#ff6b5a"
+  }
+ },
+ "scene": [
+  {
+   "sfondo": "interno_buio",
+   "durata": 3.5,
+   "testo": "Prima: nello zaino di Leo ho trovato disegni di me.",
+   "attori": [
+    {
+     "chi": "sofia",
+     "x": 0.45,
+     "azione": "idle",
+     "faccia": "love"
+    }
+   ]
+  },
+  {
+   "sfondo": "scuola",
+   "durata": 4.5,
+   "testo": "Gliel'ho ridato facendo finta di niente.",
+   "attori": [
+    {
+     "chi": "sofia",
+     "x": 0.32,
+     "azione": "idle",
+     "faccia": "smile"
+    },
+    {
+     "chi": "leo",
+     "x": 0.68,
+     "azione": "idle",
+     "faccia": "shock",
+     "verso": -1
+    }
+   ],
+   "chat": [
+    [
+     "Leo",
+     "l'hai aperto?",
+     "#42a5f5"
+    ],
+    [
+     "Sofia",
+     "io? noooo",
+     "#ec407a"
+    ]
+   ]
+  },
+  {
+   "sfondo": "scuola",
+   "durata": 4,
+   "testo": "È diventato rosso come un pomodoro.",
+   "attori": [
+    {
+     "chi": "sofia",
+     "x": 0.32,
+     "azione": "idle",
+     "faccia": "love"
+    },
+    {
+     "chi": "leo_rosso",
+     "x": 0.68,
+     "azione": "scared",
+     "faccia": "shock",
+     "verso": -1
+    }
+   ],
+   "effetti": [
+    "zoom"
+   ]
+  },
+  {
+   "sfondo": "parco_giorno",
+   "durata": 4.5,
+   "testo": "Per capire se sapevo, mi ha proposto i compiti insieme.",
+   "attori": [
+    {
+     "chi": "sofia",
+     "x": 0.35,
+     "azione": "idle",
+     "faccia": "smile"
+    },
+    {
+     "chi": "leo",
+     "x": 0.65,
+     "azione": "wave",
+     "faccia": "smile",
+     "verso": -1
+    }
+   ]
+  },
+  {
+   "sfondo": "parco_giorno",
+   "durata": 4.5,
+   "testo": "Due ore vicini. Non abbiamo scritto una riga.",
+   "attori": [
+    {
+     "chi": "sofia",
+     "x": 0.4,
+     "azione": "idle",
+     "faccia": "love"
+    },
+    {
+     "chi": "leo",
+     "x": 0.62,
+     "azione": "idle",
+     "faccia": "love",
+     "verso": -1
+    }
+   ],
+   "effetti": [
+    "cuori"
+   ]
+  },
+  {
+   "sfondo": "tramonto",
+   "durata": 4.5,
+   "testo": "Era tardi: abbiamo preso i quaderni e via, di corsa.",
+   "attori": [
+    {
+     "chi": "sofia",
+     "x": 0.4,
+     "azione": "run",
+     "faccia": "smile",
+     "x_fine": 0.1,
+     "verso": -1
+    },
+    {
+     "chi": "leo",
+     "x": 0.6,
+     "azione": "run",
+     "faccia": "smile",
+     "x_fine": 0.9
+    }
+   ]
+  },
+  {
+   "sfondo": "interno_buio",
+   "durata": 4.5,
+   "testo": "A casa ho aperto il mio quaderno. Ma non era il mio.",
+   "attori": [
+    {
+     "chi": "sofia",
+     "x": 0.45,
+     "azione": "idle",
+     "faccia": "shock"
+    }
+   ],
+   "effetti": [
+    "zoom"
+   ]
+  },
+  {
+   "sfondo": "interno_buio",
+   "durata": 5,
+   "testo": "Il mio ce l'aveva Leo. Pieno di disegni di LUI.",
+   "attori": [
+    {
+     "chi": "sofia",
+     "x": 0.45,
+     "azione": "scared",
+     "faccia": "shock"
+    }
+   ],
+   "effetti": [
+    "tremore"
+   ],
+   "chat": [
+    [
+     "Leo",
+     "Sofia…",
+     "#42a5f5"
+    ],
+    [
+     "Leo",
+     "perché ci sono IO?",
+     "#42a5f5"
+    ]
+   ],
+   "testo_colore": "#ffd54f"
+  },
+  {
+   "sfondo": "interno_buio",
+   "durata": 3.5,
+   "testo": "Chi parlerà per primo? Iscriviti per la parte 3!",
+   "attori": [],
+   "effetti": [
+    "buio"
+   ],
+   "testo_y": 960
+  }
+ ]
+}

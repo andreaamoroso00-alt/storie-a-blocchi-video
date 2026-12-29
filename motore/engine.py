@@ -287,6 +287,40 @@ def _(c):
         c.rectangle(rnd.uniform(0, W), rnd.uniform(0, GROUND_Y - 40), s, s); c.fill()
     baseplate(c, '#dfe8f2')
 
+def _grotta(c, uovo=True):
+    # grotta calda sotto la scuola: roccia a blocchi, cristalli luminosi, scala e nido con uovo gigante
+    g = cairo.LinearGradient(0, 0, 0, GROUND_Y)
+    g.add_color_stop_rgb(0, *rgb('#2a1e33')); g.add_color_stop_rgb(1, *rgb('#7a4038'))
+    c.set_source(g); c.rectangle(0, 0, W, GROUND_Y); c.fill()
+    rnd = random.Random(21)
+    for row, y in enumerate(range(0, GROUND_Y, 120)):  # parete di blocchi
+        for x in range(-60 * (row % 2), W, 120):
+            c.set_source_rgba(0, 0, 0, rnd.uniform(0.04, 0.2)); c.rectangle(x + 3, y + 3, 114, 114); c.fill()
+    for i, x in enumerate(range(0, W, 120)):  # stalattiti
+        h_ = (150, 90, 210, 120, 60, 170, 100, 230, 130)[i % 9]
+        box(c, x, -10, 120, h_, (0.17, 0.12, 0.2), 6, shade=False)
+        box(c, x + 30, h_ - 20, 60, 70, (0.17, 0.12, 0.2), 6, shade=False)
+    for i in range(6):  # scala che scende dalla botola
+        box(c, -20, GROUND_Y - 70*(i + 1), 330 - i*50, 72, (0.42, 0.34, 0.36), 4, shade=False)
+    for x, y, h_, col in ((420, 760, 110, (0.3, 0.9, 0.9)), (980, 640, 130, (1, 0.6, 0.25)), (150, 620, 100, (1, 0.6, 0.25)), (690, 560, 90, (0.3, 0.9, 0.9))):
+        c.set_source_rgba(*col, 0.18); c.rectangle(x - 60, y - 40, 150, h_ + 80); c.fill()
+        box(c, x, y, 34, h_, col, 8); box(c, x - 26, y + 40, 26, h_ - 40, col, 6)
+    nx = 800
+    if uovo:
+        c.set_source_rgba(1, 0.65, 0.2, 0.22); c.rectangle(nx - 220, GROUND_Y - 500, 440, 500); c.fill()
+        for dy, w_ in ((420, 130), (360, 210), (290, 270), (210, 300), (130, 280)):  # uovo a gradini
+            box(c, nx - w_/2, GROUND_Y - dy, w_, 90, (0.35, 0.72, 0.5), 14, shade=False)
+        for dx, dy in ((-80, 310), (40, 360), (70, 230), (-30, 220), (-100, 190)):
+            box(c, nx + dx, GROUND_Y - dy, 44, 44, (1, 0.8, 0.35), 8, shade=False)
+    for i, dx in enumerate((-230, -150, -70, 10, 90, 160)):  # nido di pietre
+        box(c, nx + dx, GROUND_Y - 80 - (i % 2)*14, 90, 96, (0.38, 0.28, 0.27), 12)
+    baseplate(c, '#5a3a35')
+
+@bg('grotta')
+def _(c):
+    # aggiunto il 29/12
+    _grotta(c, True)
+
 # ---------------- personaggi ----------------
 def avatar(c, x, scale, shirt, pants, t, action='idle', face='smile', facing=1, alpha=1.0, skin=SKIN, hair=None):
     s = scale
