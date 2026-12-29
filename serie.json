@@ -320,9 +320,10 @@
           "data": "2026-12-29",
           "ora": "21:00",
           "file": "2026-12-29_3_recita_di_natale_p3",
-          "video_id": null,
+          "video_id": "f3cs37Dq6Kk",
           "riassunto": "Tommi voleva solo proteggere Nina; lei lo abbraccia e ci riprova. Alla recita salta la luce, Nina canta al buio, applausi, e Tommi alza il cartello 'È MIA SORELLA!'.",
-          "titolo_yt": "🎭 Al buio ho trovato il coraggio (Parte 3) #shorts"
+          "titolo_yt": "🎭 Al buio ho trovato il coraggio (Parte 3) #shorts",
+          "caricamento": "Caricato il 29/12 da YouTube Studio, programmato con Windsor"
         }
       ],
       "stato": "conclusa",
@@ -470,9 +471,10 @@
           "data": "2026-12-29",
           "ora": "18:00",
           "file": "2026-12-29_2_zaino_scambiato_p2",
-          "video_id": null,
+          "video_id": "XKIaXlZC7RY",
           "riassunto": "Sofia ridà lo zaino facendo finta di niente; Leo, rosso, propone i compiti insieme; nella fretta si scambiano i quaderni e Leo trova in quello di Sofia tanti disegni di lui.",
-          "titolo_yt": "🎒 Lui non sa che ho visto tutto (Parte 2) #shorts"
+          "titolo_yt": "🎒 Lui non sa che ho visto tutto (Parte 2) #shorts",
+          "caricamento": "Caricato il 29/12 da YouTube Studio, programmato con Windsor"
         }
       ],
       "stato": "in corso",
@@ -557,9 +559,10 @@
           "data": "2026-12-29",
           "ora": "13:00",
           "file": "2026-12-29_1_uovo_sotto_la_scuola_p1",
-          "video_id": null,
+          "video_id": "XdWvy1y0wbs",
           "riassunto": "Zeno e Ambra seguono tre colpi sotto il pavimento della scuola sempre calda e trovano una grotta con un uovo gigante: nasce un cucciolo di drago che li chiama 'mamma?'.",
-          "titolo_yt": "🐉 C'è un uovo sotto la mia scuola (Parte 1) #shorts"
+          "titolo_yt": "🐉 C'è un uovo sotto la mia scuola (Parte 1) #shorts",
+          "caricamento": "Caricato il 29/12 da YouTube Studio, programmato con Windsor"
         }
       ],
       "stato": "in corso",
@@ -708,7 +711,8 @@
     "2026-12-17": "Views Studio alle 9:45: A p1 1.088, B p1 1.034, C p1 1.012",
     "2026-12-22": "Views alle 14:30: A p1 1.171, B p1 1.223, C p1 1.085, D p1 966, nonna 1.212, festa 1.175",
     "2026-12-23": "Views alle 9:45 (Windsor): A p1 1.171, B p1 1.223, C p1 1.085, D p1 967, nonna 1.213, festa 1.175, A p2 225, B p2 432, C p2 192",
-    "2026-12-25": "Views alle 9:40 (Windsor): A p1 1.173, B p1 1.224, C p1 1.086, D p1 970, nonna 1.214, festa 1.178, A p2 234, B p2 436, C p2 195, E p1 1.004, D p2 316, cenone 1.048, F p1 111"
+    "2026-12-25": "Views alle 9:40 (Windsor): A p1 1.173, B p1 1.224, C p1 1.086, D p1 970, nonna 1.214, festa 1.178, A p2 234, B p2 436, C p2 195, E p1 1.004, D p2 316, cenone 1.048, F p1 111",
+    "2026-12-29": "Windsor ore 9:50 (canale: 34 iscritti, 16.514 views): A 1.174/236/450, B 1.226/438/116, C 1.086/197/181, D 971/318/65, E 1.067/229, F 127/327, G p1 328, H p1 792, I p1 194; nonna 1.214, festa 1.180, cenone 1.147, letterina 689, babbo 1.129, cane 1.129, specchio 672, sciarpa 381"
   },
   "nota_22_12": "I giri del 18-21/12 non sono partiti: nessuna parte 2 era uscita. Il 22/12 escono quindi le PARTI 2 di A, B, C (invece delle parti 3) e le parti 3 slittano al 25/12. La serie del 18/12 e le autoconclusive del 18-21/12 non sono mai state prodotte.",
   "sfondi_aggiunti": {
@@ -723,5 +727,5 @@
   "nota_25_12_sera": "Andrea ha rifatto l'accesso a Google nel browser integrato: verifica risolta. Arretrati (B p3, C p3, letterina, babbo) caricati e pubblicati subito; aggiunti i link 'Parte successiva' su B p2 e C p2.",
   "nota_27_12": "Il giro del 27/12 (lanciato alle 9:57) ha prodotto G p1, E p2, F p2, D p3 ma non ha potuto fare push (permesso GitHub mancante nell'attività programmata); recuperati dalla patch nel progetto e caricati a mano dalla chat. Su richiesta di Andrea il 27/12 escono 6 Short: G p1 13:00, E p2 15:00, H p1 16:30 (serie del 26/12), F p2 18:00, autoconclusiva cane 19:30, D p3 21:00.",
   "nota_28_12": "Giro del 28/12: push su GitHub di nuovo rifiutato (repo non autorizzato per l'attività programmata). Lavoro salvato come patch nel progetto claude.ai 'Andrea' (claude/storie-a-blocchi/arretrati_2026-12-28.patch). Senza push i video non hanno URL pubblico: caricamento non eseguito, da recuperare. RISOLTO: patch applicata dalla chat il 28/12 mattina, i 3 Short caricati e programmati alle 13:00, 18:00 e 21:00; attività programmata ricreata.",
-  "nota_29_12": "Giro del 29/12: prova di scrittura riuscita."
+  "nota_29_12": "Giro del 29/12 completato: push ok, 3 video caricati da Studio. Attenzione: chiudere la finestra di caricamento SOLO quando compare il link youtube.com/shorts (altrimenti resta una bozza senza l'impostazione 'non destinato ai bambini', da completare nella pagina del video)."
 }
