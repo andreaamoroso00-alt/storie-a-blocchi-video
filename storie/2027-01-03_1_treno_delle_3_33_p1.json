@@ -1,0 +1,171 @@
+{
+ "titolo": "Il treno delle 3:33",
+ "umore": "mistero",
+ "gancio": "Il treno delle 3:33 non dovrebbe esistere.",
+ "personaggi": {
+  "nora": {
+   "maglia": "#ef6c00",
+   "pantaloni": "#cfd8dc",
+   "capelli": "#4a148c"
+  },
+  "capotreno": {
+   "maglia": "#1a237e",
+   "pantaloni": "#0d1240",
+   "capelli": "#283593",
+   "pelle": "#cfd8dc"
+  }
+ },
+ "scene": [
+  {
+   "sfondo": "stazione",
+   "durata": 4.5,
+   "testo": "La stazione del mio paese è chiusa da quarant'anni.",
+   "attori": [
+    {
+     "chi": "nora",
+     "x": 0.4,
+     "azione": "idle",
+     "faccia": "neutral"
+    }
+   ]
+  },
+  {
+   "sfondo": "interno_buio",
+   "durata": 4.5,
+   "testo": "Eppure ogni notte, alle 3:33, sento un treno.",
+   "attori": [
+    {
+     "chi": "nora",
+     "x": 0.45,
+     "azione": "scared",
+     "faccia": "shock"
+    }
+   ],
+   "effetti": [
+    "tremore"
+   ]
+  },
+  {
+   "sfondo": "stazione",
+   "durata": 4.5,
+   "testo": "Stanotte sono andata a vedere.",
+   "attori": [
+    {
+     "chi": "nora",
+     "x": 0.12,
+     "azione": "walk",
+     "faccia": "neutral",
+     "x_fine": 0.45
+    }
+   ]
+  },
+  {
+   "sfondo": "stazione_treno",
+   "durata": 5,
+   "testo": "Era lì. Con tutte le luci accese.",
+   "attori": [
+    {
+     "chi": "nora",
+     "x": 0.25,
+     "azione": "idle",
+     "faccia": "shock"
+    }
+   ],
+   "effetti": [
+    "zoom"
+   ]
+  },
+  {
+   "sfondo": "stazione_treno",
+   "durata": 5,
+   "testo": "Il capotreno sapeva il mio nome.",
+   "attori": [
+    {
+     "chi": "nora",
+     "x": 0.25,
+     "azione": "scared",
+     "faccia": "shock"
+    },
+    {
+     "chi": "capotreno",
+     "x": 0.6,
+     "azione": "idle",
+     "faccia": "neutral",
+     "scala": 1.1,
+     "appare": 0.05,
+     "verso": -1
+    }
+   ],
+   "chat": [
+    [
+     "Capotreno",
+     "buonasera, Nora.",
+     "#9fa8da"
+    ],
+    [
+     "Capotreno",
+     "la aspettavamo.",
+     "#9fa8da"
+    ]
+   ]
+  },
+  {
+   "sfondo": "stazione_treno",
+   "durata": 4.5,
+   "testo": "Mi ha dato un biglietto con la destinazione.",
+   "attori": [
+    {
+     "chi": "nora",
+     "x": 0.3,
+     "azione": "idle",
+     "faccia": "neutral"
+    },
+    {
+     "chi": "capotreno",
+     "x": 0.6,
+     "azione": "idle",
+     "faccia": "smile",
+     "scala": 1.1,
+     "verso": -1
+    }
+   ],
+   "effetti": [
+    "zoom"
+   ]
+  },
+  {
+   "sfondo": "stazione_treno",
+   "durata": 5,
+   "testo": "Non era una città.",
+   "attori": [
+    {
+     "chi": "nora",
+     "x": 0.3,
+     "azione": "idle",
+     "faccia": "shock"
+    }
+   ],
+   "effetti": [
+    "tremore"
+   ],
+   "chat": [
+    [
+     "Biglietto",
+     "destinazione: IERI",
+     "#ffd54f"
+    ]
+   ],
+   "testo_colore": "#ffd54f"
+  },
+  {
+   "sfondo": "interno_buio",
+   "durata": 3.5,
+   "testo": "Tu ci saliresti? Iscriviti per la parte 2!",
+   "attori": [],
+   "effetti": [
+    "buio"
+   ],
+   "testo_y": 960
+  }
+ ]
+}

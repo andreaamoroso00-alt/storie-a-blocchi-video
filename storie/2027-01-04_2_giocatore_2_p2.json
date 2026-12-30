@@ -1,0 +1,196 @@
+{
+ "titolo": "Il giocatore 2",
+ "umore": "horror",
+ "gancio": "PARTE 2 – È chiuso nel gioco dal 1998.",
+ "personaggi": {
+  "igor": {
+   "maglia": "#00bcd4",
+   "pantaloni": "#37474f",
+   "capelli": "#6d4c41"
+  },
+  "fabio": {
+   "maglia": "#e91e63",
+   "pantaloni": "#1a237e",
+   "capelli": "#3e2723",
+   "pelle": "#c5cae9"
+  }
+ },
+ "scene": [
+  {
+   "sfondo": "notte_baseplate",
+   "durata": 3.5,
+   "testo": "Prima: nel mio videogioco c'è qualcuno di vero.",
+   "attori": [
+    {
+     "chi": "igor",
+     "x": 0.28,
+     "azione": "idle",
+     "faccia": "shock"
+    },
+    {
+     "chi": "fabio",
+     "x": 0.7,
+     "azione": "idle",
+     "faccia": "neutral",
+     "verso": -1
+    }
+   ]
+  },
+  {
+   "sfondo": "notte_baseplate",
+   "durata": 5,
+   "testo": "Si chiama Fabio. Un giorno il gioco l'ha risucchiato.",
+   "attori": [
+    {
+     "chi": "igor",
+     "x": 0.28,
+     "azione": "idle",
+     "faccia": "sad"
+    },
+    {
+     "chi": "fabio",
+     "x": 0.7,
+     "azione": "idle",
+     "faccia": "sad",
+     "verso": -1
+    }
+   ],
+   "chat": [
+    [
+     "Fabio",
+     "aiutami a uscire.",
+     "#f48fb1"
+    ],
+    [
+     "Fabio",
+     "serve il livello 100.",
+     "#f48fb1"
+    ]
+   ]
+  },
+  {
+   "sfondo": "notte_baseplate",
+   "durata": 4.5,
+   "testo": "Così abbiamo giocato. Insieme.",
+   "attori": [
+    {
+     "chi": "igor",
+     "x": 0.12,
+     "azione": "run",
+     "faccia": "smile",
+     "x_fine": 0.5
+    },
+    {
+     "chi": "fabio",
+     "x": 0.34,
+     "azione": "run",
+     "faccia": "smile",
+     "x_fine": 0.76
+    }
+   ]
+  },
+  {
+   "sfondo": "notte_baseplate",
+   "durata": 4.5,
+   "testo": "Livello 20. Livello 50. Livello 80.",
+   "attori": [
+    {
+     "chi": "igor",
+     "x": 0.34,
+     "azione": "jump",
+     "faccia": "smile"
+    },
+    {
+     "chi": "fabio",
+     "x": 0.66,
+     "azione": "jump",
+     "faccia": "smile",
+     "verso": -1
+    }
+   ],
+   "effetti": [
+    "zoom"
+   ]
+  },
+  {
+   "sfondo": "interno_buio",
+   "durata": 4.5,
+   "testo": "Poi ho alzato gli occhi. Il mio letto non c'era più.",
+   "attori": [
+    {
+     "chi": "igor",
+     "x": 0.45,
+     "azione": "idle",
+     "faccia": "shock"
+    }
+   ],
+   "effetti": [
+    "zoom"
+   ]
+  },
+  {
+   "sfondo": "interno_buio",
+   "durata": 5,
+   "testo": "Ogni livello cancellava qualcosa di mio.",
+   "attori": [
+    {
+     "chi": "igor",
+     "x": 0.45,
+     "azione": "scared",
+     "faccia": "shock"
+    }
+   ],
+   "effetti": [
+    "buio",
+    "tremore"
+   ],
+   "chat": [
+    [
+     "Fabio",
+     "mi dispiace.",
+     "#f48fb1"
+    ],
+    [
+     "Fabio",
+     "dovevo dirtelo.",
+     "#f48fb1"
+    ]
+   ]
+  },
+  {
+   "sfondo": "notte_baseplate",
+   "durata": 5,
+   "testo": "Livello 99. Adesso stavo sparendo io.",
+   "attori": [
+    {
+     "chi": "igor",
+     "x": 0.32,
+     "azione": "scared",
+     "faccia": "shock",
+     "sparisce": 0.45
+    },
+    {
+     "chi": "fabio",
+     "x": 0.7,
+     "azione": "idle",
+     "faccia": "sad",
+     "verso": -1
+    }
+   ],
+   "effetti": [
+    "zoom"
+   ],
+   "testo_colore": "#ff6e6e"
+  },
+  {
+   "sfondo": "notte_baseplate",
+   "durata": 3.5,
+   "testo": "Salvo lui o salvo me? Iscriviti per la parte 3!",
+   "attori": [],
+   "effetti": [
+    "buio"
+   ],
+   "testo_y": 960
+  }
+ ]
+}

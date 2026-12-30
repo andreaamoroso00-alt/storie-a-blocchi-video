@@ -1,0 +1,172 @@
+{
+ "titolo": "Il giocatore 2",
+ "umore": "horror",
+ "gancio": "Gioco da solo. Ma il giocatore 2 si muove.",
+ "personaggi": {
+  "igor": {
+   "maglia": "#00bcd4",
+   "pantaloni": "#37474f",
+   "capelli": "#6d4c41"
+  },
+  "fabio": {
+   "maglia": "#e91e63",
+   "pantaloni": "#1a237e",
+   "capelli": "#3e2723",
+   "pelle": "#c5cae9"
+  }
+ },
+ "scene": [
+  {
+   "sfondo": "cameretta",
+   "durata": 4.5,
+   "testo": "Al mercatino ho comprato un vecchio videogioco. Un euro.",
+   "attori": [
+    {
+     "chi": "igor",
+     "x": 0.42,
+     "azione": "jump",
+     "faccia": "smile"
+    }
+   ]
+  },
+  {
+   "sfondo": "notte_baseplate",
+   "durata": 4.5,
+   "testo": "Grafica orrenda. Però funzionava.",
+   "attori": [
+    {
+     "chi": "igor",
+     "x": 0.2,
+     "azione": "walk",
+     "faccia": "smile",
+     "x_fine": 0.55
+    }
+   ]
+  },
+  {
+   "sfondo": "notte_baseplate",
+   "durata": 4.5,
+   "testo": "Poi è comparso il giocatore 2. Ma io ero solo.",
+   "attori": [
+    {
+     "chi": "igor",
+     "x": 0.28,
+     "azione": "idle",
+     "faccia": "shock"
+    },
+    {
+     "chi": "fabio",
+     "x": 0.7,
+     "azione": "idle",
+     "faccia": "neutral",
+     "appare": 0.1,
+     "verso": -1
+    }
+   ],
+   "effetti": [
+    "zoom"
+   ]
+  },
+  {
+   "sfondo": "cameretta",
+   "durata": 4.5,
+   "testo": "Il secondo controller non era nemmeno collegato.",
+   "attori": [
+    {
+     "chi": "igor",
+     "x": 0.42,
+     "azione": "scared",
+     "faccia": "shock"
+    }
+   ],
+   "effetti": [
+    "zoom"
+   ]
+  },
+  {
+   "sfondo": "notte_baseplate",
+   "durata": 5,
+   "testo": "Ha iniziato a scrivermi.",
+   "attori": [
+    {
+     "chi": "igor",
+     "x": 0.28,
+     "azione": "idle",
+     "faccia": "shock"
+    },
+    {
+     "chi": "fabio",
+     "x": 0.7,
+     "azione": "wave",
+     "faccia": "sad",
+     "verso": -1
+    }
+   ],
+   "chat": [
+    [
+     "P2",
+     "finalmente qualcuno.",
+     "#f48fb1"
+    ],
+    [
+     "P2",
+     "sono qui dal 1998.",
+     "#f48fb1"
+    ]
+   ]
+  },
+  {
+   "sfondo": "interno_buio",
+   "durata": 5,
+   "testo": "Ho staccato la spina. Lo schermo è rimasto acceso.",
+   "attori": [
+    {
+     "chi": "igor",
+     "x": 0.45,
+     "azione": "scared",
+     "faccia": "shock"
+    }
+   ],
+   "effetti": [
+    "buio",
+    "tremore"
+   ],
+   "chat": [
+    [
+     "P2",
+     "non spegnermi.",
+     "#f48fb1"
+    ]
+   ]
+  },
+  {
+   "sfondo": "interno_buio",
+   "durata": 5,
+   "testo": "Adesso mostrava la mia stanza. E me, di spalle.",
+   "attori": [
+    {
+     "chi": "igor",
+     "x": 0.45,
+     "azione": "idle",
+     "faccia": "shock"
+    }
+   ],
+   "effetti": [
+    "buio",
+    "zoom",
+    "flash_rosso"
+   ],
+   "testo_colore": "#ffd54f"
+  },
+  {
+   "sfondo": "interno_buio",
+   "durata": 3.5,
+   "testo": "Chi c'è nel videogioco? Iscriviti per la parte 2!",
+   "attori": [],
+   "effetti": [
+    "buio"
+   ],
+   "testo_y": 960
+  }
+ ]
+}

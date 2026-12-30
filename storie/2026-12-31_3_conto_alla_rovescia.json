@@ -1,0 +1,278 @@
+{
+ "titolo": "Il conto alla rovescia",
+ "umore": "horror",
+ "gancio": "Il conto alla rovescia è ricominciato. Da solo.",
+ "personaggi": {
+  "viola": {
+   "maglia": "#9ccc65",
+   "pantaloni": "#4a148c",
+   "capelli": "#4e342e"
+  },
+  "zia": {
+   "maglia": "#f48fb1",
+   "pantaloni": "#5d4037",
+   "capelli": "#eeeeee"
+  },
+  "cugino": {
+   "maglia": "#64b5f6",
+   "pantaloni": "#37474f",
+   "capelli": "#ff8f00"
+  },
+  "lui": {
+   "maglia": "#212121",
+   "pantaloni": "#111111",
+   "capelli": "#000000",
+   "pelle": "#b0bec5"
+  }
+ },
+ "scene": [
+  {
+   "sfondo": "cucina",
+   "durata": 4.5,
+   "testo": "Ultima notte dell'anno. Contavamo tutti insieme.",
+   "attori": [
+    {
+     "chi": "viola",
+     "x": 0.24,
+     "azione": "jump",
+     "faccia": "smile"
+    },
+    {
+     "chi": "zia",
+     "x": 0.56,
+     "azione": "jump",
+     "faccia": "smile"
+    },
+    {
+     "chi": "cugino",
+     "x": 0.8,
+     "azione": "jump",
+     "faccia": "smile",
+     "verso": -1
+    }
+   ],
+   "chat": [
+    [
+     "Tutti",
+     "3… 2… 1…",
+     "#ffd54f"
+    ]
+   ]
+  },
+  {
+   "sfondo": "cucina",
+   "durata": 4.5,
+   "testo": "Ma dopo l'uno non è arrivata la mezzanotte.",
+   "attori": [
+    {
+     "chi": "viola",
+     "x": 0.24,
+     "azione": "idle",
+     "faccia": "shock"
+    },
+    {
+     "chi": "zia",
+     "x": 0.56,
+     "azione": "jump",
+     "faccia": "smile"
+    },
+    {
+     "chi": "cugino",
+     "x": 0.8,
+     "azione": "jump",
+     "faccia": "smile",
+     "verso": -1
+    }
+   ],
+   "effetti": [
+    "zoom"
+   ],
+   "chat": [
+    [
+     "Tutti",
+     "10… 9… 8…",
+     "#ffd54f"
+    ]
+   ]
+  },
+  {
+   "sfondo": "cucina",
+   "durata": 4.5,
+   "testo": "Nessuno se n'era accorto. Solo io.",
+   "attori": [
+    {
+     "chi": "viola",
+     "x": 0.24,
+     "azione": "scared",
+     "faccia": "shock"
+    },
+    {
+     "chi": "zia",
+     "x": 0.56,
+     "azione": "jump",
+     "faccia": "smile"
+    },
+    {
+     "chi": "cugino",
+     "x": 0.8,
+     "azione": "jump",
+     "faccia": "smile",
+     "verso": -1
+    }
+   ],
+   "effetti": [
+    "tremore"
+   ]
+  },
+  {
+   "sfondo": "cucina",
+   "durata": 5,
+   "testo": "Alla terza volta c'era un invitato in più.",
+   "attori": [
+    {
+     "chi": "viola",
+     "x": 0.2,
+     "azione": "idle",
+     "faccia": "shock"
+    },
+    {
+     "chi": "zia",
+     "x": 0.42,
+     "azione": "jump",
+     "faccia": "smile"
+    },
+    {
+     "chi": "cugino",
+     "x": 0.62,
+     "azione": "jump",
+     "faccia": "smile",
+     "verso": -1
+    },
+    {
+     "chi": "lui",
+     "x": 0.87,
+     "azione": "idle",
+     "faccia": "neutral",
+     "appare": 0.15,
+     "verso": -1
+    }
+   ],
+   "effetti": [
+    "zoom"
+   ]
+  },
+  {
+   "sfondo": "cucina",
+   "durata": 4.5,
+   "testo": "Alla quarta era più vicino.",
+   "attori": [
+    {
+     "chi": "viola",
+     "x": 0.2,
+     "azione": "scared",
+     "faccia": "shock"
+    },
+    {
+     "chi": "lui",
+     "x": 0.6,
+     "azione": "idle",
+     "faccia": "smile",
+     "verso": -1
+    }
+   ],
+   "effetti": [
+    "buio"
+   ]
+  },
+  {
+   "sfondo": "cucina",
+   "durata": 5,
+   "testo": "Alla quinta contava accanto a me.",
+   "attori": [
+    {
+     "chi": "viola",
+     "x": 0.24,
+     "azione": "scared",
+     "faccia": "shock"
+    },
+    {
+     "chi": "lui",
+     "x": 0.46,
+     "azione": "idle",
+     "faccia": "glow",
+     "verso": -1
+    }
+   ],
+   "effetti": [
+    "buio",
+    "sfarfallio"
+   ],
+   "chat": [
+    [
+     "Lui",
+     "tre… due… uno…",
+     "#ff6e6e"
+    ]
+   ],
+   "testo_colore": "#ff6e6e"
+  },
+  {
+   "sfondo": "neve_notte",
+   "durata": 4.5,
+   "testo": "Per tutti gli altri è arrivato l'anno nuovo.",
+   "attori": [
+    {
+     "chi": "zia",
+     "x": 0.35,
+     "azione": "jump",
+     "faccia": "smile"
+    },
+    {
+     "chi": "cugino",
+     "x": 0.65,
+     "azione": "jump",
+     "faccia": "smile",
+     "verso": -1
+    }
+   ],
+   "chat": [
+    [
+     "Zia",
+     "auguri!! ma… Viola?",
+     "#f48fb1"
+    ]
+   ]
+  },
+  {
+   "sfondo": "cucina",
+   "durata": 5,
+   "testo": "Io sono ancora alle 23:59. E lui ricomincia a contare.",
+   "attori": [
+    {
+     "chi": "viola",
+     "x": 0.24,
+     "azione": "idle",
+     "faccia": "sad"
+    },
+    {
+     "chi": "lui",
+     "x": 0.46,
+     "azione": "idle",
+     "faccia": "glow",
+     "verso": -1
+    }
+   ],
+   "effetti": [
+    "buio",
+    "nero_finale"
+   ],
+   "chat": [
+    [
+     "Lui",
+     "dieci…",
+     "#ff6e6e"
+    ]
+   ]
+  }
+ ]
+}

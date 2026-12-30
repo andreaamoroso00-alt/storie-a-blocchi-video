@@ -1,0 +1,284 @@
+{
+ "titolo": "L'uovo sotto la scuola",
+ "umore": "avventura",
+ "gancio": "PARTE 3 – La mamma drago è sotto la scuola.",
+ "personaggi": {
+  "zeno": {
+   "maglia": "#7cb342",
+   "pantaloni": "#4e342e",
+   "capelli": "#e65100"
+  },
+  "ambra": {
+   "maglia": "#ab47bc",
+   "pantaloni": "#263238",
+   "capelli": "#1b1b1b"
+  },
+  "brace": {
+   "maglia": "#43a047",
+   "pantaloni": "#2e7d32",
+   "pelle": "#66bb6a",
+   "capelli": "#ff7043"
+  },
+  "mamma_drago": {
+   "maglia": "#2e7d32",
+   "pantaloni": "#1b5e20",
+   "capelli": "#ff7043",
+   "pelle": "#388e3c"
+  }
+ },
+ "hud": "Classe 1B",
+ "scene": [
+  {
+   "sfondo": "scuola",
+   "durata": 3.5,
+   "testo": "Prima: la mamma di Brace lo sta cercando.",
+   "attori": [
+    {
+     "chi": "zeno",
+     "x": 0.2,
+     "azione": "idle",
+     "faccia": "shock"
+    },
+    {
+     "chi": "ambra",
+     "x": 0.42,
+     "azione": "idle",
+     "faccia": "shock"
+    },
+    {
+     "chi": "brace",
+     "x": 0.76,
+     "azione": "idle",
+     "faccia": "sad",
+     "scala": 1.3,
+     "verso": -1
+    }
+   ],
+   "effetti": [
+    "tremore"
+   ]
+  },
+  {
+   "sfondo": "scuola",
+   "durata": 4.5,
+   "testo": "Dovevamo riportarlo giù. Di nascosto dalla prof.",
+   "attori": [
+    {
+     "chi": "zeno",
+     "x": 0.1,
+     "azione": "run",
+     "faccia": "smile",
+     "x_fine": 0.4
+    },
+    {
+     "chi": "ambra",
+     "x": 0.3,
+     "azione": "run",
+     "faccia": "smile",
+     "x_fine": 0.6
+    },
+    {
+     "chi": "brace",
+     "x": 0.5,
+     "azione": "run",
+     "faccia": "smile",
+     "scala": 1.3,
+     "x_fine": 0.82
+    }
+   ]
+  },
+  {
+   "sfondo": "grotta_vuota",
+   "durata": 5,
+   "testo": "Lei era enorme. E furiosa.",
+   "attori": [
+    {
+     "chi": "zeno",
+     "x": 0.14,
+     "azione": "scared",
+     "faccia": "shock"
+    },
+    {
+     "chi": "mamma_drago",
+     "x": 0.68,
+     "azione": "idle",
+     "faccia": "glow",
+     "scala": 2,
+     "verso": -1
+    }
+   ],
+   "effetti": [
+    "tremore",
+    "flash_rosso"
+   ]
+  },
+  {
+   "sfondo": "grotta_vuota",
+   "durata": 4.5,
+   "testo": "Poi ha visto lui.",
+   "attori": [
+    {
+     "chi": "brace",
+     "x": 0.16,
+     "azione": "run",
+     "faccia": "smile",
+     "x_fine": 0.32,
+     "scala": 1.3
+    },
+    {
+     "chi": "mamma_drago",
+     "x": 0.72,
+     "azione": "idle",
+     "faccia": "shock",
+     "scala": 2,
+     "verso": -1
+    }
+   ],
+   "effetti": [
+    "zoom"
+   ],
+   "chat": [
+    [
+     "Brace",
+     "mamma!",
+     "#ff7043"
+    ]
+   ]
+  },
+  {
+   "sfondo": "grotta_vuota",
+   "durata": 4.5,
+   "testo": "Ha pianto lacrime bollenti.",
+   "attori": [
+    {
+     "chi": "brace",
+     "x": 0.32,
+     "azione": "hug",
+     "faccia": "love",
+     "scala": 1.3
+    },
+    {
+     "chi": "mamma_drago",
+     "x": 0.72,
+     "azione": "hug",
+     "faccia": "love",
+     "scala": 2,
+     "verso": -1
+    }
+   ],
+   "effetti": [
+    "cuori"
+   ]
+  },
+  {
+   "sfondo": "grotta_vuota",
+   "durata": 4.5,
+   "testo": "Brace ci ha guardati. Doveva scegliere.",
+   "attori": [
+    {
+     "chi": "zeno",
+     "x": 0.12,
+     "azione": "idle",
+     "faccia": "sad"
+    },
+    {
+     "chi": "ambra",
+     "x": 0.32,
+     "azione": "idle",
+     "faccia": "sad"
+    },
+    {
+     "chi": "brace",
+     "x": 0.62,
+     "azione": "idle",
+     "faccia": "sad",
+     "scala": 1.3,
+     "verso": -1
+    }
+   ],
+   "effetti": [
+    "zoom"
+   ]
+  },
+  {
+   "sfondo": "grotta_vuota",
+   "durata": 4.5,
+   "testo": "È rimasto con lei. Era giusto così.",
+   "attori": [
+    {
+     "chi": "zeno",
+     "x": 0.12,
+     "azione": "wave",
+     "faccia": "sad"
+    },
+    {
+     "chi": "brace",
+     "x": 0.37,
+     "azione": "wave",
+     "faccia": "smile",
+     "scala": 1.3,
+     "verso": -1
+    },
+    {
+     "chi": "mamma_drago",
+     "x": 0.73,
+     "azione": "idle",
+     "faccia": "love",
+     "scala": 2,
+     "verso": -1
+    }
+   ]
+  },
+  {
+   "sfondo": "scuola",
+   "durata": 4.5,
+   "testo": "Il giorno dopo la scuola era di nuovo calda.",
+   "attori": [
+    {
+     "chi": "zeno",
+     "x": 0.32,
+     "azione": "idle",
+     "faccia": "smile"
+    },
+    {
+     "chi": "ambra",
+     "x": 0.68,
+     "azione": "idle",
+     "faccia": "smile",
+     "verso": -1
+    }
+   ]
+  },
+  {
+   "sfondo": "scuola",
+   "durata": 5,
+   "testo": "E sotto il mio banco: tre colpi. Ciao, Brace.",
+   "attori": [
+    {
+     "chi": "zeno",
+     "x": 0.32,
+     "azione": "wave",
+     "faccia": "love"
+    },
+    {
+     "chi": "ambra",
+     "x": 0.68,
+     "azione": "wave",
+     "faccia": "love",
+     "verso": -1
+    }
+   ],
+   "effetti": [
+    "cuori"
+   ],
+   "chat": [
+    [
+     "???",
+     "toc. toc. toc.",
+     "#ff7043"
+    ]
+   ],
+   "testo_colore": "#ffd54f"
+  }
+ ]
+}

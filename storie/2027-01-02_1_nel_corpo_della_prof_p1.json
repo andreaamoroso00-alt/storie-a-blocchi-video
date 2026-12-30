@@ -1,0 +1,217 @@
+{
+ "titolo": "Nel corpo della prof",
+ "umore": "commedia",
+ "gancio": "Mi sono svegliato nel corpo della mia prof.",
+ "personaggi": {
+  "ivo": {
+   "maglia": "#ff9800",
+   "pantaloni": "#33691e",
+   "capelli": "#5d4037"
+  },
+  "prof": {
+   "maglia": "#5e4b8b",
+   "pantaloni": "#3e2723",
+   "capelli": "#c62828"
+  },
+  "alunno": {
+   "maglia": "#42a5f5",
+   "pantaloni": "#424242",
+   "capelli": "#212121"
+  },
+  "alunna": {
+   "maglia": "#aed581",
+   "pantaloni": "#6a1b9a",
+   "capelli": "#ffd54f"
+  }
+ },
+ "hud": "Classe 2A",
+ "scene": [
+  {
+   "sfondo": "scuola",
+   "durata": 4.5,
+   "testo": "Ieri ho detto che fare la prof è facilissimo.",
+   "attori": [
+    {
+     "chi": "ivo",
+     "x": 0.3,
+     "azione": "wave",
+     "faccia": "smile"
+    },
+    {
+     "chi": "prof",
+     "x": 0.7,
+     "azione": "idle",
+     "faccia": "neutral",
+     "scala": 1.1,
+     "verso": -1
+    }
+   ],
+   "chat": [
+    [
+     "Ivo",
+     "che ci vuole?",
+     "#ffb74d"
+    ]
+   ]
+  },
+  {
+   "sfondo": "scuola",
+   "durata": 4.5,
+   "testo": "Lei non si è arrabbiata. Ha sorriso.",
+   "attori": [
+    {
+     "chi": "ivo",
+     "x": 0.3,
+     "azione": "idle",
+     "faccia": "neutral"
+    },
+    {
+     "chi": "prof",
+     "x": 0.7,
+     "azione": "idle",
+     "faccia": "smile",
+     "scala": 1.1,
+     "verso": -1
+    }
+   ],
+   "effetti": [
+    "zoom"
+   ],
+   "chat": [
+    [
+     "Prof",
+     "ah sì? vedremo.",
+     "#b39ddb"
+    ]
+   ]
+  },
+  {
+   "sfondo": "cameretta",
+   "durata": 4.5,
+   "testo": "Stamattina mi sono svegliato strano.",
+   "attori": [
+    {
+     "chi": "prof",
+     "x": 0.42,
+     "azione": "idle",
+     "faccia": "neutral",
+     "scala": 1.1
+    }
+   ]
+  },
+  {
+   "sfondo": "cameretta",
+   "durata": 4.5,
+   "testo": "Avevo i suoi capelli. E la sua voce.",
+   "attori": [
+    {
+     "chi": "prof",
+     "x": 0.42,
+     "azione": "scared",
+     "faccia": "shock",
+     "scala": 1.1
+    }
+   ],
+   "effetti": [
+    "tremore",
+    "zoom"
+   ]
+  },
+  {
+   "sfondo": "scuola",
+   "durata": 5,
+   "testo": "Alle otto avevo 25 alunni davanti. E zero idee.",
+   "attori": [
+    {
+     "chi": "prof",
+     "x": 0.24,
+     "azione": "scared",
+     "faccia": "shock",
+     "scala": 1.1
+    },
+    {
+     "chi": "alunno",
+     "x": 0.56,
+     "azione": "jump",
+     "faccia": "smile",
+     "verso": -1
+    },
+    {
+     "chi": "alunna",
+     "x": 0.82,
+     "azione": "jump",
+     "faccia": "smile",
+     "verso": -1
+    }
+   ]
+  },
+  {
+   "sfondo": "scuola",
+   "durata": 4.5,
+   "testo": "Poi ho visto chi era seduto al mio posto.",
+   "attori": [
+    {
+     "chi": "prof",
+     "x": 0.26,
+     "azione": "idle",
+     "faccia": "shock",
+     "scala": 1.1
+    },
+    {
+     "chi": "ivo",
+     "x": 0.72,
+     "azione": "idle",
+     "faccia": "neutral",
+     "verso": -1
+    }
+   ],
+   "effetti": [
+    "zoom"
+   ]
+  },
+  {
+   "sfondo": "scuola",
+   "durata": 5,
+   "testo": "Ero io. Cioè… era LEI.",
+   "attori": [
+    {
+     "chi": "prof",
+     "x": 0.26,
+     "azione": "scared",
+     "faccia": "shock",
+     "scala": 1.1
+    },
+    {
+     "chi": "ivo",
+     "x": 0.72,
+     "azione": "wave",
+     "faccia": "smile",
+     "verso": -1
+    }
+   ],
+   "chat": [
+    [
+     "Finto Ivo",
+     "buongiorno, prof!",
+     "#ffb74d"
+    ],
+    [
+     "Finto Ivo",
+     "che ci vuole?",
+     "#ffb74d"
+    ]
+   ],
+   "testo_colore": "#ffd54f"
+  },
+  {
+   "sfondo": "interno_buio",
+   "durata": 3.5,
+   "testo": "Come torno me stesso? Iscriviti per la parte 2!",
+   "attori": [],
+   "effetti": [
+    "buio"
+   ],
+   "testo_y": 960
+  }
+ ]
+}

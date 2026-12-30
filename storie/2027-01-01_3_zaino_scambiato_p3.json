@@ -1,0 +1,251 @@
+{
+ "titolo": "Lo zaino scambiato",
+ "umore": "amore",
+ "gancio": "PARTE 3 – Lo sanno tutti. Tranne noi due.",
+ "personaggi": {
+  "sofia": {
+   "maglia": "#ec407a",
+   "pantaloni": "#37474f",
+   "capelli": "#4e342e"
+  },
+  "leo": {
+   "maglia": "#42a5f5",
+   "pantaloni": "#5d4037",
+   "capelli": "#212121"
+  },
+  "marta": {
+   "maglia": "#ffb300",
+   "pantaloni": "#455a64",
+   "capelli": "#a1887f"
+  },
+  "toni": {
+   "maglia": "#66bb6a",
+   "pantaloni": "#263238",
+   "capelli": "#6d4c41"
+  }
+ },
+ "hud": "Classe 3A",
+ "scene": [
+  {
+   "sfondo": "interno_buio",
+   "durata": 3.5,
+   "testo": "Prima: lui disegna me. Io disegno lui.",
+   "attori": [
+    {
+     "chi": "sofia",
+     "x": 0.45,
+     "azione": "idle",
+     "faccia": "love"
+    }
+   ]
+  },
+  {
+   "sfondo": "scuola",
+   "durata": 4.5,
+   "testo": "Il giorno dopo, nessuno dei due ha detto niente.",
+   "attori": [
+    {
+     "chi": "sofia",
+     "x": 0.3,
+     "azione": "idle",
+     "faccia": "neutral",
+     "verso": -1
+    },
+    {
+     "chi": "leo",
+     "x": 0.7,
+     "azione": "idle",
+     "faccia": "neutral"
+    }
+   ]
+  },
+  {
+   "sfondo": "scuola",
+   "durata": 4.5,
+   "testo": "La classe non ne poteva più.",
+   "attori": [
+    {
+     "chi": "marta",
+     "x": 0.3,
+     "azione": "jump",
+     "faccia": "shock"
+    },
+    {
+     "chi": "toni",
+     "x": 0.7,
+     "azione": "idle",
+     "faccia": "sad",
+     "verso": -1
+    }
+   ],
+   "chat": [
+    [
+     "Marta",
+     "PARLATEVI!!",
+     "#ffd54f"
+    ],
+    [
+     "Toni",
+     "vi preghiamo.",
+     "#a5d6a7"
+    ]
+   ]
+  },
+  {
+   "sfondo": "parco_giorno",
+   "durata": 4.5,
+   "testo": "Così hanno scambiato di nuovo i nostri zaini. Apposta.",
+   "attori": [
+    {
+     "chi": "marta",
+     "x": 0.15,
+     "azione": "run",
+     "faccia": "smile",
+     "x_fine": 0.55
+    },
+    {
+     "chi": "toni",
+     "x": 0.38,
+     "azione": "run",
+     "faccia": "smile",
+     "x_fine": 0.8
+    }
+   ]
+  },
+  {
+   "sfondo": "interno_buio",
+   "durata": 5,
+   "testo": "In quello di Leo ho trovato un biglietto.",
+   "attori": [
+    {
+     "chi": "sofia",
+     "x": 0.45,
+     "azione": "idle",
+     "faccia": "shock"
+    }
+   ],
+   "effetti": [
+    "zoom"
+   ],
+   "chat": [
+    [
+     "Biglietto",
+     "al tramonto,",
+     "#ffd54f"
+    ],
+    [
+     "Biglietto",
+     "alla panchina.",
+     "#ffd54f"
+    ]
+   ]
+  },
+  {
+   "sfondo": "tramonto",
+   "durata": 4.5,
+   "testo": "Lui ne aveva uno uguale. Non l'aveva scritto nessuno dei due.",
+   "attori": [
+    {
+     "chi": "sofia",
+     "x": 0.32,
+     "azione": "idle",
+     "faccia": "shock"
+    },
+    {
+     "chi": "leo",
+     "x": 0.68,
+     "azione": "idle",
+     "faccia": "shock",
+     "verso": -1
+    }
+   ]
+  },
+  {
+   "sfondo": "tramonto",
+   "durata": 5,
+   "testo": "Allora ho preso coraggio io.",
+   "attori": [
+    {
+     "chi": "sofia",
+     "x": 0.38,
+     "azione": "idle",
+     "faccia": "love"
+    },
+    {
+     "chi": "leo",
+     "x": 0.62,
+     "azione": "idle",
+     "faccia": "love",
+     "verso": -1
+    }
+   ],
+   "effetti": [
+    "cuori"
+   ],
+   "chat": [
+    [
+     "Sofia",
+     "mi piaci, Leo.",
+     "#ec407a"
+    ],
+    [
+     "Leo",
+     "…finalmente.",
+     "#42a5f5"
+    ]
+   ]
+  },
+  {
+   "sfondo": "scuola",
+   "durata": 4.5,
+   "testo": "Oggi abbiamo ancora lo stesso zaino blu. Identico.",
+   "attori": [
+    {
+     "chi": "sofia",
+     "x": 0.36,
+     "azione": "idle",
+     "faccia": "smile"
+    },
+    {
+     "chi": "leo",
+     "x": 0.64,
+     "azione": "idle",
+     "faccia": "smile",
+     "verso": -1
+    }
+   ],
+   "chat": [
+    [
+     "Marta",
+     "ERA ORA!!",
+     "#ffd54f"
+    ]
+   ]
+  },
+  {
+   "sfondo": "scuola",
+   "durata": 4.5,
+   "testo": "Ma ora ognuno ha appeso mezzo cuore.",
+   "attori": [
+    {
+     "chi": "sofia",
+     "x": 0.38,
+     "azione": "hug",
+     "faccia": "love"
+    },
+    {
+     "chi": "leo",
+     "x": 0.62,
+     "azione": "hug",
+     "faccia": "love",
+     "verso": -1
+    }
+   ],
+   "effetti": [
+    "cuori",
+    "nero_finale"
+   ],
+   "testo_colore": "#ffd54f"
+  }
+ ]
+}

@@ -1,0 +1,272 @@
+{
+ "titolo": "L'amico di penna",
+ "umore": "drammatico",
+ "gancio": "PARTE 3 – Sette giorni per non perderlo.",
+ "personaggi": {
+  "matteo": {
+   "maglia": "#00897b",
+   "pantaloni": "#424242",
+   "capelli": "#212121"
+  },
+  "kai": {
+   "maglia": "#b0bec5",
+   "pantaloni": "#1b5e20",
+   "capelli": "#fff176"
+  },
+  "mamma": {
+   "maglia": "#7986cb",
+   "pantaloni": "#4e342e",
+   "capelli": "#fdd835"
+  },
+  "compagna": {
+   "maglia": "#ba68c8",
+   "pantaloni": "#283593",
+   "capelli": "#5d4037"
+  },
+  "compagno": {
+   "maglia": "#ef5350",
+   "pantaloni": "#455a64",
+   "capelli": "#ff8f00"
+  }
+ },
+ "scene": [
+  {
+   "sfondo": "tramonto",
+   "durata": 3.5,
+   "testo": "Prima: Kai è il mio migliore amico. E sta per partire.",
+   "attori": [
+    {
+     "chi": "matteo",
+     "x": 0.34,
+     "azione": "idle",
+     "faccia": "sad"
+    },
+    {
+     "chi": "kai",
+     "x": 0.66,
+     "azione": "idle",
+     "faccia": "sad",
+     "verso": -1
+    }
+   ]
+  },
+  {
+   "sfondo": "scuola",
+   "durata": 4.5,
+   "testo": "Ho raccontato tutto alla mia classe.",
+   "attori": [
+    {
+     "chi": "compagna",
+     "x": 0.16,
+     "azione": "idle",
+     "faccia": "shock"
+    },
+    {
+     "chi": "compagno",
+     "x": 0.36,
+     "azione": "idle",
+     "faccia": "shock"
+    },
+    {
+     "chi": "matteo",
+     "x": 0.74,
+     "azione": "wave",
+     "faccia": "sad",
+     "verso": -1
+    }
+   ]
+  },
+  {
+   "sfondo": "scuola",
+   "durata": 4.5,
+   "testo": "Kai ha paura di parlare. Allora gli abbiamo scritto.",
+   "attori": [
+    {
+     "chi": "compagna",
+     "x": 0.16,
+     "azione": "idle",
+     "faccia": "smile"
+    },
+    {
+     "chi": "compagno",
+     "x": 0.36,
+     "azione": "idle",
+     "faccia": "smile"
+    },
+    {
+     "chi": "matteo",
+     "x": 0.74,
+     "azione": "idle",
+     "faccia": "smile",
+     "verso": -1
+    }
+   ],
+   "effetti": [
+    "zoom"
+   ]
+  },
+  {
+   "sfondo": "casa_notte",
+   "durata": 4.5,
+   "testo": "Ventiquattro lettere. Tutte senza francobollo.",
+   "attori": [
+    {
+     "chi": "matteo",
+     "x": 0.12,
+     "azione": "walk",
+     "faccia": "smile",
+     "x_fine": 0.36
+    }
+   ],
+   "testo_colore": "#ffd54f"
+  },
+  {
+   "sfondo": "interno_buio",
+   "durata": 5,
+   "testo": "Quella notte Kai le ha lette tutte.",
+   "attori": [
+    {
+     "chi": "kai",
+     "x": 0.45,
+     "azione": "idle",
+     "faccia": "love"
+    }
+   ],
+   "chat": [
+    [
+     "Lettera",
+     "vieni in classe da noi?",
+     "#ce93d8"
+    ],
+    [
+     "Lettera",
+     "c'è un posto per te.",
+     "#ef9a9a"
+    ]
+   ]
+  },
+  {
+   "sfondo": "parco_giorno",
+   "durata": 4.5,
+   "testo": "Il giorno della partenza eravamo tutti lì.",
+   "attori": [
+    {
+     "chi": "compagna",
+     "x": 0.16,
+     "azione": "wave",
+     "faccia": "smile"
+    },
+    {
+     "chi": "compagno",
+     "x": 0.36,
+     "azione": "wave",
+     "faccia": "smile"
+    },
+    {
+     "chi": "matteo",
+     "x": 0.57,
+     "azione": "wave",
+     "faccia": "smile"
+    },
+    {
+     "chi": "kai",
+     "x": 0.83,
+     "azione": "idle",
+     "faccia": "shock",
+     "verso": -1
+    }
+   ]
+  },
+  {
+   "sfondo": "parco_giorno",
+   "durata": 5,
+   "testo": "E Kai, per la prima volta, ha parlato davanti a tutti.",
+   "attori": [
+    {
+     "chi": "kai",
+     "x": 0.38,
+     "azione": "idle",
+     "faccia": "neutral"
+    },
+    {
+     "chi": "mamma",
+     "x": 0.68,
+     "azione": "idle",
+     "faccia": "shock",
+     "scala": 1.1,
+     "verso": -1
+    }
+   ],
+   "effetti": [
+    "zoom"
+   ],
+   "chat": [
+    [
+     "Kai",
+     "mamma…",
+     "#fff176"
+    ],
+    [
+     "Kai",
+     "io voglio restare.",
+     "#fff176"
+    ]
+   ]
+  },
+  {
+   "sfondo": "tramonto",
+   "durata": 4.5,
+   "testo": "La mamma ha tolto il cartello.",
+   "attori": [
+    {
+     "chi": "matteo",
+     "x": 0.2,
+     "azione": "jump",
+     "faccia": "smile"
+    },
+    {
+     "chi": "kai",
+     "x": 0.46,
+     "azione": "hug",
+     "faccia": "love"
+    },
+    {
+     "chi": "mamma",
+     "x": 0.7,
+     "azione": "hug",
+     "faccia": "love",
+     "scala": 1.1,
+     "verso": -1
+    }
+   ],
+   "effetti": [
+    "cuori"
+   ]
+  },
+  {
+   "sfondo": "interno_buio",
+   "durata": 5,
+   "testo": "Stamattina, un'altra lettera senza francobollo. Non è di Kai.",
+   "attori": [
+    {
+     "chi": "matteo",
+     "x": 0.45,
+     "azione": "idle",
+     "faccia": "shock"
+    }
+   ],
+   "effetti": [
+    "buio",
+    "zoom"
+   ],
+   "chat": [
+    [
+     "???",
+     "ciao, Matteo.",
+     "#ff6e6e"
+    ]
+   ],
+   "testo_colore": "#ffd54f"
+  }
+ ]
+}

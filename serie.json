@@ -1,814 +1,1189 @@
 {
- "serie": [
-  {
-   "id": "A",
-   "titolo": "Il compagno di banco",
-   "slug": "compagno_di_banco",
-   "genere": "horror",
-   "personaggi": {
-    "giulia": {
-     "maglia": "#8e44ad",
-     "pantaloni": "#2d2d44",
-     "capelli": "#1a1a1a"
+  "serie": [
+    {
+      "id": "A",
+      "titolo": "Il compagno di banco",
+      "slug": "compagno_di_banco",
+      "genere": "horror",
+      "personaggi": {
+        "giulia": {
+          "maglia": "#8e44ad",
+          "pantaloni": "#2d2d44",
+          "capelli": "#1a1a1a"
+        },
+        "teo": {
+          "maglia": "#9a9a8a",
+          "pantaloni": "#5b4632",
+          "capelli": "#c9a227",
+          "pelle": "#e9e2c4"
+        },
+        "prof": {
+          "maglia": "#2e7d32",
+          "pantaloni": "#333333",
+          "capelli": "#8a8a8a"
+        }
+      },
+      "ambientazione": "scuola (hud 'Classe 2B')",
+      "scaletta": {
+        "p1": "Arriva Teo, nuovo e pallido; non è nell'appello, nessuno lo vede; Giulia lo trova identico nella foto di classe del 1996; lui le sussurra il nome.",
+        "p2": "Teo racconta che nel 1996 sparì durante un nascondino a scuola e nessuno lo trovò; chiede a Giulia di cercare la sua cartella nel ripostiglio. Colpo: nella cartella c'è la foto di classe di quest'anno... e Giulia nella foto non c'è più.",
+        "p3": "Giulia capisce che sta 'svanendo' al posto di Teo; trova il vecchio nascondiglio dietro la lavagna e grida 'Ti ho trovato!' chiudendo la partita. Teo sorride e svanisce in una luce; Giulia ricompare nella foto. Colpo finale: all'appello la prof legge 'Teo'... e la sedia accanto a Giulia scricchiola (gancio facoltativo stagione 2)."
+      },
+      "parti": [
+        {
+          "n": 1,
+          "data": "2026-12-16",
+          "ora": "13:00",
+          "file": "2026-12-16_1_compagno_di_banco_p1",
+          "video_id": "3rTpcppRTf4",
+          "riassunto": "Teo, ragazzo nuovo e pallido, non risulta nell'appello e solo Giulia lo vede; nella foto di classe del 1996 c'è lui identico; alle spalle di Giulia sussurra il suo nome.",
+          "caricamento": "Caricato il 16/12 da YouTube Studio (limite Windsor), programmato alle 13:00"
+        },
+        {
+          "n": 2,
+          "data": "2026-12-22",
+          "ora": "16:00",
+          "file": "2026-12-22_1_compagno_di_banco_p2",
+          "video_id": "XD1dayhxcd8",
+          "riassunto": "Teo racconta di essere sparito nel 1996 durante un nascondino; nella sua cartella Giulia trova la foto di classe di quest'anno, ma lei non c'è più.",
+          "titolo_yt": "👻 Il segreto del mio compagno di banco (Parte 2) #shorts",
+          "caricamento": "Caricato il 22/12 da YouTube Studio, programmato con Windsor"
+        },
+        {
+          "n": 3,
+          "data": "2026-12-25",
+          "ora": "13:00",
+          "file": "2026-12-25_1_compagno_di_banco_p3",
+          "video_id": "Loy3SC79PkE",
+          "titolo_yt": "👻 L'ultimo nascondino di Teo (Parte 3) #shorts",
+          "riassunto": "Giulia sta svanendo; trova il nascondiglio di Teo dietro la lavagna e grida 'Ti ho trovato!'; Teo svanisce sorridendo e lei torna nella foto; il giorno dopo la prof chiama 'Teo' e la sedia accanto scricchiola.",
+          "caricamento": "Windsor upload_video il 25/12 (browser bloccato da 'Verifica la tua identità')"
+        }
+      ],
+      "stato": "conclusa"
     },
-    "teo": {
-     "maglia": "#9a9a8a",
-     "pantaloni": "#5b4632",
-     "capelli": "#c9a227",
-     "pelle": "#e9e2c4"
+    {
+      "id": "B",
+      "titolo": "I biglietti segreti",
+      "slug": "biglietti_segreti",
+      "genere": "amore",
+      "personaggi": {
+        "marco": {
+          "maglia": "#e67e22",
+          "pantaloni": "#34495e",
+          "capelli": "#5a3a1a"
+        },
+        "sara": {
+          "maglia": "#f06292",
+          "pantaloni": "#6d4c41",
+          "capelli": "#111111"
+        },
+        "elisa": {
+          "maglia": "#4db6ac",
+          "pantaloni": "#37474f",
+          "capelli": "#d4a017"
+        },
+        "leo": {
+          "maglia": "#7e57c2",
+          "pantaloni": "#212121",
+          "capelli": "#3e2723",
+          "nota": "entra in p2"
+        }
+      },
+      "ambientazione": "parco_giorno e tramonto",
+      "scaletta": {
+        "p1": "Marco trova biglietti anonimi con un cuoricino rosa nella bici; sospetta Sara ed Elisa (entrambe hanno penne rosa); all'appuntamento al tramonto ci sono tutte e due.",
+        "p2": "Sara ed Elisa giurano di non averli scritti: anche loro hanno ricevuto biglietti firmati 'Marco'. Indagano insieme. Colpo: la calligrafia corrisponde a quella del quaderno di qualcuno della classe… il timido Leo.",
+        "p3": "Leo confessa: voleva solo far diventare amici tutti e quattro. Ma Marco capisce che il suo cuore batte per Elisa e glielo dice al tramonto alla panchina; cuori. Colpo finale: Elisa tira fuori un biglietto rosa: 'Lo sapevo già'."
+      },
+      "parti": [
+        {
+          "n": 1,
+          "data": "2026-12-16",
+          "ora": "18:00",
+          "file": "2026-12-16_2_biglietti_segreti_p1",
+          "video_id": "45xFclx-r2s",
+          "riassunto": "Marco riceve biglietti anonimi con un cuoricino rosa; sospetta Sara e la migliore amica Elisa; all'appuntamento al tramonto alla panchina ci sono entrambe.",
+          "caricamento": "Caricato il 16/12 da YouTube Studio (limite Windsor), programmato alle 18:00"
+        },
+        {
+          "n": 2,
+          "data": "2026-12-22",
+          "ora": "18:00",
+          "file": "2026-12-22_2_biglietti_segreti_p2",
+          "video_id": "mdtoyJPMXaw",
+          "riassunto": "Sara ed Elisa non hanno scritto i biglietti e anzi ne ricevevano di firmati 'Marco'; indagando insieme scoprono che la calligrafia è quella del timido Leo.",
+          "titolo_yt": "💌 Chi scrive i biglietti segreti? (Parte 2) #shorts",
+          "caricamento": "Caricato il 22/12 da YouTube Studio, programmato con Windsor"
+        },
+        {
+          "n": 3,
+          "data": "2026-12-25",
+          "ora": null,
+          "file": "2026-12-25_2_biglietti_segreti_p3",
+          "video_id": "AvoSR5Vco2I",
+          "titolo_yt": "💌 Il biglietto che non era di Leo (Parte 3) #shorts",
+          "riassunto": "Leo confessa che voleva far diventare amici tutti e quattro; Marco si dichiara a Elisa al tramonto; lei tira fuori un biglietto rosa scritto da lei: 'Lo sapevo già'.",
+          "caricamento": "Caricato e pubblicato il 25/12 alle 22:45 (recupero manuale)"
+        }
+      ],
+      "stato": "conclusa",
+      "uscite_previste": {
+        "p3": "da recuperare (primo slot libero)"
+      }
     },
-    "prof": {
-     "maglia": "#2e7d32",
-     "pantaloni": "#333333",
-     "capelli": "#8a8a8a"
+    {
+      "id": "C",
+      "titolo": "L'isola del tramonto",
+      "slug": "isola_del_tramonto",
+      "genere": "avventura",
+      "personaggi": {
+        "nico": {
+          "maglia": "#43a047",
+          "pantaloni": "#1b2a49",
+          "capelli": "#222222"
+        },
+        "bea": {
+          "maglia": "#fdd835",
+          "pantaloni": "#c62828",
+          "capelli": "#8d4b2a"
+        }
+      },
+      "ambientazione": "soffitta (interno_buio) e spiaggia (sfondo aggiunto il 16/12)",
+      "scaletta": {
+        "p1": "Nico e Bea trovano nella soffitta del nonno la mappa di un'isola inesistente; al tramonto l'isola appare, una luce fa segnali, impronte quadrate vanno nel mare; una bottiglia porta un biglietto con la calligrafia di Nico datato domani.",
+        "p2": "Il biglietto dice 'Non prendete la barca blu'. Costruiscono una zattera a blocchi e raggiungono l'isola. Colpo: trovano una vecchia tenda e lo zaino del nonno di 50 anni fa, con la stessa mappa.",
+        "p3": "La luce è un vecchio faro a blocchi che si accende al tramonto. Nel diario del nonno c'è scritto che anche lui ricevette un biglietto dal futuro: Nico capisce che deve scriverlo lui, lo mette nella bottiglia e lo lancia. Tornati, il nonno sorride: 'Allora l'avete trovata anche voi.'"
+      },
+      "parti": [
+        {
+          "n": 1,
+          "data": "2026-12-16",
+          "ora": "21:00",
+          "file": "2026-12-16_3_isola_del_tramonto_p1",
+          "video_id": "iUxPxJnyt7Y",
+          "riassunto": "Nico e Bea trovano la mappa di un'isola che appare solo al tramonto; vedono segnali di luce e impronte quadrate; una bottiglia porta un biglietto scritto con la calligrafia di Nico e datato domani.",
+          "caricamento": "Caricato il 16/12 da YouTube Studio (limite Windsor), programmato alle 21:00"
+        },
+        {
+          "n": 2,
+          "data": "2026-12-22",
+          "ora": "21:00",
+          "file": "2026-12-22_3_isola_del_tramonto_p2",
+          "video_id": "qqhUFFvaQt4",
+          "riassunto": "Il biglietto dice 'Non prendete la barca blu'; Nico e Bea raggiungono l'isola su una zattera a blocchi e trovano una vecchia tenda e lo zaino del nonno (estate 1976) con la stessa mappa.",
+          "titolo_yt": "🏝️ Siamo sbarcati sull'isola misteriosa (Parte 2) #shorts",
+          "caricamento": "Caricato il 22/12 da YouTube Studio, programmato con Windsor"
+        },
+        {
+          "n": 3,
+          "data": "2026-12-25",
+          "ora": null,
+          "file": "2026-12-25_3_isola_del_tramonto_p3",
+          "video_id": "2dof4B017NI",
+          "titolo_yt": "🏝️ Il faro dell'isola del tramonto (Parte 3) #shorts",
+          "riassunto": "La luce è un vecchio faro; nel diario del nonno c'è scritto che anche lui ricevette un biglietto dal futuro; Nico capisce che deve scriverlo lui e lo lancia in mare; a casa il nonno sorride: 'Allora l'avete trovata anche voi'.",
+          "caricamento": "Caricato e pubblicato il 25/12 alle 22:45 (recupero manuale)"
+        }
+      ],
+      "stato": "conclusa",
+      "uscite_previste": {
+        "p3": "da recuperare (primo slot libero)"
+      }
+    },
+    {
+      "id": "D",
+      "titolo": "Il tasto 13",
+      "slug": "tasto_13",
+      "genere": "mistero",
+      "personaggi": {
+        "luca": {
+          "maglia": "#3949ab",
+          "pantaloni": "#9e9e9e",
+          "capelli": "#6d3b1f"
+        },
+        "irene": {
+          "maglia": "#c0392b",
+          "pantaloni": "#1a237e",
+          "capelli": "#e0a96d"
+        },
+        "ugo": {
+          "maglia": "#795548",
+          "pantaloni": "#3e2723",
+          "capelli": "#eeeeee",
+          "nota": "custode, entra in p2/p3"
+        }
+      },
+      "ambientazione": "ascensore (sfondo aggiunto il 17/12, hud 'Palazzo 7') e corridoio (interno_buio)",
+      "scaletta": {
+        "p1": "Luca si trasferisce nel Palazzo 7 (12 piani) ma l'ascensore ha il tasto 13; Irene gli dice di non premerlo mai; a mezzanotte l'ascensore lo porta da solo al 13: sulla porta c'è una targhetta col suo nome.",
+        "p2": "Dietro la porta c'è una stanza piena di oggetti persi dagli abitanti del palazzo (chiavi, sciarpe, l'orsetto di Irene) e un biglietto: 'Riporta tutto entro l'alba'. Colpo: dall'ombra esce Irene: 'Ci vengo da tre anni. Prima la targhetta aveva il MIO nome.'",
+        "p3": "Luca e Irene riconsegnano gli oggetti porta per porta prima dell'alba; incontrano Ugo, il vecchio custode sparito anni fa, che custodisce il 'piano delle cose perse'. Ugo dà a Luca la chiave: 'Ora tocca a voi'. Colpo finale: il tasto 13 sparisce dalla pulsantiera... e compare un tasto 14 (gancio facoltativo stagione 2)."
+      },
+      "parti": [
+        {
+          "n": 1,
+          "data": "2026-12-17",
+          "ora": "13:00",
+          "file": "2026-12-17_1_tasto_13_p1",
+          "video_id": "FPkntKX8jhg",
+          "riassunto": "Luca scopre che l'ascensore del suo palazzo di 12 piani ha il tasto 13; Irene gli dice di non premerlo; a mezzanotte l'ascensore lo porta da solo al 13° piano, dove una porta ha una targhetta col suo nome.",
+          "caricamento": "Caricato il 17/12 da YouTube Studio, programmato alle 13:00",
+          "titolo_yt": "🔍 L'ascensore ha il tasto 13… (Parte 1) #shorts",
+          "nota_descrizione": "23/12: descrizione della p1 riscritta (aggiunto link parte successiva; testo ricostruito)"
+        },
+        {
+          "n": 2,
+          "data": "2026-12-23",
+          "ora": "18:00",
+          "file": "2026-12-23_2_tasto_13_p2",
+          "video_id": "tsjlvgYsW6A",
+          "riassunto": "Al piano 13 Luca trova una stanza piena di oggetti persi dagli inquilini (anche l'orsetto di Irene) e un biglietto: 'Riporta tutto entro l'alba'; dall'ombra esce Irene: ci va da tre anni e prima la targhetta aveva il suo nome.",
+          "titolo_yt": "🔍 Cosa c'è al piano 13? (Parte 2) #shorts",
+          "caricamento": "Caricato il 23/12 da YouTube Studio, programmato con Windsor"
+        },
+        {
+          "n": 3,
+          "data": "2026-12-27",
+          "ora": "21:00",
+          "file": "2026-12-27_4_tasto_13_p3",
+          "video_id": "3fAAFNyRxos",
+          "riassunto": "Luca e Irene riportano ogni oggetto prima dell'alba; all'ultima porta c'è Ugo, il custode sparito vent'anni fa, che dà a Luca una chiave dorata: 'ora tocca a voi'; all'alba il tasto 13 sparisce e compare un tasto 14.",
+          "titolo_yt": "🔍 Il segreto del piano 13 (Parte 3) #shorts",
+          "caricamento": "Caricato il 27/12 a mano dalla chat (YouTube Studio), programmato con Windsor"
+        }
+      ],
+      "uscite_previste": {
+        "p3": "2026-12-27 21:00 (recupero: il giro del 26/12 non è partito)"
+      },
+      "stato": "conclusa",
+      "nota_ritardo": "p2 prevista il 20/12 non prodotta (nessun giro 18-21/12): spostata al 23/12 18:00, p3 al 26/12 21:00"
+    },
+    {
+      "id": "E",
+      "titolo": "La recita di Natale",
+      "slug": "recita_di_natale",
+      "genere": "scuola",
+      "personaggi": {
+        "nina": {
+          "maglia": "#26c6da",
+          "pantaloni": "#4a148c",
+          "capelli": "#c62828"
+        },
+        "alice": {
+          "maglia": "#aed581",
+          "pantaloni": "#5d4037",
+          "capelli": "#3e2723",
+          "nota": "migliore amica"
+        },
+        "maestra": {
+          "maglia": "#8d6e63",
+          "pantaloni": "#263238",
+          "capelli": "#bdbdbd"
+        },
+        "tommi": {
+          "maglia": "#ffca28",
+          "pantaloni": "#1565c0",
+          "capelli": "#c62828",
+          "nota": "fratellino di Nina, sempre scala 0.75"
+        }
+      },
+      "ambientazione": "scuola (hud 'Classe 2C'), cucina di casa (sfondo 'cucina' aggiunto il 23/12), spogliatoio (interno_buio)",
+      "scaletta": {
+        "p1": "Nina, la più timida, viene scelta come stella della recita di Natale; lo dice al fratellino Tommi che non sorride; spariscono copione e costume; biglietto 'Lascia la parte o dirò il tuo segreto'; il segreto lo sa solo la famiglia.",
+        "p2": "Nina confida ad Alice il segreto: due anni fa, a un'altra recita, si bloccò sul palco e scoppiò a piangere. Preparano una trappola: costume nuovo e brillantini sulla maniglia dell'armadietto. Colpo: la mano piena di brillantini è quella di Tommi.",
+        "p3": "Tommi confessa: voleva proteggerla, aveva paura che piangesse di nuovo e ridessero di lei. Nina lo abbraccia: 'Stavolta ci provo'. Alla recita salta la luce; Nina canta al buio con una torcia e tutti la seguono. Colpo finale: applausi, e in prima fila Tommi alza un cartello 'È MIA SORELLA'."
+      },
+      "parti": [
+        {
+          "n": 1,
+          "data": "2026-12-23",
+          "ora": "13:00",
+          "file": "2026-12-23_1_recita_di_natale_p1",
+          "video_id": "AUFdamr7l_c",
+          "riassunto": "Nina, la più timida della 2C, diventa la stella della recita di Natale; il fratellino Tommi non sorride; spariscono copione e costume; un biglietto minaccia di svelare il suo segreto, che conosce solo la famiglia.",
+          "titolo_yt": "🎭 Qualcuno vuole rovinare la mia recita (Parte 1) #shorts",
+          "caricamento": "Caricato il 23/12 da YouTube Studio, programmato con Windsor"
+        },
+        {
+          "n": 2,
+          "data": "2026-12-27",
+          "ora": "15:00",
+          "file": "2026-12-27_2_recita_di_natale_p2",
+          "video_id": "z3ququODLs8",
+          "riassunto": "Nina confida ad Alice di essersi bloccata e aver pianto a una recita di due anni fa; con una trappola di brillantini scoprono che a far sparire il costume è stato il fratellino Tommi.",
+          "titolo_yt": "🎭 Chi vuole rovinare la mia recita? (Parte 2) #shorts",
+          "caricamento": "Caricato il 27/12 a mano dalla chat (YouTube Studio), programmato con Windsor"
+        },
+        {
+          "n": 3,
+          "data": "2026-12-29",
+          "ora": "21:00",
+          "file": "2026-12-29_3_recita_di_natale_p3",
+          "video_id": "f3cs37Dq6Kk",
+          "riassunto": "Tommi voleva solo proteggere Nina; lei lo abbraccia e ci riprova. Alla recita salta la luce, Nina canta al buio, applausi, e Tommi alza il cartello 'È MIA SORELLA!'.",
+          "titolo_yt": "🎭 Al buio ho trovato il coraggio (Parte 3) #shorts",
+          "caricamento": "Caricato il 29/12 da YouTube Studio, programmato con Windsor"
+        }
+      ],
+      "stato": "conclusa",
+      "uscite_previste": {}
+    },
+    {
+      "id": "F",
+      "titolo": "Il pupazzo di neve",
+      "slug": "pupazzo_di_neve",
+      "genere": "horror",
+      "personaggi": {
+        "pietro": {
+          "maglia": "#d84315",
+          "pantaloni": "#263238",
+          "capelli": "#4e342e"
+        },
+        "lia": {
+          "maglia": "#ff8a65",
+          "pantaloni": "#6a1b9a",
+          "capelli": "#ffb300"
+        },
+        "pupazzo": {
+          "maglia": "#fafafa",
+          "pantaloni": "#eeeeee",
+          "pelle": "#ffffff",
+          "capelli": "#212121"
+        },
+        "papa": {
+          "maglia": "#546e7a",
+          "pantaloni": "#3e2723",
+          "capelli": "#5d4037"
+        }
+      },
+      "ambientazione": "giardino innevato (sfondo 'neve_notte' aggiunto il 24/12), cameretta (interno_buio), cucina",
+      "scaletta": {
+        "p1": "Pietro e la sorellina Lia fanno un pupazzo di neve; ogni mattina è più vicino alla casa; papà dice che è uno scherzo; di notte il pupazzo è sotto la finestra, gli occhi si accendono rossi e sul vetro appannato compare 'FAMMI ENTRARE'.",
+        "p2": "Lia confessa di averlo sentito sussurrare 'ho freddo'. Pietro non apre, ma al mattino il pupazzo è sparito e una scia d'acqua attraversa la casa fino alla camera di Lia. Colpo: Lia è seduta sul letto, sorride e i suoi occhi si accendono rossi: 'Ora ho caldo'.",
+        "p3": "Pietro capisce che lo spirito dell'inverno voleva solo vedere un Natale dentro una casa; deve riportarlo nella neve prima di mezzanotte. Costruisce con Lia un nuovo pupazzo, lei lo abbraccia e la luce rossa torna nella neve; il pupazzo sorride e si scioglie in fiocchi. Colpo finale: al mattino in giardino ci sono DUE pupazzi (gancio facoltativo stagione 2)."
+      },
+      "parti": [
+        {
+          "n": 1,
+          "data": "2026-12-24",
+          "ora": "20:30",
+          "file": "2026-12-24_1_pupazzo_di_neve_p1",
+          "video_id": "wgDkr-vRT0k",
+          "riassunto": "Il pupazzo di neve di Pietro e Lia si avvicina ogni notte alla casa; stanotte è sotto la finestra di Pietro, gli occhi si accendono rossi e sul vetro appannato compare la scritta 'FAMMI ENTRARE'.",
+          "titolo_yt": "☃️ Il pupazzo di neve si avvicina (Parte 1) #shorts",
+          "caricamento": "Caricato il 24/12 con Windsor upload_video (computer di Andrea non collegato), programmato alle 20:30"
+        },
+        {
+          "n": 2,
+          "data": "2026-12-27",
+          "ora": "18:00",
+          "file": "2026-12-27_3_pupazzo_di_neve_p2",
+          "video_id": "1xrxY7c2tdM",
+          "riassunto": "Lia ha sentito il pupazzo sussurrare 'ho freddo'; al mattino è sparito e una scia d'acqua porta alla camera di Lia, che sorride con gli occhi rossi: 'ora ho caldo'.",
+          "titolo_yt": "☃️ Il pupazzo di neve è entrato in casa (Parte 2) #shorts",
+          "caricamento": "Caricato il 27/12 a mano dalla chat (YouTube Studio), programmato con Windsor"
+        },
+        {
+          "n": 3,
+          "data": "2026-12-30",
+          "ora": "21:00",
+          "file": "2026-12-30_3_pupazzo_di_neve_p3",
+          "video_id": "UolYA5lTyOM",
+          "riassunto": "Lo spirito del pupazzo è dentro Lia perché voleva vedere il Natale da dentro; lei diventa di ghiaccio. Pietro costruisce un pupazzo nuovo, Lia lo abbraccia e lo spirito torna nella neve; il giorno dopo in giardino ci sono DUE pupazzi.",
+          "titolo_yt": "☃️ Dovevo salvare mia sorella dal gelo (Parte 3) #shorts",
+          "caricamento": "Caricato il 30/12 da YouTube Studio, programmato con Windsor"
+        }
+      ],
+      "stato": "conclusa",
+      "uscite_previste": {}
+    },
+    {
+      "id": "G",
+      "titolo": "L'amico di penna",
+      "slug": "amico_di_penna",
+      "genere": "amicizia",
+      "personaggi": {
+        "matteo": {
+          "maglia": "#00897b",
+          "pantaloni": "#424242",
+          "capelli": "#212121",
+          "nota": "maglia verde (citata nella storia)"
+        },
+        "kai": {
+          "maglia": "#b0bec5",
+          "pantaloni": "#1b5e20",
+          "capelli": "#fff176"
+        },
+        "mamma": {
+          "maglia": "#7986cb",
+          "pantaloni": "#4e342e",
+          "capelli": "#fdd835",
+          "nota": "mamma di Kai, scala 1.1, entra in p2"
+        },
+        "compagna": {
+          "maglia": "#ba68c8",
+          "pantaloni": "#283593",
+          "capelli": "#5d4037"
+        },
+        "compagno": {
+          "maglia": "#ef5350",
+          "pantaloni": "#455a64",
+          "capelli": "#ff8f00"
+        }
+      },
+      "ambientazione": "scuola, parco_giorno, casa di fronte (casa_notte), cameretta (interno_buio)",
+      "scaletta": {
+        "p1": "Matteo scrive a un amico di penna sconosciuto, Kai, che dice di vivere lontanissimo; le lettere arrivano senza francobollo e Kai sa che oggi ha la maglia verde; nella casa di fronte, vuota da anni, si muove una tenda; ultima lettera 'domani mi vedrai'; dalla finestra di fronte qualcuno lo saluta.",
+        "p2": "Matteo bussa alla casa di fronte: Kai è un ragazzo appena trasferito con la mamma per sistemare la casa della nonna; è timidissimo e non va ancora a scuola, scriveva per farsi un amico senza dover parlare. Diventano amici. Colpo: sul cancello compare il cartello VENDESI: Kai ripartirà tra una settimana.",
+        "p3": "Matteo coinvolge tutta la classe: ognuno scrive una lettera a Kai e la imbuca nella sua cassetta; il giorno della partenza la classe è davanti a casa sua. La mamma di Kai vede il figlio felice e toglie il cartello: restano. Colpo finale: nella cassetta di Matteo arriva una nuova lettera senza francobollo, firmata da qualcuno che non conosce (gancio facoltativo stagione 2)."
+      },
+      "parti": [
+        {
+          "n": 1,
+          "data": "2026-12-27",
+          "ora": "13:00",
+          "file": "2026-12-27_1_amico_di_penna_p1",
+          "video_id": "o4SvdNcrfTI",
+          "riassunto": "Matteo ha un amico di penna, Kai, che dice di vivere lontano ma manda lettere senza francobollo e sa che maglia indossa; dalla casa di fronte, vuota da anni, qualcuno lo saluta.",
+          "titolo_yt": "✉️ Il mio amico di penna sa troppo (Parte 1) #shorts",
+          "caricamento": "Caricato il 27/12 a mano dalla chat (YouTube Studio), programmato con Windsor"
+        },
+        {
+          "n": 2,
+          "data": "2026-12-30",
+          "ora": "18:00",
+          "file": "2026-12-30_2_amico_di_penna_p2",
+          "video_id": "VkxhrVALtAI",
+          "riassunto": "Matteo bussa alla casa di fronte: Kai è un ragazzo timidissimo appena arrivato con la mamma nella casa della nonna; diventano inseparabili, ma compare il cartello VENDESI: Kai partirà tra 7 giorni.",
+          "titolo_yt": "✉️ Ho bussato alla casa vuota (Parte 2) #shorts",
+          "caricamento": "Caricato il 30/12 da YouTube Studio, programmato con Windsor"
+        },
+        {
+          "n": 3,
+          "data": "2027-01-02",
+          "ora": "21:00",
+          "file": "2027-01-02_3_amico_di_penna_p3",
+          "video_id": null,
+          "titolo_yt": "✉️ 24 lettere per farlo restare (Parte 3) #shorts",
+          "caricamento": "Prodotto il 30/12, da caricare",
+          "riassunto": "La classe scrive 24 lettere a Kai; il giorno della partenza lui dice davanti a tutti 'io voglio restare' e la mamma toglie il cartello; Matteo riceve una lettera senza francobollo da uno sconosciuto."
+        }
+      ],
+      "stato": "conclusa",
+      "uscite_previste": {}
+    },
+    {
+      "id": "H",
+      "titolo": "Lo zaino scambiato",
+      "slug": "zaino_scambiato",
+      "genere": "amore",
+      "personaggi": {
+        "sofia": {
+          "maglia": "#ec407a",
+          "pantaloni": "#37474f",
+          "capelli": "#4e342e"
+        },
+        "leo": {
+          "maglia": "#42a5f5",
+          "pantaloni": "#5d4037",
+          "capelli": "#212121"
+        },
+        "marta": {
+          "maglia": "#ffb300",
+          "pantaloni": "#455a64",
+          "capelli": "#a1887f"
+        },
+        "toni": {
+          "maglia": "#66bb6a",
+          "pantaloni": "#263238",
+          "capelli": "#6d4c41"
+        }
+      },
+      "ambientazione": "scuola (hud 'Classe 3A'), parco_giorno, cameretta (interno_buio), tramonto",
+      "scaletta": {
+        "p1": "Sofia e Leo hanno lo stesso zaino blu; Sofia prende per sbaglio quello di Leo e dentro trova un quaderno pieno di disegni di lei con scritto 'domani glielo dico'; Leo le scrive in chat 'NON aprirlo!!'.",
+        "p2": "Sofia fa finta di non aver visto niente e riconsegna lo zaino; Leo è rosso come un pomodoro. Per capire se lei sa, Leo organizza un 'compito di gruppo' con tutta la classe. Colpo: nel quaderno di Sofia, che Leo prende per sbaglio, c'è un disegno di LUI.",
+        "p3": "Entrambi sanno, nessuno parla; la classe se ne accorge e organizza un piano: scambiano di nuovo gli zaini con dentro un biglietto 'al tramonto, alla panchina'. Al tramonto si incontrano e si dichiarano. Colpo finale: i due zaini identici ora hanno un portachiavi a metà cuore ciascuno."
+      },
+      "parti": [
+        {
+          "n": 1,
+          "data": "2026-12-27",
+          "ora": "16:30",
+          "file": "2026-12-27_5_zaino_scambiato_p1",
+          "video_id": "UapSPubRrNU",
+          "riassunto": "Sofia prende per sbaglio lo zaino identico di Leo e dentro trova un quaderno pieno di disegni di lei con scritto 'domani glielo dico'; Leo le scrive 'NON aprirlo!!'.",
+          "titolo_yt": "🎒 Ho preso lo zaino sbagliato… (Parte 1) #shorts",
+          "caricamento": "Caricato il 27/12 a mano dalla chat (YouTube Studio), programmato con Windsor"
+        },
+        {
+          "n": 2,
+          "data": "2026-12-29",
+          "ora": "18:00",
+          "file": "2026-12-29_2_zaino_scambiato_p2",
+          "video_id": "XKIaXlZC7RY",
+          "riassunto": "Sofia ridà lo zaino facendo finta di niente; Leo, rosso, propone i compiti insieme; nella fretta si scambiano i quaderni e Leo trova in quello di Sofia tanti disegni di lui.",
+          "titolo_yt": "🎒 Lui non sa che ho visto tutto (Parte 2) #shorts",
+          "caricamento": "Caricato il 29/12 da YouTube Studio, programmato con Windsor"
+        },
+        {
+          "n": 3,
+          "data": "2027-01-01",
+          "ora": "21:00",
+          "file": "2027-01-01_3_zaino_scambiato_p3",
+          "video_id": null,
+          "titolo_yt": "🎒 Lo sanno tutti, tranne noi due (Parte 3) #shorts",
+          "caricamento": "Prodotto il 30/12, da caricare",
+          "riassunto": "La classe scambia di nuovo gli zaini con dentro due biglietti 'al tramonto, alla panchina'; Sofia si dichiara e Leo risponde 'finalmente'; ora ogni zaino ha mezzo cuore."
+        }
+      ],
+      "stato": "conclusa",
+      "uscite_previste": {},
+      "nota": "serie che sarebbe partita il 26/12 (giro non partito), recuperata il 27/12 alle 16:30"
+    },
+    {
+      "id": "I",
+      "titolo": "La radio del nonno",
+      "slug": "radio_del_nonno",
+      "genere": "mistero",
+      "personaggi": {
+        "greta": {
+          "maglia": "#f06292",
+          "pantaloni": "#283593",
+          "capelli": "#8d6e63"
+        },
+        "davide": {
+          "maglia": "#ffa726",
+          "pantaloni": "#37474f",
+          "capelli": "#212121"
+        },
+        "greta_grande": {
+          "maglia": "#ad1457",
+          "pantaloni": "#283593",
+          "capelli": "#8d6e63"
+        },
+        "davide_grande": {
+          "maglia": "#ef6c00",
+          "pantaloni": "#37474f",
+          "capelli": "#212121"
+        }
+      },
+      "ambientazione": "soffitta (interno_buio), parco_giorno",
+      "scaletta": {
+        "p1": "Greta trova in soffitta la radio del nonno che a mezzanotte annuncia cosa succederà il giorno dopo (pioggia alle 15:03, Davide che cade dalla bici: lei lo salva); poi la radio dice 'Greta, domani NON salire in soffitta' e accanto c'è un biglietto con la sua calligrafia.",
+        "p2": "Greta ascolta la radio insieme a Davide: la voce è quella di Greta da grande, che manda messaggi per evitarle un errore di cui si pente ancora. Colpo: la radio annuncia 'il 31 dicembre Davide partirà per sempre' e Davide confessa che la sua famiglia si trasferisce.",
+        "p3": "Greta smette di aver paura del futuro: organizza con la classe una festa d'addio, lei e Davide si promettono di scriversi e si danno un abbraccio alla stazione. Colpo finale: la radio trasmette un ultimo messaggio con DUE voci adulte, Greta e Davide insieme: 'grazie. ora siamo felici'; poi si spegne per sempre."
+      },
+      "parti": [
+        {
+          "n": 1,
+          "data": "2026-12-28",
+          "ora": "13:00",
+          "file": "2026-12-28_1_radio_del_nonno_p1",
+          "video_id": "--Jjf5l9ZnU",
+          "riassunto": "Greta trova la radio del nonno che predice il giorno dopo; salva Davide da una caduta; la radio le dice di non salire in soffitta e accanto c'è un biglietto con la sua calligrafia.",
+          "titolo_yt": "📻 La radio del nonno predice il futuro (Parte 1) #shorts",
+          "caricamento": "Caricato il 28/12 da YouTube Studio (recupero dalla chat), programmato con Windsor"
+        },
+        {
+          "n": 2,
+          "data": "2026-12-31",
+          "ora": "18:00",
+          "file": "2026-12-31_2_radio_del_nonno_p2",
+          "video_id": null,
+          "titolo_yt": "📻 La voce nella radio è la mia (Parte 2) #shorts",
+          "caricamento": "Prodotto il 30/12, da caricare",
+          "riassunto": "La voce della radio è Greta tra 20 anni: rimpiange di non aver salutato Davide, che tra tre giorni si trasferirà."
+        },
+        {
+          "n": 3,
+          "data": "2027-01-03",
+          "ora": "21:00",
+          "file": "2027-01-03_3_radio_del_nonno_p3",
+          "video_id": null,
+          "titolo_yt": "📻 L'ultimo messaggio della radio (Parte 3) #shorts",
+          "caricamento": "Prodotto il 30/12, da caricare",
+          "riassunto": "Greta organizza la festa d'addio e saluta Davide con un abbraccio; la radio parla un'ultima volta con le voci di Greta e Davide adulti, felici, poi si spegne per sempre."
+        }
+      ],
+      "stato": "conclusa",
+      "uscite_previste": {}
+    },
+    {
+      "id": "J",
+      "titolo": "L'uovo sotto la scuola",
+      "slug": "uovo_sotto_la_scuola",
+      "genere": "avventura",
+      "personaggi": {
+        "zeno": {
+          "maglia": "#7cb342",
+          "pantaloni": "#4e342e",
+          "capelli": "#e65100"
+        },
+        "ambra": {
+          "maglia": "#ab47bc",
+          "pantaloni": "#263238",
+          "capelli": "#1b1b1b"
+        },
+        "brace": {
+          "maglia": "#43a047",
+          "pantaloni": "#2e7d32",
+          "pelle": "#66bb6a",
+          "capelli": "#ff7043"
+        },
+        "prof": {
+          "maglia": "#546e7a",
+          "pantaloni": "#212121",
+          "capelli": "#bdbdbd"
+        },
+        "mamma_drago": {
+          "maglia": "#2e7d32",
+          "pantaloni": "#1b5e20",
+          "capelli": "#ff7043",
+          "pelle": "#388e3c"
+        }
+      },
+      "ambientazione": "scuola (hud 'Classe 1B'), grotta sotto la scuola (sfondo 'grotta' aggiunto il 29/12; _grotta(c, uovo=False) disegna il nido vuoto)",
+      "scaletta": {
+        "p1": "La scuola di Zeno non ha termosifoni ma è sempre calda; tre colpi da sotto il pavimento; con Ambra trova una botola, una grotta e un uovo gigante; nasce un cucciolo di drago che li chiama 'mamma?'.",
+        "p2": "Zeno e Ambra chiamano il cucciolo Brace e lo nascondono in palestra; mangia tutte le merende e cresce ogni giorno (scala da 0.75 a 1.3). Colpo: la scuola diventa gelida e da sotto bussano di nuovo: la mamma drago, che scaldava la scuola, lo sta cercando.",
+        "p3": "Riportano Brace dalla mamma prima che la prof scopra la botola; la mamma drago è enorme ma piange di gioia. Brace deve scegliere e resta con lei. Colpo finale: la mattina dopo la scuola è di nuovo calda e sotto il banco di Zeno si sentono tre colpi: è Brace che saluta."
+      },
+      "parti": [
+        {
+          "n": 1,
+          "data": "2026-12-29",
+          "ora": "13:00",
+          "file": "2026-12-29_1_uovo_sotto_la_scuola_p1",
+          "video_id": "XdWvy1y0wbs",
+          "riassunto": "Zeno e Ambra seguono tre colpi sotto il pavimento della scuola sempre calda e trovano una grotta con un uovo gigante: nasce un cucciolo di drago che li chiama 'mamma?'.",
+          "titolo_yt": "🐉 C'è un uovo sotto la mia scuola (Parte 1) #shorts",
+          "caricamento": "Caricato il 29/12 da YouTube Studio, programmato con Windsor"
+        },
+        {
+          "n": 2,
+          "data": "2027-01-01",
+          "ora": "18:00",
+          "file": "2027-01-01_2_uovo_sotto_la_scuola_p2",
+          "video_id": null,
+          "titolo_yt": "🐉 Nascondo un drago in classe (Parte 2) #shorts",
+          "caricamento": "Prodotto il 30/12, da caricare",
+          "riassunto": "Zeno e Ambra nascondono in classe il draghetto Brace, che cresce ogni giorno; la scuola diventa gelida e da sotto bussa la mamma drago che lo cerca."
+        },
+        {
+          "n": 3,
+          "data": "2027-01-04",
+          "ora": "21:00",
+          "file": "2027-01-04_3_uovo_sotto_la_scuola_p3",
+          "video_id": null,
+          "titolo_yt": "🐉 La mamma drago è sotto la scuola (Parte 3) #shorts",
+          "caricamento": "Prodotto il 30/12, da caricare",
+          "riassunto": "Riportano Brace dalla mamma drago, che da furiosa si commuove; Brace resta con lei; il giorno dopo la scuola è calda e tre colpi sotto il banco salutano Zeno."
+        }
+      ],
+      "stato": "conclusa",
+      "uscite_previste": {}
+    },
+    {
+      "id": "K",
+      "titolo": "Il robot a scuola",
+      "slug": "robot_a_scuola",
+      "genere": "commedia",
+      "personaggi": {
+        "tobia": {
+          "maglia": "#ff7043",
+          "pantaloni": "#1e88e5",
+          "capelli": "#3e2723"
+        },
+        "robot": {
+          "maglia": "#ff7043",
+          "pantaloni": "#1e88e5",
+          "capelli": "#3e2723",
+          "pelle": "#b0bec5"
+        },
+        "mamma": {
+          "maglia": "#ba68c8",
+          "pantaloni": "#455a64",
+          "capelli": "#6d3b1f"
+        },
+        "prof": {
+          "maglia": "#00838f",
+          "pantaloni": "#212121",
+          "capelli": "#9e9e9e"
+        },
+        "dora": {
+          "maglia": "#c0ca33",
+          "pantaloni": "#4a148c",
+          "capelli": "#111111"
+        },
+        "robot2": {
+          "maglia": "#ff7043",
+          "pantaloni": "#1e88e5",
+          "capelli": "#3e2723",
+          "pelle": "#c98a5e"
+        }
+      },
+      "ambientazione": "cameretta (sfondo aggiunto il 30/12), scuola, parco_giorno, cucina, casa_notte",
+      "scaletta": {
+        "p1": "Tobia manda a scuola un robot identico a lui (ma con la pelle di metallo e nessuno lo nota); il robot prende 10, è simpatico, lava i piatti; quando Tobia vuole tornare, il robot risponde 'Tobia ora sono io' e lo chiude fuori in pigiama.",
+        "p2": "Tobia deve dimostrare di essere quello vero, ma a tutti piace di più il robot. Costruisce un secondo robot per cacciare il primo. Colpo: i due robot diventano migliori amici e adesso i Tobia sono tre.",
+        "p3": "Tobia scopre che il robot è stanco morto: fare tutto alla perfezione è faticoso. Fanno un patto: Tobia fa i suoi compiti, i robot giocano. Prende 6, il suo primo 6 vero, e mamma piange di gioia. Colpo finale: al prof si stacca un braccio di metallo: anche lui aveva mandato un robot al posto suo."
+      },
+      "parti": [
+        {
+          "n": 1,
+          "data": "2026-12-30",
+          "ora": "13:00",
+          "file": "2026-12-30_1_robot_a_scuola_p1",
+          "video_id": "DZseFY0ZBzI",
+          "riassunto": "Il robot identico a Tobia va a scuola al posto suo, piace a tutti, si rifiuta di smettere e chiude Tobia fuori casa in pigiama.",
+          "titolo_yt": "🤖 Ho mandato un robot a scuola (Parte 1) #shorts",
+          "caricamento": "Caricato il 30/12 da YouTube Studio, programmato con Windsor"
+        },
+        {
+          "n": 2,
+          "data": "2027-01-02",
+          "ora": "18:00",
+          "file": "2027-01-02_2_robot_a_scuola_p2",
+          "video_id": null,
+          "titolo_yt": "🤖 Il mio robot mi ha rubato la vita (Parte 2) #shorts",
+          "caricamento": "Prodotto il 30/12, da caricare",
+          "riassunto": "Mamma e Dora preferiscono il robot; Tobia ne costruisce un secondo (pelle color rame) per cacciare il primo, ma i due diventano migliori amici: ora i Tobia sono tre."
+        }
+      ],
+      "stato": "in corso",
+      "uscite_previste": {
+        "p3": "2027-01-05 21:00"
+      },
+      "nota": "In p2 il secondo robot ha pelle #c98a5e (color rame)."
+    },
+    {
+      "id": "L",
+      "titolo": "Il messaggio sbagliato",
+      "slug": "messaggio_sbagliato",
+      "genere": "amore",
+      "personaggi": {
+        "livia": {
+          "maglia": "#26a69a",
+          "pantaloni": "#4527a0",
+          "capelli": "#bf360c"
+        },
+        "ettore": {
+          "maglia": "#ffca28",
+          "pantaloni": "#263238",
+          "capelli": "#5d4037"
+        },
+        "ruben": {
+          "maglia": "#e53935",
+          "pantaloni": "#90a4ae",
+          "capelli": "#ffe082"
+        },
+        "gaia": {
+          "maglia": "#7e57c2",
+          "pantaloni": "#8d6e63",
+          "capelli": "#212121"
+        }
+      },
+      "ambientazione": "scuola e cameretta (hud 'Classe 3C'), interno_buio, parco_giorno",
+      "scaletta": {
+        "p1": "Livia scrive 'mi piaci' a Ettore ma lo invia al gruppo della classe; Ettore inizia a scrivere e smette; risponde Ruben: 'anche tu mi piaci!!'.",
+        "p2": "Ruben arriva con un fiore e Livia non ha il coraggio di dirgli la verità; Ettore si allontana; uno screenshot di Gaia mostra che Ettore aveva risposto 'anche tu. da sempre.' e poi cancellato.",
+        "p3": "Livia dice la verità a Ruben: lui l'aveva capito fin dall'inizio e aveva risposto apposta, perché nessuno ridesse di lei. Livia allora scrive di nuovo al gruppo, stavolta apposta: 'Ettore, era per te'. Colpo finale: silenzio, 'Ettore sta scrivendo…', e poi 'anche tu. da sempre' davanti a tutti, con tutta la classe che manda cuori; Gaia e Ruben si siedono vicini."
+      },
+      "parti": [
+        {
+          "n": 1,
+          "data": "2026-12-31",
+          "ora": "13:00",
+          "file": "2026-12-31_1_messaggio_sbagliato_p1",
+          "video_id": null,
+          "titolo_yt": "💬 Ho scritto “mi piaci” al gruppo classe (Parte 1) #shorts",
+          "caricamento": "Prodotto il 30/12, da caricare",
+          "riassunto": "Livia scrive 'mi piaci' a Ettore ma lo invia al gruppo della classe; Ettore inizia a scrivere e smette; risponde Ruben: 'anche tu mi piaci!!'."
+        },
+        {
+          "n": 2,
+          "data": "2027-01-03",
+          "ora": "18:00",
+          "file": "2027-01-03_2_messaggio_sbagliato_p2",
+          "video_id": null,
+          "titolo_yt": "💬 Mi ha detto sì il ragazzo sbagliato (Parte 2) #shorts",
+          "caricamento": "Prodotto il 30/12, da caricare",
+          "riassunto": "Ruben arriva con un fiore e Livia non ha il coraggio di dirgli la verità; Ettore si allontana; uno screenshot di Gaia mostra che Ettore aveva risposto 'anche tu. da sempre.' e poi cancellato."
+        }
+      ],
+      "stato": "in corso",
+      "uscite_previste": {
+        "p3": "2027-01-06 21:00"
+      }
+    },
+    {
+      "id": "M",
+      "titolo": "Il giocatore 2",
+      "slug": "giocatore_2",
+      "genere": "horror",
+      "personaggi": {
+        "igor": {
+          "maglia": "#00bcd4",
+          "pantaloni": "#37474f",
+          "capelli": "#6d4c41"
+        },
+        "fabio": {
+          "maglia": "#e91e63",
+          "pantaloni": "#1a237e",
+          "capelli": "#3e2723",
+          "pelle": "#c5cae9"
+        }
+      },
+      "ambientazione": "cameretta (stanza di Igor), notte_baseplate (dentro il gioco), interno_buio (stanza cancellata)",
+      "scaletta": {
+        "p1": "Igor compra un vecchio videogioco; il giocatore 2 si muove da solo, dice di essere lì dal 1998 e lo schermo spento mostra la stanza di Igor.",
+        "p2": "Il giocatore 2 è Fabio, risucchiato dal gioco nel 1998: serve il livello 100 per liberarlo, ma ogni livello cancella qualcosa di Igor; al livello 99 sta sparendo Igor.",
+        "p3": "Al livello 99 Igor si ferma: esiste un'altra via, giocare in due dallo stesso lato. Cerca la sorella di Fabio, che nel 1998 aveva il secondo controller: oggi è adulta (la sua prof o la vicina). Lei riprende il controller, insieme passano il livello 100 e Fabio esce, la stanza torna come prima. Colpo finale: Igor stacca la console e sullo schermo compare 'GIOCATORE 3: premi start' (gancio facoltativo)."
+      },
+      "parti": [
+        {
+          "n": 1,
+          "data": "2027-01-01",
+          "ora": "13:00",
+          "file": "2027-01-01_1_giocatore_2_p1",
+          "video_id": null,
+          "titolo_yt": "🎮 Il giocatore 2 si muove da solo (Parte 1) #shorts",
+          "caricamento": "Prodotto il 30/12, da caricare",
+          "riassunto": "Igor compra un vecchio videogioco; il giocatore 2 si muove da solo, dice di essere lì dal 1998 e lo schermo spento mostra la stanza di Igor."
+        },
+        {
+          "n": 2,
+          "data": "2027-01-04",
+          "ora": "18:00",
+          "file": "2027-01-04_2_giocatore_2_p2",
+          "video_id": null,
+          "titolo_yt": "🎮 È chiuso nel gioco dal 1998 (Parte 2) #shorts",
+          "caricamento": "Prodotto il 30/12, da caricare",
+          "riassunto": "Il giocatore 2 è Fabio, risucchiato dal gioco nel 1998: serve il livello 100 per liberarlo, ma ogni livello cancella qualcosa di Igor; al livello 99 sta sparendo Igor."
+        }
+      ],
+      "stato": "in corso",
+      "uscite_previste": {
+        "p3": "2027-01-07 21:00"
+      }
+    },
+    {
+      "id": "N",
+      "titolo": "Nel corpo della prof",
+      "slug": "nel_corpo_della_prof",
+      "genere": "commedia",
+      "personaggi": {
+        "ivo": {
+          "maglia": "#ff9800",
+          "pantaloni": "#33691e",
+          "capelli": "#5d4037"
+        },
+        "prof": {
+          "maglia": "#5e4b8b",
+          "pantaloni": "#3e2723",
+          "capelli": "#c62828"
+        },
+        "alunno": {
+          "maglia": "#42a5f5",
+          "pantaloni": "#424242",
+          "capelli": "#212121"
+        },
+        "alunna": {
+          "maglia": "#aed581",
+          "pantaloni": "#6a1b9a",
+          "capelli": "#ffd54f"
+        }
+      },
+      "ambientazione": "scuola (hud 'Classe 2A'), cameretta, parco_giorno",
+      "scaletta": {
+        "p1": "Ivo dice che fare la prof è facile e si risveglia nel corpo della prof davanti a 25 alunni; al suo posto è seduta lei, nel corpo di Ivo.",
+        "p2": "Ivo nei panni della prof scopre quanto lavora: 25 compiti da correggere fino a mezzanotte e nessuno che la ascolta. La prof nel corpo di Ivo si diverte: ricreazione, merenda, pallone. Colpo: la prof non vuole più tornare indietro ('la ricreazione è bellissima'), e domani c'è il colloquio con la mamma di Ivo.",
+        "p3": "Per tornare normali serve capirsi davvero: Ivo ringrazia la prof per la pazienza, lei gli chiede scusa per non aver visto quanto si impegna. Puf: ognuno torna nel suo corpo. Colpo finale: il preside entra in classe facendo le pulizie e il bidello in giacca firma le pagelle: 'è successo anche a noi'."
+      },
+      "parti": [
+        {
+          "n": 1,
+          "data": "2027-01-02",
+          "ora": "13:00",
+          "file": "2027-01-02_1_nel_corpo_della_prof_p1",
+          "video_id": null,
+          "titolo_yt": "😱 Sono nel corpo della mia prof (Parte 1) #shorts",
+          "caricamento": "Prodotto il 30/12, da caricare",
+          "riassunto": "Ivo dice che fare la prof è facile e si risveglia nel corpo della prof davanti a 25 alunni; al suo posto è seduta lei, nel corpo di Ivo."
+        }
+      ],
+      "stato": "in corso",
+      "uscite_previste": {
+        "p2": "2027-01-05 18:00",
+        "p3": "2027-01-08 21:00"
+      }
+    },
+    {
+      "id": "O",
+      "titolo": "Il treno delle 3:33",
+      "slug": "treno_delle_3_33",
+      "genere": "mistero",
+      "personaggi": {
+        "nora": {
+          "maglia": "#ef6c00",
+          "pantaloni": "#cfd8dc",
+          "capelli": "#4a148c"
+        },
+        "capotreno": {
+          "maglia": "#1a237e",
+          "pantaloni": "#0d1240",
+          "capelli": "#283593",
+          "pelle": "#cfd8dc"
+        }
+      },
+      "ambientazione": "stazione e stazione_treno (sfondi aggiunti il 30/12), interno_buio",
+      "scaletta": {
+        "p1": "Nora va alla stazione chiusa da 40 anni e trova il treno delle 3:33; il capotreno sa il suo nome e le dà un biglietto con destinazione IERI.",
+        "p2": "Nora sale: sul treno ogni passeggero torna al giorno che vorrebbe rifare. Lei scende a ieri, il giorno in cui ha litigato con il nonno. Colpo: il biglietto è di sola andata.",
+        "p3": "Nora fa pace con il nonno ma perde la coincidenza: il capotreno può farla tornare solo se qualcuno le lascia il posto. Scopre che il capotreno è un passeggero che quarant'anni fa non volle più tornare; gli fa vedere che la sua famiglia lo aspetta ancora. Lui scende, lei torna. Colpo finale: la stazione riapre, e il nuovo capostazione è lui; l'orologio finalmente segna le 3:34."
+      },
+      "parti": [
+        {
+          "n": 1,
+          "data": "2027-01-03",
+          "ora": "13:00",
+          "file": "2027-01-03_1_treno_delle_3_33_p1",
+          "video_id": null,
+          "titolo_yt": "🚂 Il treno delle 3:33 non esiste (Parte 1) #shorts",
+          "caricamento": "Prodotto il 30/12, da caricare",
+          "riassunto": "Nora va alla stazione chiusa da 40 anni e trova il treno delle 3:33; il capotreno sa il suo nome e le dà un biglietto con destinazione IERI."
+        }
+      ],
+      "stato": "in corso",
+      "uscite_previste": {
+        "p2": "2027-01-06 18:00",
+        "p3": "2027-01-09 21:00"
+      }
+    },
+    {
+      "id": "P",
+      "titolo": "Il fidanzato inventato",
+      "slug": "fidanzato_inventato",
+      "genere": "amore",
+      "personaggi": {
+        "cleo": {
+          "maglia": "#d81b60",
+          "pantaloni": "#1565c0",
+          "capelli": "#ff8f00"
+        },
+        "ada": {
+          "maglia": "#80cbc4",
+          "pantaloni": "#4e342e",
+          "capelli": "#212121"
+        },
+        "dante": {
+          "maglia": "#2e7d32",
+          "pantaloni": "#212121",
+          "capelli": "#8d6e63"
+        }
+      },
+      "ambientazione": "scuola (hud 'Classe 3B'), parco_giorno",
+      "scaletta": {
+        "p1": "Cleo inventa un fidanzato di nome Dante; lunedì arriva un nuovo compagno che si chiama Dante e davanti a tutti dice: 'sì, è la mia ragazza'.",
+        "p2": "Dante le spiega: era nuovo, aveva paura di stare da solo, e fingere conviene a tutti e due. Fingono per una settimana: merende, compiti, risate. Colpo: Cleo si accorge che non sta più fingendo, proprio quando Dante dice 'domani possiamo smettere'.",
+        "p3": "Cleo confessa la verità a tutta la classe per non far passare Dante per bugiardo. Silenzio, poi Ada ammette: 'anche il mio è inventato', e una dopo l'altra tutte. Dante chiede a Cleo: 'e se stavolta fosse vero?'. Al tramonto, cuori. Colpo finale: sul libro di italiano Dante ha scritto accanto al nome 'presente'."
+      },
+      "parti": [
+        {
+          "n": 1,
+          "data": "2027-01-04",
+          "ora": "13:00",
+          "file": "2027-01-04_1_fidanzato_inventato_p1",
+          "video_id": null,
+          "titolo_yt": "💘 Ho inventato un fidanzato, ma… (Parte 1) #shorts",
+          "caricamento": "Prodotto il 30/12, da caricare",
+          "riassunto": "Cleo inventa un fidanzato di nome Dante; lunedì arriva un nuovo compagno che si chiama Dante e davanti a tutti dice: 'sì, è la mia ragazza'."
+        }
+      ],
+      "stato": "in corso",
+      "uscite_previste": {
+        "p2": "2027-01-07 18:00",
+        "p3": "2027-01-10 21:00"
+      }
     }
-   },
-   "ambientazione": "scuola (hud 'Classe 2B')",
-   "scaletta": {
-    "p1": "Arriva Teo, nuovo e pallido; non è nell'appello, nessuno lo vede; Giulia lo trova identico nella foto di classe del 1996; lui le sussurra il nome.",
-    "p2": "Teo racconta che nel 1996 sparì durante un nascondino a scuola e nessuno lo trovò; chiede a Giulia di cercare la sua cartella nel ripostiglio. Colpo: nella cartella c'è la foto di classe di quest'anno... e Giulia nella foto non c'è più.",
-    "p3": "Giulia capisce che sta 'svanendo' al posto di Teo; trova il vecchio nascondiglio dietro la lavagna e grida 'Ti ho trovato!' chiudendo la partita. Teo sorride e svanisce in una luce; Giulia ricompare nella foto. Colpo finale: all'appello la prof legge 'Teo'... e la sedia accanto a Giulia scricchiola (gancio facoltativo stagione 2)."
-   },
-   "parti": [
-    {
-     "n": 1,
-     "data": "2026-12-16",
-     "ora": "13:00",
-     "file": "2026-12-16_1_compagno_di_banco_p1",
-     "video_id": "3rTpcppRTf4",
-     "riassunto": "Teo, ragazzo nuovo e pallido, non risulta nell'appello e solo Giulia lo vede; nella foto di classe del 1996 c'è lui identico; alle spalle di Giulia sussurra il suo nome.",
-     "caricamento": "Caricato il 16/12 da YouTube Studio (limite Windsor), programmato alle 13:00"
-    },
-    {
-     "n": 2,
-     "data": "2026-12-22",
-     "ora": "16:00",
-     "file": "2026-12-22_1_compagno_di_banco_p2",
-     "video_id": "XD1dayhxcd8",
-     "riassunto": "Teo racconta di essere sparito nel 1996 durante un nascondino; nella sua cartella Giulia trova la foto di classe di quest'anno, ma lei non c'è più.",
-     "titolo_yt": "👻 Il segreto del mio compagno di banco (Parte 2) #shorts",
-     "caricamento": "Caricato il 22/12 da YouTube Studio, programmato con Windsor"
-    },
-    {
-     "n": 3,
-     "data": "2026-12-25",
-     "ora": "13:00",
-     "file": "2026-12-25_1_compagno_di_banco_p3",
-     "video_id": "Loy3SC79PkE",
-     "titolo_yt": "👻 L'ultimo nascondino di Teo (Parte 3) #shorts",
-     "riassunto": "Giulia sta svanendo; trova il nascondiglio di Teo dietro la lavagna e grida 'Ti ho trovato!'; Teo svanisce sorridendo e lei torna nella foto; il giorno dopo la prof chiama 'Teo' e la sedia accanto scricchiola.",
-     "caricamento": "Windsor upload_video il 25/12 (browser bloccato da 'Verifica la tua identità')"
-    }
-   ],
-   "stato": "conclusa"
-  },
-  {
-   "id": "B",
-   "titolo": "I biglietti segreti",
-   "slug": "biglietti_segreti",
-   "genere": "amore",
-   "personaggi": {
-    "marco": {
-     "maglia": "#e67e22",
-     "pantaloni": "#34495e",
-     "capelli": "#5a3a1a"
-    },
-    "sara": {
-     "maglia": "#f06292",
-     "pantaloni": "#6d4c41",
-     "capelli": "#111111"
-    },
-    "elisa": {
-     "maglia": "#4db6ac",
-     "pantaloni": "#37474f",
-     "capelli": "#d4a017"
-    },
-    "leo": {
-     "maglia": "#7e57c2",
-     "pantaloni": "#212121",
-     "capelli": "#3e2723",
-     "nota": "entra in p2"
-    }
-   },
-   "ambientazione": "parco_giorno e tramonto",
-   "scaletta": {
-    "p1": "Marco trova biglietti anonimi con un cuoricino rosa nella bici; sospetta Sara ed Elisa (entrambe hanno penne rosa); all'appuntamento al tramonto ci sono tutte e due.",
-    "p2": "Sara ed Elisa giurano di non averli scritti: anche loro hanno ricevuto biglietti firmati 'Marco'. Indagano insieme. Colpo: la calligrafia corrisponde a quella del quaderno di qualcuno della classe… il timido Leo.",
-    "p3": "Leo confessa: voleva solo far diventare amici tutti e quattro. Ma Marco capisce che il suo cuore batte per Elisa e glielo dice al tramonto alla panchina; cuori. Colpo finale: Elisa tira fuori un biglietto rosa: 'Lo sapevo già'."
-   },
-   "parti": [
-    {
-     "n": 1,
-     "data": "2026-12-16",
-     "ora": "18:00",
-     "file": "2026-12-16_2_biglietti_segreti_p1",
-     "video_id": "45xFclx-r2s",
-     "riassunto": "Marco riceve biglietti anonimi con un cuoricino rosa; sospetta Sara e la migliore amica Elisa; all'appuntamento al tramonto alla panchina ci sono entrambe.",
-     "caricamento": "Caricato il 16/12 da YouTube Studio (limite Windsor), programmato alle 18:00"
-    },
-    {
-     "n": 2,
-     "data": "2026-12-22",
-     "ora": "18:00",
-     "file": "2026-12-22_2_biglietti_segreti_p2",
-     "video_id": "mdtoyJPMXaw",
-     "riassunto": "Sara ed Elisa non hanno scritto i biglietti e anzi ne ricevevano di firmati 'Marco'; indagando insieme scoprono che la calligrafia è quella del timido Leo.",
-     "titolo_yt": "💌 Chi scrive i biglietti segreti? (Parte 2) #shorts",
-     "caricamento": "Caricato il 22/12 da YouTube Studio, programmato con Windsor"
-    },
-    {
-     "n": 3,
-     "data": "2026-12-25",
-     "ora": null,
-     "file": "2026-12-25_2_biglietti_segreti_p3",
-     "video_id": "AvoSR5Vco2I",
-     "titolo_yt": "💌 Il biglietto che non era di Leo (Parte 3) #shorts",
-     "riassunto": "Leo confessa che voleva far diventare amici tutti e quattro; Marco si dichiara a Elisa al tramonto; lei tira fuori un biglietto rosa scritto da lei: 'Lo sapevo già'.",
-     "caricamento": "Caricato e pubblicato il 25/12 alle 22:45 (recupero manuale)"
-    }
-   ],
-   "stato": "conclusa",
-   "uscite_previste": {
-    "p3": "da recuperare (primo slot libero)"
-   }
-  },
-  {
-   "id": "C",
-   "titolo": "L'isola del tramonto",
-   "slug": "isola_del_tramonto",
-   "genere": "avventura",
-   "personaggi": {
-    "nico": {
-     "maglia": "#43a047",
-     "pantaloni": "#1b2a49",
-     "capelli": "#222222"
-    },
-    "bea": {
-     "maglia": "#fdd835",
-     "pantaloni": "#c62828",
-     "capelli": "#8d4b2a"
-    }
-   },
-   "ambientazione": "soffitta (interno_buio) e spiaggia (sfondo aggiunto il 16/12)",
-   "scaletta": {
-    "p1": "Nico e Bea trovano nella soffitta del nonno la mappa di un'isola inesistente; al tramonto l'isola appare, una luce fa segnali, impronte quadrate vanno nel mare; una bottiglia porta un biglietto con la calligrafia di Nico datato domani.",
-    "p2": "Il biglietto dice 'Non prendete la barca blu'. Costruiscono una zattera a blocchi e raggiungono l'isola. Colpo: trovano una vecchia tenda e lo zaino del nonno di 50 anni fa, con la stessa mappa.",
-    "p3": "La luce è un vecchio faro a blocchi che si accende al tramonto. Nel diario del nonno c'è scritto che anche lui ricevette un biglietto dal futuro: Nico capisce che deve scriverlo lui, lo mette nella bottiglia e lo lancia. Tornati, il nonno sorride: 'Allora l'avete trovata anche voi.'"
-   },
-   "parti": [
-    {
-     "n": 1,
-     "data": "2026-12-16",
-     "ora": "21:00",
-     "file": "2026-12-16_3_isola_del_tramonto_p1",
-     "video_id": "iUxPxJnyt7Y",
-     "riassunto": "Nico e Bea trovano la mappa di un'isola che appare solo al tramonto; vedono segnali di luce e impronte quadrate; una bottiglia porta un biglietto scritto con la calligrafia di Nico e datato domani.",
-     "caricamento": "Caricato il 16/12 da YouTube Studio (limite Windsor), programmato alle 21:00"
-    },
-    {
-     "n": 2,
-     "data": "2026-12-22",
-     "ora": "21:00",
-     "file": "2026-12-22_3_isola_del_tramonto_p2",
-     "video_id": "qqhUFFvaQt4",
-     "riassunto": "Il biglietto dice 'Non prendete la barca blu'; Nico e Bea raggiungono l'isola su una zattera a blocchi e trovano una vecchia tenda e lo zaino del nonno (estate 1976) con la stessa mappa.",
-     "titolo_yt": "🏝️ Siamo sbarcati sull'isola misteriosa (Parte 2) #shorts",
-     "caricamento": "Caricato il 22/12 da YouTube Studio, programmato con Windsor"
-    },
-    {
-     "n": 3,
-     "data": "2026-12-25",
-     "ora": null,
-     "file": "2026-12-25_3_isola_del_tramonto_p3",
-     "video_id": "2dof4B017NI",
-     "titolo_yt": "🏝️ Il faro dell'isola del tramonto (Parte 3) #shorts",
-     "riassunto": "La luce è un vecchio faro; nel diario del nonno c'è scritto che anche lui ricevette un biglietto dal futuro; Nico capisce che deve scriverlo lui e lo lancia in mare; a casa il nonno sorride: 'Allora l'avete trovata anche voi'.",
-     "caricamento": "Caricato e pubblicato il 25/12 alle 22:45 (recupero manuale)"
-    }
-   ],
-   "stato": "conclusa",
-   "uscite_previste": {
-    "p3": "da recuperare (primo slot libero)"
-   }
-  },
-  {
-   "id": "D",
-   "titolo": "Il tasto 13",
-   "slug": "tasto_13",
-   "genere": "mistero",
-   "personaggi": {
-    "luca": {
-     "maglia": "#3949ab",
-     "pantaloni": "#9e9e9e",
-     "capelli": "#6d3b1f"
-    },
-    "irene": {
-     "maglia": "#c0392b",
-     "pantaloni": "#1a237e",
-     "capelli": "#e0a96d"
-    },
-    "ugo": {
-     "maglia": "#795548",
-     "pantaloni": "#3e2723",
-     "capelli": "#eeeeee",
-     "nota": "custode, entra in p2/p3"
-    }
-   },
-   "ambientazione": "ascensore (sfondo aggiunto il 17/12, hud 'Palazzo 7') e corridoio (interno_buio)",
-   "scaletta": {
-    "p1": "Luca si trasferisce nel Palazzo 7 (12 piani) ma l'ascensore ha il tasto 13; Irene gli dice di non premerlo mai; a mezzanotte l'ascensore lo porta da solo al 13: sulla porta c'è una targhetta col suo nome.",
-    "p2": "Dietro la porta c'è una stanza piena di oggetti persi dagli abitanti del palazzo (chiavi, sciarpe, l'orsetto di Irene) e un biglietto: 'Riporta tutto entro l'alba'. Colpo: dall'ombra esce Irene: 'Ci vengo da tre anni. Prima la targhetta aveva il MIO nome.'",
-    "p3": "Luca e Irene riconsegnano gli oggetti porta per porta prima dell'alba; incontrano Ugo, il vecchio custode sparito anni fa, che custodisce il 'piano delle cose perse'. Ugo dà a Luca la chiave: 'Ora tocca a voi'. Colpo finale: il tasto 13 sparisce dalla pulsantiera... e compare un tasto 14 (gancio facoltativo stagione 2)."
-   },
-   "parti": [
-    {
-     "n": 1,
-     "data": "2026-12-17",
-     "ora": "13:00",
-     "file": "2026-12-17_1_tasto_13_p1",
-     "video_id": "FPkntKX8jhg",
-     "riassunto": "Luca scopre che l'ascensore del suo palazzo di 12 piani ha il tasto 13; Irene gli dice di non premerlo; a mezzanotte l'ascensore lo porta da solo al 13° piano, dove una porta ha una targhetta col suo nome.",
-     "caricamento": "Caricato il 17/12 da YouTube Studio, programmato alle 13:00",
-     "titolo_yt": "🔍 L'ascensore ha il tasto 13… (Parte 1) #shorts",
-     "nota_descrizione": "23/12: descrizione della p1 riscritta (aggiunto link parte successiva; testo ricostruito)"
-    },
-    {
-     "n": 2,
-     "data": "2026-12-23",
-     "ora": "18:00",
-     "file": "2026-12-23_2_tasto_13_p2",
-     "video_id": "tsjlvgYsW6A",
-     "riassunto": "Al piano 13 Luca trova una stanza piena di oggetti persi dagli inquilini (anche l'orsetto di Irene) e un biglietto: 'Riporta tutto entro l'alba'; dall'ombra esce Irene: ci va da tre anni e prima la targhetta aveva il suo nome.",
-     "titolo_yt": "🔍 Cosa c'è al piano 13? (Parte 2) #shorts",
-     "caricamento": "Caricato il 23/12 da YouTube Studio, programmato con Windsor"
-    },
-    {
-     "n": 3,
-     "data": "2026-12-27",
-     "ora": "21:00",
-     "file": "2026-12-27_4_tasto_13_p3",
-     "video_id": "3fAAFNyRxos",
-     "riassunto": "Luca e Irene riportano ogni oggetto prima dell'alba; all'ultima porta c'è Ugo, il custode sparito vent'anni fa, che dà a Luca una chiave dorata: 'ora tocca a voi'; all'alba il tasto 13 sparisce e compare un tasto 14.",
-     "titolo_yt": "🔍 Il segreto del piano 13 (Parte 3) #shorts",
-     "caricamento": "Caricato il 27/12 a mano dalla chat (YouTube Studio), programmato con Windsor"
-    }
-   ],
-   "uscite_previste": {
-    "p3": "2026-12-27 21:00 (recupero: il giro del 26/12 non è partito)"
-   },
-   "stato": "conclusa",
-   "nota_ritardo": "p2 prevista il 20/12 non prodotta (nessun giro 18-21/12): spostata al 23/12 18:00, p3 al 26/12 21:00"
-  },
-  {
-   "id": "E",
-   "titolo": "La recita di Natale",
-   "slug": "recita_di_natale",
-   "genere": "scuola",
-   "personaggi": {
-    "nina": {
-     "maglia": "#26c6da",
-     "pantaloni": "#4a148c",
-     "capelli": "#c62828"
-    },
-    "alice": {
-     "maglia": "#aed581",
-     "pantaloni": "#5d4037",
-     "capelli": "#3e2723",
-     "nota": "migliore amica"
-    },
-    "maestra": {
-     "maglia": "#8d6e63",
-     "pantaloni": "#263238",
-     "capelli": "#bdbdbd"
-    },
-    "tommi": {
-     "maglia": "#ffca28",
-     "pantaloni": "#1565c0",
-     "capelli": "#c62828",
-     "nota": "fratellino di Nina, sempre scala 0.75"
-    }
-   },
-   "ambientazione": "scuola (hud 'Classe 2C'), cucina di casa (sfondo 'cucina' aggiunto il 23/12), spogliatoio (interno_buio)",
-   "scaletta": {
-    "p1": "Nina, la più timida, viene scelta come stella della recita di Natale; lo dice al fratellino Tommi che non sorride; spariscono copione e costume; biglietto 'Lascia la parte o dirò il tuo segreto'; il segreto lo sa solo la famiglia.",
-    "p2": "Nina confida ad Alice il segreto: due anni fa, a un'altra recita, si bloccò sul palco e scoppiò a piangere. Preparano una trappola: costume nuovo e brillantini sulla maniglia dell'armadietto. Colpo: la mano piena di brillantini è quella di Tommi.",
-    "p3": "Tommi confessa: voleva proteggerla, aveva paura che piangesse di nuovo e ridessero di lei. Nina lo abbraccia: 'Stavolta ci provo'. Alla recita salta la luce; Nina canta al buio con una torcia e tutti la seguono. Colpo finale: applausi, e in prima fila Tommi alza un cartello 'È MIA SORELLA'."
-   },
-   "parti": [
-    {
-     "n": 1,
-     "data": "2026-12-23",
-     "ora": "13:00",
-     "file": "2026-12-23_1_recita_di_natale_p1",
-     "video_id": "AUFdamr7l_c",
-     "riassunto": "Nina, la più timida della 2C, diventa la stella della recita di Natale; il fratellino Tommi non sorride; spariscono copione e costume; un biglietto minaccia di svelare il suo segreto, che conosce solo la famiglia.",
-     "titolo_yt": "🎭 Qualcuno vuole rovinare la mia recita (Parte 1) #shorts",
-     "caricamento": "Caricato il 23/12 da YouTube Studio, programmato con Windsor"
-    },
-    {
-     "n": 2,
-     "data": "2026-12-27",
-     "ora": "15:00",
-     "file": "2026-12-27_2_recita_di_natale_p2",
-     "video_id": "z3ququODLs8",
-     "riassunto": "Nina confida ad Alice di essersi bloccata e aver pianto a una recita di due anni fa; con una trappola di brillantini scoprono che a far sparire il costume è stato il fratellino Tommi.",
-     "titolo_yt": "🎭 Chi vuole rovinare la mia recita? (Parte 2) #shorts",
-     "caricamento": "Caricato il 27/12 a mano dalla chat (YouTube Studio), programmato con Windsor"
-    },
-    {
-     "n": 3,
-     "data": "2026-12-29",
-     "ora": "21:00",
-     "file": "2026-12-29_3_recita_di_natale_p3",
-     "video_id": "f3cs37Dq6Kk",
-     "riassunto": "Tommi voleva solo proteggere Nina; lei lo abbraccia e ci riprova. Alla recita salta la luce, Nina canta al buio, applausi, e Tommi alza il cartello 'È MIA SORELLA!'.",
-     "titolo_yt": "🎭 Al buio ho trovato il coraggio (Parte 3) #shorts",
-     "caricamento": "Caricato il 29/12 da YouTube Studio, programmato con Windsor"
-    }
-   ],
-   "stato": "conclusa",
-   "uscite_previste": {}
-  },
-  {
-   "id": "F",
-   "titolo": "Il pupazzo di neve",
-   "slug": "pupazzo_di_neve",
-   "genere": "horror",
-   "personaggi": {
-    "pietro": {
-     "maglia": "#d84315",
-     "pantaloni": "#263238",
-     "capelli": "#4e342e"
-    },
-    "lia": {
-     "maglia": "#ff8a65",
-     "pantaloni": "#6a1b9a",
-     "capelli": "#ffb300"
-    },
-    "pupazzo": {
-     "maglia": "#fafafa",
-     "pantaloni": "#eeeeee",
-     "pelle": "#ffffff",
-     "capelli": "#212121"
-    },
-    "papa": {
-     "maglia": "#546e7a",
-     "pantaloni": "#3e2723",
-     "capelli": "#5d4037"
-    }
-   },
-   "ambientazione": "giardino innevato (sfondo 'neve_notte' aggiunto il 24/12), cameretta (interno_buio), cucina",
-   "scaletta": {
-    "p1": "Pietro e la sorellina Lia fanno un pupazzo di neve; ogni mattina è più vicino alla casa; papà dice che è uno scherzo; di notte il pupazzo è sotto la finestra, gli occhi si accendono rossi e sul vetro appannato compare 'FAMMI ENTRARE'.",
-    "p2": "Lia confessa di averlo sentito sussurrare 'ho freddo'. Pietro non apre, ma al mattino il pupazzo è sparito e una scia d'acqua attraversa la casa fino alla camera di Lia. Colpo: Lia è seduta sul letto, sorride e i suoi occhi si accendono rossi: 'Ora ho caldo'.",
-    "p3": "Pietro capisce che lo spirito dell'inverno voleva solo vedere un Natale dentro una casa; deve riportarlo nella neve prima di mezzanotte. Costruisce con Lia un nuovo pupazzo, lei lo abbraccia e la luce rossa torna nella neve; il pupazzo sorride e si scioglie in fiocchi. Colpo finale: al mattino in giardino ci sono DUE pupazzi (gancio facoltativo stagione 2)."
-   },
-   "parti": [
-    {
-     "n": 1,
-     "data": "2026-12-24",
-     "ora": "20:30",
-     "file": "2026-12-24_1_pupazzo_di_neve_p1",
-     "video_id": "wgDkr-vRT0k",
-     "riassunto": "Il pupazzo di neve di Pietro e Lia si avvicina ogni notte alla casa; stanotte è sotto la finestra di Pietro, gli occhi si accendono rossi e sul vetro appannato compare la scritta 'FAMMI ENTRARE'.",
-     "titolo_yt": "☃️ Il pupazzo di neve si avvicina (Parte 1) #shorts",
-     "caricamento": "Caricato il 24/12 con Windsor upload_video (computer di Andrea non collegato), programmato alle 20:30"
-    },
-    {
-     "n": 2,
-     "data": "2026-12-27",
-     "ora": "18:00",
-     "file": "2026-12-27_3_pupazzo_di_neve_p2",
-     "video_id": "1xrxY7c2tdM",
-     "riassunto": "Lia ha sentito il pupazzo sussurrare 'ho freddo'; al mattino è sparito e una scia d'acqua porta alla camera di Lia, che sorride con gli occhi rossi: 'ora ho caldo'.",
-     "titolo_yt": "☃️ Il pupazzo di neve è entrato in casa (Parte 2) #shorts",
-     "caricamento": "Caricato il 27/12 a mano dalla chat (YouTube Studio), programmato con Windsor"
-    },
-    {
-     "n": 3,
-     "data": "2026-12-30",
-     "ora": "21:00",
-     "file": "2026-12-30_3_pupazzo_di_neve_p3",
-     "video_id": "UolYA5lTyOM",
-     "riassunto": "Lo spirito del pupazzo è dentro Lia perché voleva vedere il Natale da dentro; lei diventa di ghiaccio. Pietro costruisce un pupazzo nuovo, Lia lo abbraccia e lo spirito torna nella neve; il giorno dopo in giardino ci sono DUE pupazzi.",
-     "titolo_yt": "☃️ Dovevo salvare mia sorella dal gelo (Parte 3) #shorts",
-     "caricamento": "Caricato il 30/12 da YouTube Studio, programmato con Windsor"
-    }
-   ],
-   "stato": "conclusa",
-   "uscite_previste": {}
-  },
-  {
-   "id": "G",
-   "titolo": "L'amico di penna",
-   "slug": "amico_di_penna",
-   "genere": "amicizia",
-   "personaggi": {
-    "matteo": {
-     "maglia": "#00897b",
-     "pantaloni": "#424242",
-     "capelli": "#212121",
-     "nota": "maglia verde (citata nella storia)"
-    },
-    "kai": {
-     "maglia": "#b0bec5",
-     "pantaloni": "#1b5e20",
-     "capelli": "#fff176"
-    },
-    "mamma": {
-     "maglia": "#7986cb",
-     "pantaloni": "#4e342e",
-     "capelli": "#fdd835",
-     "nota": "mamma di Kai, scala 1.1, entra in p2"
-    }
-   },
-   "ambientazione": "scuola, parco_giorno, casa di fronte (casa_notte), cameretta (interno_buio)",
-   "scaletta": {
-    "p1": "Matteo scrive a un amico di penna sconosciuto, Kai, che dice di vivere lontanissimo; le lettere arrivano senza francobollo e Kai sa che oggi ha la maglia verde; nella casa di fronte, vuota da anni, si muove una tenda; ultima lettera 'domani mi vedrai'; dalla finestra di fronte qualcuno lo saluta.",
-    "p2": "Matteo bussa alla casa di fronte: Kai è un ragazzo appena trasferito con la mamma per sistemare la casa della nonna; è timidissimo e non va ancora a scuola, scriveva per farsi un amico senza dover parlare. Diventano amici. Colpo: sul cancello compare il cartello VENDESI: Kai ripartirà tra una settimana.",
-    "p3": "Matteo coinvolge tutta la classe: ognuno scrive una lettera a Kai e la imbuca nella sua cassetta; il giorno della partenza la classe è davanti a casa sua. La mamma di Kai vede il figlio felice e toglie il cartello: restano. Colpo finale: nella cassetta di Matteo arriva una nuova lettera senza francobollo, firmata da qualcuno che non conosce (gancio facoltativo stagione 2)."
-   },
-   "parti": [
-    {
-     "n": 1,
-     "data": "2026-12-27",
-     "ora": "13:00",
-     "file": "2026-12-27_1_amico_di_penna_p1",
-     "video_id": "o4SvdNcrfTI",
-     "riassunto": "Matteo ha un amico di penna, Kai, che dice di vivere lontano ma manda lettere senza francobollo e sa che maglia indossa; dalla casa di fronte, vuota da anni, qualcuno lo saluta.",
-     "titolo_yt": "✉️ Il mio amico di penna sa troppo (Parte 1) #shorts",
-     "caricamento": "Caricato il 27/12 a mano dalla chat (YouTube Studio), programmato con Windsor"
-    },
-    {
-     "n": 2,
-     "data": "2026-12-30",
-     "ora": "18:00",
-     "file": "2026-12-30_2_amico_di_penna_p2",
-     "video_id": "VkxhrVALtAI",
-     "riassunto": "Matteo bussa alla casa di fronte: Kai è un ragazzo timidissimo appena arrivato con la mamma nella casa della nonna; diventano inseparabili, ma compare il cartello VENDESI: Kai partirà tra 7 giorni.",
-     "titolo_yt": "✉️ Ho bussato alla casa vuota (Parte 2) #shorts",
-     "caricamento": "Caricato il 30/12 da YouTube Studio, programmato con Windsor"
-    }
-   ],
-   "stato": "in corso",
-   "uscite_previste": {
-    "p3": "2027-01-02 21:00"
-   }
-  },
-  {
-   "id": "H",
-   "titolo": "Lo zaino scambiato",
-   "slug": "zaino_scambiato",
-   "genere": "amore",
-   "personaggi": {
-    "sofia": {
-     "maglia": "#ec407a",
-     "pantaloni": "#37474f",
-     "capelli": "#4e342e"
-    },
-    "leo": {
-     "maglia": "#42a5f5",
-     "pantaloni": "#5d4037",
-     "capelli": "#212121"
-    }
-   },
-   "ambientazione": "scuola (hud 'Classe 3A'), parco_giorno, cameretta (interno_buio), tramonto",
-   "scaletta": {
-    "p1": "Sofia e Leo hanno lo stesso zaino blu; Sofia prende per sbaglio quello di Leo e dentro trova un quaderno pieno di disegni di lei con scritto 'domani glielo dico'; Leo le scrive in chat 'NON aprirlo!!'.",
-    "p2": "Sofia fa finta di non aver visto niente e riconsegna lo zaino; Leo è rosso come un pomodoro. Per capire se lei sa, Leo organizza un 'compito di gruppo' con tutta la classe. Colpo: nel quaderno di Sofia, che Leo prende per sbaglio, c'è un disegno di LUI.",
-    "p3": "Entrambi sanno, nessuno parla; la classe se ne accorge e organizza un piano: scambiano di nuovo gli zaini con dentro un biglietto 'al tramonto, alla panchina'. Al tramonto si incontrano e si dichiarano. Colpo finale: i due zaini identici ora hanno un portachiavi a metà cuore ciascuno."
-   },
-   "parti": [
-    {
-     "n": 1,
-     "data": "2026-12-27",
-     "ora": "16:30",
-     "file": "2026-12-27_5_zaino_scambiato_p1",
-     "video_id": "UapSPubRrNU",
-     "riassunto": "Sofia prende per sbaglio lo zaino identico di Leo e dentro trova un quaderno pieno di disegni di lei con scritto 'domani glielo dico'; Leo le scrive 'NON aprirlo!!'.",
-     "titolo_yt": "🎒 Ho preso lo zaino sbagliato… (Parte 1) #shorts",
-     "caricamento": "Caricato il 27/12 a mano dalla chat (YouTube Studio), programmato con Windsor"
-    },
-    {
-     "n": 2,
-     "data": "2026-12-29",
-     "ora": "18:00",
-     "file": "2026-12-29_2_zaino_scambiato_p2",
-     "video_id": "XKIaXlZC7RY",
-     "riassunto": "Sofia ridà lo zaino facendo finta di niente; Leo, rosso, propone i compiti insieme; nella fretta si scambiano i quaderni e Leo trova in quello di Sofia tanti disegni di lui.",
-     "titolo_yt": "🎒 Lui non sa che ho visto tutto (Parte 2) #shorts",
-     "caricamento": "Caricato il 29/12 da YouTube Studio, programmato con Windsor"
-    }
-   ],
-   "stato": "in corso",
-   "uscite_previste": {
-    "p3": "2027-01-01 21:00"
-   },
-   "nota": "serie che sarebbe partita il 26/12 (giro non partito), recuperata il 27/12 alle 16:30"
-  },
-  {
-   "id": "I",
-   "titolo": "La radio del nonno",
-   "slug": "radio_del_nonno",
-   "genere": "mistero",
-   "personaggi": {
-    "greta": {
-     "maglia": "#f06292",
-     "pantaloni": "#283593",
-     "capelli": "#8d6e63"
-    },
-    "davide": {
-     "maglia": "#ffa726",
-     "pantaloni": "#37474f",
-     "capelli": "#212121"
-    }
-   },
-   "ambientazione": "soffitta (interno_buio), parco_giorno",
-   "scaletta": {
-    "p1": "Greta trova in soffitta la radio del nonno che a mezzanotte annuncia cosa succederà il giorno dopo (pioggia alle 15:03, Davide che cade dalla bici: lei lo salva); poi la radio dice 'Greta, domani NON salire in soffitta' e accanto c'è un biglietto con la sua calligrafia.",
-    "p2": "Greta ascolta la radio insieme a Davide: la voce è quella di Greta da grande, che manda messaggi per evitarle un errore di cui si pente ancora. Colpo: la radio annuncia 'il 31 dicembre Davide partirà per sempre' e Davide confessa che la sua famiglia si trasferisce.",
-    "p3": "Greta smette di aver paura del futuro: organizza con la classe una festa d'addio, lei e Davide si promettono di scriversi e si danno un abbraccio alla stazione. Colpo finale: la radio trasmette un ultimo messaggio con DUE voci adulte, Greta e Davide insieme: 'grazie. ora siamo felici'; poi si spegne per sempre."
-   },
-   "parti": [
-    {
-     "n": 1,
-     "data": "2026-12-28",
-     "ora": "13:00",
-     "file": "2026-12-28_1_radio_del_nonno_p1",
-     "video_id": "--Jjf5l9ZnU",
-     "riassunto": "Greta trova la radio del nonno che predice il giorno dopo; salva Davide da una caduta; la radio le dice di non salire in soffitta e accanto c'è un biglietto con la sua calligrafia.",
-     "titolo_yt": "📻 La radio del nonno predice il futuro (Parte 1) #shorts",
-     "caricamento": "Caricato il 28/12 da YouTube Studio (recupero dalla chat), programmato con Windsor"
-    }
-   ],
-   "stato": "in corso",
-   "uscite_previste": {
-    "p2": "2026-12-31 18:00",
-    "p3": "2027-01-03 21:00"
-   }
-  },
-  {
-   "id": "J",
-   "titolo": "L'uovo sotto la scuola",
-   "slug": "uovo_sotto_la_scuola",
-   "genere": "avventura",
-   "personaggi": {
-    "zeno": {
-     "maglia": "#7cb342",
-     "pantaloni": "#4e342e",
-     "capelli": "#e65100"
-    },
-    "ambra": {
-     "maglia": "#ab47bc",
-     "pantaloni": "#263238",
-     "capelli": "#1b1b1b"
-    },
-    "brace": {
-     "maglia": "#43a047",
-     "pantaloni": "#2e7d32",
-     "pelle": "#66bb6a",
-     "capelli": "#ff7043"
-    }
-   },
-   "ambientazione": "scuola (hud 'Classe 1B'), grotta sotto la scuola (sfondo 'grotta' aggiunto il 29/12; _grotta(c, uovo=False) disegna il nido vuoto)",
-   "scaletta": {
-    "p1": "La scuola di Zeno non ha termosifoni ma è sempre calda; tre colpi da sotto il pavimento; con Ambra trova una botola, una grotta e un uovo gigante; nasce un cucciolo di drago che li chiama 'mamma?'.",
-    "p2": "Zeno e Ambra chiamano il cucciolo Brace e lo nascondono in palestra; mangia tutte le merende e cresce ogni giorno (scala da 0.75 a 1.3). Colpo: la scuola diventa gelida e da sotto bussano di nuovo: la mamma drago, che scaldava la scuola, lo sta cercando.",
-    "p3": "Riportano Brace dalla mamma prima che la prof scopra la botola; la mamma drago è enorme ma piange di gioia. Brace deve scegliere e resta con lei. Colpo finale: la mattina dopo la scuola è di nuovo calda e sotto il banco di Zeno si sentono tre colpi: è Brace che saluta."
-   },
-   "parti": [
-    {
-     "n": 1,
-     "data": "2026-12-29",
-     "ora": "13:00",
-     "file": "2026-12-29_1_uovo_sotto_la_scuola_p1",
-     "video_id": "XdWvy1y0wbs",
-     "riassunto": "Zeno e Ambra seguono tre colpi sotto il pavimento della scuola sempre calda e trovano una grotta con un uovo gigante: nasce un cucciolo di drago che li chiama 'mamma?'.",
-     "titolo_yt": "🐉 C'è un uovo sotto la mia scuola (Parte 1) #shorts",
-     "caricamento": "Caricato il 29/12 da YouTube Studio, programmato con Windsor"
-    }
-   ],
-   "stato": "in corso",
-   "uscite_previste": {
-    "p2": "2027-01-01 18:00",
-    "p3": "2027-01-04 21:00"
-   }
-  },
-  {
-   "id": "K",
-   "titolo": "Il robot a scuola",
-   "slug": "robot_a_scuola",
-   "genere": "commedia",
-   "personaggi": {
-    "tobia": {
-     "maglia": "#ff7043",
-     "pantaloni": "#1e88e5",
-     "capelli": "#3e2723"
-    },
-    "robot": {
-     "maglia": "#ff7043",
-     "pantaloni": "#1e88e5",
-     "capelli": "#3e2723",
-     "pelle": "#b0bec5"
-    },
-    "mamma": {
-     "maglia": "#ba68c8",
-     "pantaloni": "#455a64",
-     "capelli": "#6d3b1f"
-    },
-    "prof": {
-     "maglia": "#00838f",
-     "pantaloni": "#212121",
-     "capelli": "#9e9e9e"
-    },
-    "dora": {
-     "maglia": "#c0ca33",
-     "pantaloni": "#4a148c",
-     "capelli": "#111111"
-    }
-   },
-   "ambientazione": "cameretta (sfondo aggiunto il 30/12), scuola, parco_giorno, cucina, casa_notte",
-   "scaletta": {
-    "p1": "Tobia manda a scuola un robot identico a lui (ma con la pelle di metallo e nessuno lo nota); il robot prende 10, è simpatico, lava i piatti; quando Tobia vuole tornare, il robot risponde 'Tobia ora sono io' e lo chiude fuori in pigiama.",
-    "p2": "Tobia deve dimostrare di essere quello vero, ma a tutti piace di più il robot. Costruisce un secondo robot per cacciare il primo. Colpo: i due robot diventano migliori amici e adesso i Tobia sono tre.",
-    "p3": "Tobia scopre che il robot è stanco morto: fare tutto alla perfezione è faticoso. Fanno un patto: Tobia fa i suoi compiti, i robot giocano. Prende 6, il suo primo 6 vero, e mamma piange di gioia. Colpo finale: al prof si stacca un braccio di metallo: anche lui aveva mandato un robot al posto suo."
-   },
-   "parti": [
-    {
-     "n": 1,
-     "data": "2026-12-30",
-     "ora": "13:00",
-     "file": "2026-12-30_1_robot_a_scuola_p1",
-     "video_id": "DZseFY0ZBzI",
-     "riassunto": "Il robot identico a Tobia va a scuola al posto suo, piace a tutti, si rifiuta di smettere e chiude Tobia fuori casa in pigiama.",
-     "titolo_yt": "🤖 Ho mandato un robot a scuola (Parte 1) #shorts",
-     "caricamento": "Caricato il 30/12 da YouTube Studio, programmato con Windsor"
-    }
-   ],
-   "stato": "in corso",
-   "uscite_previste": {
-    "p2": "2027-01-02 18:00",
-    "p3": "2027-01-05 21:00"
-   }
-  }
- ],
- "palinsesto_avvio": {
-  "2026-12-19": [
-   "A p2 13:00",
-   "B p2 18:00",
-   "C p2 21:00"
   ],
-  "2026-12-22": [
-   "A p2 16:00 (slot 13:00 già passato)",
-   "B p2 18:00",
-   "C p2 21:00"
+  "palinsesto_avvio": {
+    "2026-12-19": [
+      "A p2 13:00",
+      "B p2 18:00",
+      "C p2 21:00"
+    ],
+    "2026-12-22": [
+      "A p2 16:00 (slot 13:00 già passato)",
+      "B p2 18:00",
+      "C p2 21:00"
+    ],
+    "2026-12-25": [
+      "A p3 13:00",
+      "B p3 18:00",
+      "C p3 21:00"
+    ]
+  },
+  "autoconclusive": [
+    {
+      "data": "2026-12-17",
+      "ora": "18:00",
+      "file": "2026-12-17_2_nonna_velocissima",
+      "titolo": "Ho sfidato mia nonna",
+      "genere": "commedia",
+      "video_id": "RXxxvM7j2j8",
+      "trama": "Dario sfida la nonna di 74 anni a una gara di corsa; lei vince e mostra la medaglia d'oro da campionessa regionale 1975; Dario lava i piatti per un mese.",
+      "personaggi": [
+        "dario",
+        "nonna"
+      ]
+    },
+    {
+      "data": "2026-12-17",
+      "ora": "21:00",
+      "file": "2026-12-17_3_festa_vuota",
+      "titolo": "Nessuno alla mia festa",
+      "genere": "amicizia",
+      "video_id": "l8hz8DAinIw",
+      "trama": "Alla festa dei 13 anni di Camilla non arriva nessuno; Omar scopre di non aver consegnato gli inviti, bussa a tutte le porte e arriva tutta la classe.",
+      "personaggi": [
+        "camilla",
+        "omar",
+        "pia",
+        "samu"
+      ]
+    },
+    {
+      "data": "2026-12-23",
+      "ora": "21:00",
+      "file": "2026-12-23_3_cenone_segreto",
+      "titolo": "Ho cucinato il cenone di Natale in segreto",
+      "genere": "commedia",
+      "video_id": "-JYl3JeyZg4",
+      "trama": "Gabri prepara di nascosto il cenone di Natale tra mille disastri; alle otto mamma, papà e nonno arrivano ognuno con il proprio cenone segreto: quattro cenoni, invitano tutto il palazzo.",
+      "personaggi": [
+        "gabri",
+        "mamma",
+        "papa",
+        "nonno"
+      ]
+    },
+    {
+      "data": "2026-12-24",
+      "ora": null,
+      "file": "2026-12-24_2_letterina_sbagliata",
+      "titolo": "La letterina sbagliata",
+      "genere": "amore",
+      "video_id": "g0qUxyv-5aI",
+      "trama": "Ale chiede a Babbo Natale il coraggio di dichiararsi a Vale; il cugino imbuca la letterina proprio nella cassetta di Vale, che il giorno dopo gli risponde: 'Anche tu piaci a me'.",
+      "personaggi": [
+        "ale",
+        "vale",
+        "dani"
+      ],
+      "caricamento": "Caricato e pubblicato il 25/12 alle 22:45 (recupero manuale)"
+    },
+    {
+      "data": "2026-12-24",
+      "ora": null,
+      "file": "2026-12-24_3_babbo_in_giardino",
+      "titolo": "Babbo Natale in giardino",
+      "genere": "avventura",
+      "video_id": "d2Jg2cTOSYE",
+      "trama": "La vigilia Rocco libera dalla neve un Babbo Natale incastrato: è papà travestito; ma sotto l'albero compare un pacco in più firmato 'B.N.' che nessuno ha messo.",
+      "personaggi": [
+        "rocco",
+        "babbo",
+        "mamma"
+      ],
+      "caricamento": "Caricato e pubblicato il 25/12 alle 22:45 (recupero manuale)"
+    },
+    {
+      "data": "2026-12-27",
+      "ora": "19:30",
+      "file": "2026-12-27_6_cane_compiti",
+      "titolo": "Il cane e i compiti",
+      "genere": "commedia",
+      "video_id": "j7s1DUpWR8w",
+      "trama": "Bruno giura che il cane ha mangiato i compiti; la prof gli chiede di portarlo in classe; Pippo mangia il registro: niente interrogazioni per una settimana.",
+      "personaggi": [
+        "bruno",
+        "prof"
+      ],
+      "caricamento": "Caricato il 27/12 a mano dalla chat, programmato alle 19:30"
+    },
+    {
+      "data": "2026-12-28",
+      "ora": "18:00",
+      "file": "2026-12-28_2_specchio_in_ritardo",
+      "titolo": "Lo specchio in ritardo",
+      "genere": "horror",
+      "video_id": "-GwW_rJUnAY",
+      "trama": "Il riflesso di Edo si muove un secondo dopo di lui, poi scrive 'girati' sul vetro; dietro non c'è nessuno e quando torna a guardare lo specchio è vuoto, per sempre.",
+      "personaggi": [
+        "edo"
+      ],
+      "titolo_yt": "🪞 Il mio riflesso è in ritardo #shorts",
+      "caricamento": "Caricato il 28/12 da YouTube Studio (recupero dalla chat), programmato con Windsor"
+    },
+    {
+      "data": "2026-12-28",
+      "ora": "21:00",
+      "file": "2026-12-28_3_sciarpa_troppo_lunga",
+      "titolo": "La sciarpa troppo lunga",
+      "genere": "amore",
+      "video_id": "POt7EYN8UPA",
+      "trama": "Bianca lavora a maglia una sciarpa per Enea ma viene lunga quattro metri; lui la srotola ridendo e la avvolge intorno a tutti e due: 'così ci stiamo in due'.",
+      "personaggi": [
+        "bianca",
+        "enea"
+      ],
+      "titolo_yt": "🧣 Gli ho regalato una sciarpa di 4 metri #shorts",
+      "caricamento": "Caricato il 28/12 da YouTube Studio (recupero dalla chat), programmato con Windsor"
+    },
+    {
+      "data": "2026-12-31",
+      "ora": "21:00",
+      "file": "2026-12-31_3_conto_alla_rovescia",
+      "video_id": null,
+      "titolo_yt": "⏰ Il conto alla rovescia è ricominciato da solo #shorts",
+      "caricamento": "Prodotto il 30/12, da caricare",
+      "titolo": "Il conto alla rovescia",
+      "genere": "horror",
+      "trama": "A Capodanno il conto alla rovescia ricomincia da dieci e solo Viola se ne accorge; a ogni giro un invitato sconosciuto è più vicino; per gli altri arriva l'anno nuovo, lei resta alle 23:59 con lui.",
+      "personaggi": [
+        "viola",
+        "zia",
+        "cugino",
+        "lui"
+      ]
+    }
   ],
-  "2026-12-25": [
-   "A p3 13:00",
-   "B p3 18:00",
-   "C p3 21:00"
-  ]
- },
- "autoconclusive": [
-  {
-   "data": "2026-12-17",
-   "ora": "18:00",
-   "file": "2026-12-17_2_nonna_velocissima",
-   "titolo": "Ho sfidato mia nonna",
-   "genere": "commedia",
-   "video_id": "RXxxvM7j2j8",
-   "trama": "Dario sfida la nonna di 74 anni a una gara di corsa; lei vince e mostra la medaglia d'oro da campionessa regionale 1975; Dario lava i piatti per un mese.",
-   "personaggi": [
-    "dario",
-    "nonna"
-   ]
+  "statistiche": {
+    "2026-12-17": "Views Studio alle 9:45: A p1 1.088, B p1 1.034, C p1 1.012",
+    "2026-12-22": "Views alle 14:30: A p1 1.171, B p1 1.223, C p1 1.085, D p1 966, nonna 1.212, festa 1.175",
+    "2026-12-23": "Views alle 9:45 (Windsor): A p1 1.171, B p1 1.223, C p1 1.085, D p1 967, nonna 1.213, festa 1.175, A p2 225, B p2 432, C p2 192",
+    "2026-12-25": "Views alle 9:40 (Windsor): A p1 1.173, B p1 1.224, C p1 1.086, D p1 970, nonna 1.214, festa 1.178, A p2 234, B p2 436, C p2 195, E p1 1.004, D p2 316, cenone 1.048, F p1 111",
+    "2026-12-29": "Windsor ore 9:50 (canale: 34 iscritti, 16.514 views): A 1.174/236/450, B 1.226/438/116, C 1.086/197/181, D 971/318/65, E 1.067/229, F 127/327, G p1 328, H p1 792, I p1 194; nonna 1.214, festa 1.180, cenone 1.147, letterina 689, babbo 1.129, cane 1.129, specchio 672, sciarpa 381",
+    "2026-12-30": "Windsor ore 9:50 (canale: 36 iscritti, 17.999 views): A 1.174/238/450, B 1.226/438/116, C 1.086/197/181, D 971/318/70, E 1.067/249/150, F 128/339, G p1 329, H 962/339, I p1 216, J p1 162; nonna 1.214, festa 1.181, cenone 1.147, letterina 689, babbo 1.129, cane 1.204, specchio 807, sciarpa 447"
   },
-  {
-   "data": "2026-12-17",
-   "ora": "21:00",
-   "file": "2026-12-17_3_festa_vuota",
-   "titolo": "Nessuno alla mia festa",
-   "genere": "amicizia",
-   "video_id": "l8hz8DAinIw",
-   "trama": "Alla festa dei 13 anni di Camilla non arriva nessuno; Omar scopre di non aver consegnato gli inviti, bussa a tutte le porte e arriva tutta la classe.",
-   "personaggi": [
-    "camilla",
-    "omar",
-    "pia",
-    "samu"
-   ]
+  "nota_22_12": "I giri del 18-21/12 non sono partiti: nessuna parte 2 era uscita. Il 22/12 escono quindi le PARTI 2 di A, B, C (invece delle parti 3) e le parti 3 slittano al 25/12. La serie del 18/12 e le autoconclusive del 18-21/12 non sono mai state prodotte.",
+  "sfondi_aggiunti": {
+    "2026-12-22": "isola",
+    "2026-12-23": "cucina",
+    "2026-12-24": "neve_notte",
+    "2026-12-27": "ascensore_14 (pulsantiera con tasto 14 al posto del 13)",
+    "2026-12-29": "grotta (con uovo gigante)",
+    "2026-12-30": "cameretta; grotta_vuota (nido senza uovo); stazione e stazione_treno (di notte, orologio alle 3:33)"
   },
-  {
-   "data": "2026-12-23",
-   "ora": "21:00",
-   "file": "2026-12-23_3_cenone_segreto",
-   "titolo": "Ho cucinato il cenone di Natale in segreto",
-   "genere": "commedia",
-   "video_id": "-JYl3JeyZg4",
-   "trama": "Gabri prepara di nascosto il cenone di Natale tra mille disastri; alle otto mamma, papà e nonno arrivano ognuno con il proprio cenone segreto: quattro cenoni, invitano tutto il palazzo.",
-   "personaggi": [
-    "gabri",
-    "mamma",
-    "papa",
-    "nonno"
-   ]
-  },
-  {
-   "data": "2026-12-24",
-   "ora": null,
-   "file": "2026-12-24_2_letterina_sbagliata",
-   "titolo": "La letterina sbagliata",
-   "genere": "amore",
-   "video_id": "g0qUxyv-5aI",
-   "trama": "Ale chiede a Babbo Natale il coraggio di dichiararsi a Vale; il cugino imbuca la letterina proprio nella cassetta di Vale, che il giorno dopo gli risponde: 'Anche tu piaci a me'.",
-   "personaggi": [
-    "ale",
-    "vale",
-    "dani"
-   ],
-   "caricamento": "Caricato e pubblicato il 25/12 alle 22:45 (recupero manuale)"
-  },
-  {
-   "data": "2026-12-24",
-   "ora": null,
-   "file": "2026-12-24_3_babbo_in_giardino",
-   "titolo": "Babbo Natale in giardino",
-   "genere": "avventura",
-   "video_id": "d2Jg2cTOSYE",
-   "trama": "La vigilia Rocco libera dalla neve un Babbo Natale incastrato: è papà travestito; ma sotto l'albero compare un pacco in più firmato 'B.N.' che nessuno ha messo.",
-   "personaggi": [
-    "rocco",
-    "babbo",
-    "mamma"
-   ],
-   "caricamento": "Caricato e pubblicato il 25/12 alle 22:45 (recupero manuale)"
-  },
-  {
-   "data": "2026-12-27",
-   "ora": "19:30",
-   "file": "2026-12-27_6_cane_compiti",
-   "titolo": "Il cane e i compiti",
-   "genere": "commedia",
-   "video_id": "j7s1DUpWR8w",
-   "trama": "Bruno giura che il cane ha mangiato i compiti; la prof gli chiede di portarlo in classe; Pippo mangia il registro: niente interrogazioni per una settimana.",
-   "personaggi": [
-    "bruno",
-    "prof"
-   ],
-   "caricamento": "Caricato il 27/12 a mano dalla chat, programmato alle 19:30"
-  },
-  {
-   "data": "2026-12-28",
-   "ora": "18:00",
-   "file": "2026-12-28_2_specchio_in_ritardo",
-   "titolo": "Lo specchio in ritardo",
-   "genere": "horror",
-   "video_id": "-GwW_rJUnAY",
-   "trama": "Il riflesso di Edo si muove un secondo dopo di lui, poi scrive 'girati' sul vetro; dietro non c'è nessuno e quando torna a guardare lo specchio è vuoto, per sempre.",
-   "personaggi": [
-    "edo"
-   ],
-   "titolo_yt": "🪞 Il mio riflesso è in ritardo #shorts",
-   "caricamento": "Caricato il 28/12 da YouTube Studio (recupero dalla chat), programmato con Windsor"
-  },
-  {
-   "data": "2026-12-28",
-   "ora": "21:00",
-   "file": "2026-12-28_3_sciarpa_troppo_lunga",
-   "titolo": "La sciarpa troppo lunga",
-   "genere": "amore",
-   "video_id": "POt7EYN8UPA",
-   "trama": "Bianca lavora a maglia una sciarpa per Enea ma viene lunga quattro metri; lui la srotola ridendo e la avvolge intorno a tutti e due: 'così ci stiamo in due'.",
-   "personaggi": [
-    "bianca",
-    "enea"
-   ],
-   "titolo_yt": "🧣 Gli ho regalato una sciarpa di 4 metri #shorts",
-   "caricamento": "Caricato il 28/12 da YouTube Studio (recupero dalla chat), programmato con Windsor"
-  }
- ],
- "statistiche": {
-  "2026-12-17": "Views Studio alle 9:45: A p1 1.088, B p1 1.034, C p1 1.012",
-  "2026-12-22": "Views alle 14:30: A p1 1.171, B p1 1.223, C p1 1.085, D p1 966, nonna 1.212, festa 1.175",
-  "2026-12-23": "Views alle 9:45 (Windsor): A p1 1.171, B p1 1.223, C p1 1.085, D p1 967, nonna 1.213, festa 1.175, A p2 225, B p2 432, C p2 192",
-  "2026-12-25": "Views alle 9:40 (Windsor): A p1 1.173, B p1 1.224, C p1 1.086, D p1 970, nonna 1.214, festa 1.178, A p2 234, B p2 436, C p2 195, E p1 1.004, D p2 316, cenone 1.048, F p1 111",
-  "2026-12-29": "Windsor ore 9:50 (canale: 34 iscritti, 16.514 views): A 1.174/236/450, B 1.226/438/116, C 1.086/197/181, D 971/318/65, E 1.067/229, F 127/327, G p1 328, H p1 792, I p1 194; nonna 1.214, festa 1.180, cenone 1.147, letterina 689, babbo 1.129, cane 1.129, specchio 672, sciarpa 381",
-  "2026-12-30": "Windsor ore 9:50 (canale: 36 iscritti, 17.999 views): A 1.174/238/450, B 1.226/438/116, C 1.086/197/181, D 971/318/70, E 1.067/249/150, F 128/339, G p1 329, H 962/339, I p1 216, J p1 162; nonna 1.214, festa 1.181, cenone 1.147, letterina 689, babbo 1.129, cane 1.204, specchio 807, sciarpa 447"
- },
- "nota_22_12": "I giri del 18-21/12 non sono partiti: nessuna parte 2 era uscita. Il 22/12 escono quindi le PARTI 2 di A, B, C (invece delle parti 3) e le parti 3 slittano al 25/12. La serie del 18/12 e le autoconclusive del 18-21/12 non sono mai state prodotte.",
- "sfondi_aggiunti": {
-  "2026-12-22": "isola",
-  "2026-12-23": "cucina",
-  "2026-12-24": "neve_notte",
-  "2026-12-27": "ascensore_14 (pulsantiera con tasto 14 al posto del 13)",
-  "2026-12-29": "grotta (con uovo gigante)",
-  "2026-12-30": "cameretta (di giorno, con letto e finestra)"
- },
- "nota_24_12": "Giro del 24/12 partito alle 19:20 (slot 13:00 e 18:00 già passati). Computer di Andrea non collegato al bridge: F p1 caricata con Windsor e programmata alle 20:30; letterina_sbagliata e babbo_in_giardino prodotte ma NON caricate (da recuperare).",
- "nota_25_12": "YouTube Studio (browser integrato) mostra 'Verifica la tua identità' al caricamento: auto mode non permette di procedere, serve che Andrea completi la verifica. Caricata solo A p3 via Windsor. Arretrati: B p3, C p3, letterina_sbagliata, babbo_in_giardino. Una bozza '2026 12 25 1 compagno di banco p3' potrebbe essere rimasta in Studio (upload completato ma interrotto dalla verifica). Il canale in Studio risulta rinominato 'I Racconti di Cubo'.",
- "nota_25_12_sera": "Andrea ha rifatto l'accesso a Google nel browser integrato: verifica risolta. Arretrati (B p3, C p3, letterina, babbo) caricati e pubblicati subito; aggiunti i link 'Parte successiva' su B p2 e C p2.",
- "nota_27_12": "Il giro del 27/12 (lanciato alle 9:57) ha prodotto G p1, E p2, F p2, D p3 ma non ha potuto fare push (permesso GitHub mancante nell'attività programmata); recuperati dalla patch nel progetto e caricati a mano dalla chat. Su richiesta di Andrea il 27/12 escono 6 Short: G p1 13:00, E p2 15:00, H p1 16:30 (serie del 26/12), F p2 18:00, autoconclusiva cane 19:30, D p3 21:00.",
- "nota_28_12": "Giro del 28/12: push su GitHub di nuovo rifiutato (repo non autorizzato per l'attività programmata). Lavoro salvato come patch nel progetto claude.ai 'Andrea' (claude/storie-a-blocchi/arretrati_2026-12-28.patch). Senza push i video non hanno URL pubblico: caricamento non eseguito, da recuperare. RISOLTO: patch applicata dalla chat il 28/12 mattina, i 3 Short caricati e programmati alle 13:00, 18:00 e 21:00; attività programmata ricreata.",
- "nota_29_12": "Giro del 29/12 completato: push ok, 3 video caricati da Studio. Attenzione: chiudere la finestra di caricamento SOLO quando compare il link youtube.com/shorts (altrimenti resta una bozza senza l'impostazione 'non destinato ai bambini', da completare nella pagina del video).",
- "nota_30_12": "Giro del 30/12 completato: push ok, 3 video caricati da Studio e programmati. Prima di chiudere la finestra di caricamento attendere SIA il link youtube.com/shorts SIA la scritta 'Salvato come privato' (possono servire 1-2 minuti). Il 31/12 lo slot 21:00 è libero: storia autoconclusiva."
+  "nota_24_12": "Giro del 24/12 partito alle 19:20 (slot 13:00 e 18:00 già passati). Computer di Andrea non collegato al bridge: F p1 caricata con Windsor e programmata alle 20:30; letterina_sbagliata e babbo_in_giardino prodotte ma NON caricate (da recuperare).",
+  "nota_25_12": "YouTube Studio (browser integrato) mostra 'Verifica la tua identità' al caricamento: auto mode non permette di procedere, serve che Andrea completi la verifica. Caricata solo A p3 via Windsor. Arretrati: B p3, C p3, letterina_sbagliata, babbo_in_giardino. Una bozza '2026 12 25 1 compagno di banco p3' potrebbe essere rimasta in Studio (upload completato ma interrotto dalla verifica). Il canale in Studio risulta rinominato 'I Racconti di Cubo'.",
+  "nota_25_12_sera": "Andrea ha rifatto l'accesso a Google nel browser integrato: verifica risolta. Arretrati (B p3, C p3, letterina, babbo) caricati e pubblicati subito; aggiunti i link 'Parte successiva' su B p2 e C p2.",
+  "nota_27_12": "Il giro del 27/12 (lanciato alle 9:57) ha prodotto G p1, E p2, F p2, D p3 ma non ha potuto fare push (permesso GitHub mancante nell'attività programmata); recuperati dalla patch nel progetto e caricati a mano dalla chat. Su richiesta di Andrea il 27/12 escono 6 Short: G p1 13:00, E p2 15:00, H p1 16:30 (serie del 26/12), F p2 18:00, autoconclusiva cane 19:30, D p3 21:00.",
+  "nota_28_12": "Giro del 28/12: push su GitHub di nuovo rifiutato (repo non autorizzato per l'attività programmata). Lavoro salvato come patch nel progetto claude.ai 'Andrea' (claude/storie-a-blocchi/arretrati_2026-12-28.patch). Senza push i video non hanno URL pubblico: caricamento non eseguito, da recuperare. RISOLTO: patch applicata dalla chat il 28/12 mattina, i 3 Short caricati e programmati alle 13:00, 18:00 e 21:00; attività programmata ricreata.",
+  "nota_29_12": "Giro del 29/12 completato: push ok, 3 video caricati da Studio. Attenzione: chiudere la finestra di caricamento SOLO quando compare il link youtube.com/shorts (altrimenti resta una bozza senza l'impostazione 'non destinato ai bambini', da completare nella pagina del video).",
+  "nota_30_12": "Giro del 30/12 completato: push ok, 3 video caricati da Studio e programmati. Prima di chiudere la finestra di caricamento attendere SIA il link youtube.com/shorts SIA la scritta 'Salvato come privato' (possono servire 1-2 minuti). Il 31/12 lo slot 21:00 è libero: storia autoconclusiva.",
+  "nota_30_12_anticipo": "Andrea assente fino al 4/1: su sua richiesta il 30/12 sono stati prodotti dalla chat i 15 Short dal 31/12 al 4/1, caricati e programmati in anticipo. Il giro automatico riparte il 5/1: slot 13:00 nuova serie, 18:00 N p2, 21:00 K p3. NON ricaricare i video dal 31/12 al 4/1."
 }

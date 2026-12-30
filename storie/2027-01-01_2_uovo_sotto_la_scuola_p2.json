@@ -1,0 +1,257 @@
+{
+ "titolo": "L'uovo sotto la scuola",
+ "umore": "avventura",
+ "gancio": "PARTE 2 – Nascondo un drago a scuola.",
+ "personaggi": {
+  "zeno": {
+   "maglia": "#7cb342",
+   "pantaloni": "#4e342e",
+   "capelli": "#e65100"
+  },
+  "ambra": {
+   "maglia": "#ab47bc",
+   "pantaloni": "#263238",
+   "capelli": "#1b1b1b"
+  },
+  "brace": {
+   "maglia": "#43a047",
+   "pantaloni": "#2e7d32",
+   "pelle": "#66bb6a",
+   "capelli": "#ff7043"
+  },
+  "prof": {
+   "maglia": "#546e7a",
+   "pantaloni": "#212121",
+   "capelli": "#bdbdbd"
+  },
+  "mamma_drago": {
+   "maglia": "#2e7d32",
+   "pantaloni": "#1b5e20",
+   "capelli": "#ff7043",
+   "pelle": "#388e3c"
+  }
+ },
+ "hud": "Classe 1B",
+ "scene": [
+  {
+   "sfondo": "grotta",
+   "durata": 3.5,
+   "testo": "Prima: sotto la scuola è nato un cucciolo di drago.",
+   "attori": [
+    {
+     "chi": "zeno",
+     "x": 0.22,
+     "azione": "idle",
+     "faccia": "shock"
+    },
+    {
+     "chi": "ambra",
+     "x": 0.44,
+     "azione": "idle",
+     "faccia": "love"
+    },
+    {
+     "chi": "brace",
+     "x": 0.74,
+     "azione": "wave",
+     "faccia": "smile",
+     "scala": 0.75,
+     "verso": -1
+    }
+   ]
+  },
+  {
+   "sfondo": "scuola",
+   "durata": 4.5,
+   "testo": "L'abbiamo chiamato Brace. E nascosto in classe.",
+   "attori": [
+    {
+     "chi": "zeno",
+     "x": 0.22,
+     "azione": "idle",
+     "faccia": "smile"
+    },
+    {
+     "chi": "ambra",
+     "x": 0.8,
+     "azione": "idle",
+     "faccia": "smile",
+     "verso": -1
+    },
+    {
+     "chi": "brace",
+     "x": 0.5,
+     "azione": "jump",
+     "faccia": "smile",
+     "scala": 0.75
+    }
+   ]
+  },
+  {
+   "sfondo": "scuola",
+   "durata": 4.5,
+   "testo": "In un giorno ha mangiato 31 merende.",
+   "attori": [
+    {
+     "chi": "zeno",
+     "x": 0.25,
+     "azione": "idle",
+     "faccia": "shock"
+    },
+    {
+     "chi": "brace",
+     "x": 0.6,
+     "azione": "jump",
+     "faccia": "smile",
+     "scala": 0.95,
+     "verso": -1
+    }
+   ],
+   "chat": [
+    [
+     "Ambra",
+     "anche la mia!!",
+     "#ce93d8"
+    ]
+   ]
+  },
+  {
+   "sfondo": "scuola",
+   "durata": 5,
+   "testo": "La prof ha quasi scoperto tutto.",
+   "attori": [
+    {
+     "chi": "prof",
+     "x": 0.24,
+     "azione": "idle",
+     "faccia": "neutral"
+    },
+    {
+     "chi": "zeno",
+     "x": 0.52,
+     "azione": "scared",
+     "faccia": "shock",
+     "verso": -1
+    },
+    {
+     "chi": "brace",
+     "x": 0.82,
+     "azione": "idle",
+     "faccia": "shock",
+     "scala": 1.1,
+     "verso": -1
+    }
+   ],
+   "chat": [
+    [
+     "Prof",
+     "chi ha ruttato fumo?",
+     "#b0bec5"
+    ],
+    [
+     "Zeno",
+     "io. mi scusi.",
+     "#aed581"
+    ]
+   ]
+  },
+  {
+   "sfondo": "scuola",
+   "durata": 4.5,
+   "testo": "Ogni mattina era più grande.",
+   "attori": [
+    {
+     "chi": "zeno",
+     "x": 0.25,
+     "azione": "idle",
+     "faccia": "shock"
+    },
+    {
+     "chi": "brace",
+     "x": 0.65,
+     "azione": "wave",
+     "faccia": "smile",
+     "scala": 1.4,
+     "verso": -1
+    }
+   ],
+   "effetti": [
+    "zoom"
+   ]
+  },
+  {
+   "sfondo": "scuola",
+   "durata": 4.5,
+   "testo": "Poi, di colpo, la scuola è diventata gelida.",
+   "attori": [
+    {
+     "chi": "zeno",
+     "x": 0.3,
+     "azione": "scared",
+     "faccia": "sad"
+    },
+    {
+     "chi": "ambra",
+     "x": 0.68,
+     "azione": "scared",
+     "faccia": "sad",
+     "verso": -1
+    }
+   ]
+  },
+  {
+   "sfondo": "scuola",
+   "durata": 4.5,
+   "testo": "E da sotto hanno bussato di nuovo. Fortissimo.",
+   "attori": [
+    {
+     "chi": "zeno",
+     "x": 0.3,
+     "azione": "scared",
+     "faccia": "shock"
+    },
+    {
+     "chi": "ambra",
+     "x": 0.68,
+     "azione": "scared",
+     "faccia": "shock",
+     "verso": -1
+    }
+   ],
+   "effetti": [
+    "tremore",
+    "buio"
+   ]
+  },
+  {
+   "sfondo": "grotta_vuota",
+   "durata": 5,
+   "testo": "Era la sua mamma. Lo stava cercando.",
+   "attori": [
+    {
+     "chi": "mamma_drago",
+     "x": 0.6,
+     "azione": "idle",
+     "faccia": "sad",
+     "scala": 2,
+     "appare": 0.05,
+     "verso": -1
+    }
+   ],
+   "effetti": [
+    "zoom"
+   ],
+   "testo_colore": "#ffd54f"
+  },
+  {
+   "sfondo": "interno_buio",
+   "durata": 3.5,
+   "testo": "Come glielo riportiamo? Iscriviti per la parte 3!",
+   "attori": [],
+   "effetti": [
+    "buio"
+   ],
+   "testo_y": 960
+  }
+ ]
+}

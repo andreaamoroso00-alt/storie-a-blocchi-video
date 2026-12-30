@@ -1,0 +1,185 @@
+{
+ "titolo": "Il messaggio sbagliato",
+ "umore": "amore",
+ "gancio": "Ho scritto “mi piaci”. Nella chat sbagliata.",
+ "personaggi": {
+  "livia": {
+   "maglia": "#26a69a",
+   "pantaloni": "#4527a0",
+   "capelli": "#bf360c"
+  },
+  "ettore": {
+   "maglia": "#ffca28",
+   "pantaloni": "#263238",
+   "capelli": "#5d4037"
+  }
+ },
+ "hud": "Classe 3C",
+ "scene": [
+  {
+   "sfondo": "scuola",
+   "durata": 4.5,
+   "testo": "Da settembre mi piace Ettore. Non gliel'ho mai detto.",
+   "attori": [
+    {
+     "chi": "livia",
+     "x": 0.3,
+     "azione": "idle",
+     "faccia": "love"
+    },
+    {
+     "chi": "ettore",
+     "x": 0.7,
+     "azione": "wave",
+     "faccia": "smile",
+     "verso": -1
+    }
+   ]
+  },
+  {
+   "sfondo": "cameretta",
+   "durata": 5,
+   "testo": "Ieri sera ho scritto il messaggio più difficile della mia vita.",
+   "attori": [
+    {
+     "chi": "livia",
+     "x": 0.42,
+     "azione": "idle",
+     "faccia": "neutral"
+    }
+   ],
+   "effetti": [
+    "zoom"
+   ],
+   "chat": [
+    [
+     "Livia",
+     "mi piaci.",
+     "#4db6ac"
+    ],
+    [
+     "Livia",
+     "da settembre.",
+     "#4db6ac"
+    ]
+   ]
+  },
+  {
+   "sfondo": "cameretta",
+   "durata": 4,
+   "testo": "Invio. Cuore a mille.",
+   "attori": [
+    {
+     "chi": "livia",
+     "x": 0.42,
+     "azione": "jump",
+     "faccia": "love"
+    }
+   ],
+   "effetti": [
+    "cuori"
+   ]
+  },
+  {
+   "sfondo": "cameretta",
+   "durata": 4.5,
+   "testo": "Poi ho guardato meglio. Non era la chat di Ettore.",
+   "attori": [
+    {
+     "chi": "livia",
+     "x": 0.42,
+     "azione": "idle",
+     "faccia": "shock"
+    }
+   ],
+   "effetti": [
+    "zoom"
+   ]
+  },
+  {
+   "sfondo": "cameretta",
+   "durata": 4.5,
+   "testo": "Era il gruppo della classe.",
+   "attori": [
+    {
+     "chi": "livia",
+     "x": 0.42,
+     "azione": "scared",
+     "faccia": "shock"
+    }
+   ],
+   "effetti": [
+    "tremore"
+   ],
+   "chat": [
+    [
+     "Gruppo 3C",
+     "letto da tutti.",
+     "#ff8a80"
+    ]
+   ],
+   "testo_colore": "#ffd54f"
+  },
+  {
+   "sfondo": "interno_buio",
+   "durata": 5,
+   "testo": "Silenzio. Poi è comparso il suo nome.",
+   "attori": [
+    {
+     "chi": "livia",
+     "x": 0.45,
+     "azione": "idle",
+     "faccia": "shock"
+    }
+   ],
+   "effetti": [
+    "zoom"
+   ],
+   "chat": [
+    [
+     "Ettore",
+     "sta scrivendo…",
+     "#ffca28"
+    ],
+    [
+     "Ettore",
+     "…",
+     "#ffca28"
+    ]
+   ]
+  },
+  {
+   "sfondo": "interno_buio",
+   "durata": 5,
+   "testo": "Ma a rispondere non è stato lui. È stato Ruben.",
+   "attori": [
+    {
+     "chi": "livia",
+     "x": 0.45,
+     "azione": "scared",
+     "faccia": "shock"
+    }
+   ],
+   "effetti": [
+    "tremore"
+   ],
+   "chat": [
+    [
+     "Ruben",
+     "anche tu mi piaci!!",
+     "#ff8a80"
+    ]
+   ]
+  },
+  {
+   "sfondo": "interno_buio",
+   "durata": 3.5,
+   "testo": "E adesso chi glielo dice? Iscriviti per la parte 2!",
+   "attori": [],
+   "effetti": [
+    "buio"
+   ],
+   "testo_y": 960
+  }
+ ]
+}

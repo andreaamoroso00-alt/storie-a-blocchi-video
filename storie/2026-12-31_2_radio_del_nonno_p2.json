@@ -1,0 +1,224 @@
+{
+ "titolo": "La radio del nonno",
+ "umore": "mistero",
+ "gancio": "PARTE 2 – La voce nella radio è la mia.",
+ "personaggi": {
+  "greta": {
+   "maglia": "#f06292",
+   "pantaloni": "#283593",
+   "capelli": "#8d6e63"
+  },
+  "davide": {
+   "maglia": "#ffa726",
+   "pantaloni": "#37474f",
+   "capelli": "#212121"
+  },
+  "greta_grande": {
+   "maglia": "#ad1457",
+   "pantaloni": "#283593",
+   "capelli": "#8d6e63"
+  }
+ },
+ "scene": [
+  {
+   "sfondo": "interno_buio",
+   "durata": 3.5,
+   "testo": "Prima: la radio del nonno sa cosa succederà domani.",
+   "attori": [
+    {
+     "chi": "greta",
+     "x": 0.45,
+     "azione": "idle",
+     "faccia": "shock"
+    }
+   ]
+  },
+  {
+   "sfondo": "interno_buio",
+   "durata": 4.5,
+   "testo": "Mi aveva detto di non salire. Ci sono salita con Davide.",
+   "attori": [
+    {
+     "chi": "greta",
+     "x": 0.3,
+     "azione": "idle",
+     "faccia": "neutral"
+    },
+    {
+     "chi": "davide",
+     "x": 0.6,
+     "azione": "idle",
+     "faccia": "shock",
+     "verso": -1
+    }
+   ],
+   "effetti": [
+    "buio"
+   ]
+  },
+  {
+   "sfondo": "interno_buio",
+   "durata": 5,
+   "testo": "La radio si è accesa. Conoscevo quella voce.",
+   "attori": [
+    {
+     "chi": "greta",
+     "x": 0.3,
+     "azione": "scared",
+     "faccia": "shock"
+    },
+    {
+     "chi": "davide",
+     "x": 0.6,
+     "azione": "scared",
+     "faccia": "shock",
+     "verso": -1
+    }
+   ],
+   "effetti": [
+    "buio",
+    "tremore"
+   ],
+   "chat": [
+    [
+     "Radio",
+     "ciao, Greta.",
+     "#80deea"
+    ],
+    [
+     "Radio",
+     "sono te, tra 20 anni.",
+     "#80deea"
+    ]
+   ]
+  },
+  {
+   "sfondo": "interno_buio",
+   "durata": 4.5,
+   "testo": "Ero io. Da grande.",
+   "attori": [
+    {
+     "chi": "greta",
+     "x": 0.28,
+     "azione": "idle",
+     "faccia": "shock"
+    },
+    {
+     "chi": "greta_grande",
+     "x": 0.64,
+     "azione": "idle",
+     "faccia": "sad",
+     "scala": 1.18,
+     "appare": 0.1,
+     "verso": -1
+    }
+   ],
+   "effetti": [
+    "zoom"
+   ],
+   "testo_colore": "#ffd54f"
+  },
+  {
+   "sfondo": "interno_buio",
+   "durata": 5,
+   "testo": "Mi ha detto che ha un solo rimpianto.",
+   "attori": [
+    {
+     "chi": "greta",
+     "x": 0.28,
+     "azione": "idle",
+     "faccia": "neutral"
+    },
+    {
+     "chi": "greta_grande",
+     "x": 0.64,
+     "azione": "idle",
+     "faccia": "sad",
+     "scala": 1.18,
+     "verso": -1
+    }
+   ],
+   "chat": [
+    [
+     "Radio",
+     "non l'ho salutato.",
+     "#80deea"
+    ]
+   ]
+  },
+  {
+   "sfondo": "interno_buio",
+   "durata": 5,
+   "testo": "Salutato chi? La radio ha gracchiato.",
+   "attori": [
+    {
+     "chi": "greta",
+     "x": 0.45,
+     "azione": "idle",
+     "faccia": "shock"
+    }
+   ],
+   "effetti": [
+    "buio",
+    "tremore"
+   ],
+   "chat": [
+    [
+     "Radio",
+     "tra tre giorni",
+     "#80deea"
+    ],
+    [
+     "Radio",
+     "Davide se ne andrà.",
+     "#80deea"
+    ]
+   ]
+  },
+  {
+   "sfondo": "tramonto",
+   "durata": 5,
+   "testo": "Mi sono girata. Davide guardava per terra.",
+   "attori": [
+    {
+     "chi": "greta",
+     "x": 0.32,
+     "azione": "idle",
+     "faccia": "shock"
+    },
+    {
+     "chi": "davide",
+     "x": 0.66,
+     "azione": "idle",
+     "faccia": "sad",
+     "verso": -1
+    }
+   ],
+   "effetti": [
+    "zoom"
+   ],
+   "chat": [
+    [
+     "Davide",
+     "volevo dirtelo.",
+     "#ffa726"
+    ],
+    [
+     "Davide",
+     "ci trasferiamo.",
+     "#ffa726"
+    ]
+   ]
+  },
+  {
+   "sfondo": "interno_buio",
+   "durata": 3.5,
+   "testo": "Posso cambiare il futuro? Iscriviti per la parte 3!",
+   "attori": [],
+   "effetti": [
+    "buio"
+   ],
+   "testo_y": 960
+  }
+ ]
+}

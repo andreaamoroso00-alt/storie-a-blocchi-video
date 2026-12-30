@@ -1,0 +1,212 @@
+{
+ "titolo": "Il fidanzato inventato",
+ "umore": "amore",
+ "gancio": "Ho inventato un fidanzato. Ora è in classe mia.",
+ "personaggi": {
+  "cleo": {
+   "maglia": "#d81b60",
+   "pantaloni": "#1565c0",
+   "capelli": "#ff8f00"
+  },
+  "ada": {
+   "maglia": "#80cbc4",
+   "pantaloni": "#4e342e",
+   "capelli": "#212121"
+  },
+  "dante": {
+   "maglia": "#2e7d32",
+   "pantaloni": "#212121",
+   "capelli": "#8d6e63"
+  }
+ },
+ "hud": "Classe 3B",
+ "scene": [
+  {
+   "sfondo": "scuola",
+   "durata": 4.5,
+   "testo": "Le mie amiche parlavano solo dei loro fidanzati.",
+   "attori": [
+    {
+     "chi": "cleo",
+     "x": 0.28,
+     "azione": "idle",
+     "faccia": "neutral"
+    },
+    {
+     "chi": "ada",
+     "x": 0.66,
+     "azione": "idle",
+     "faccia": "love",
+     "verso": -1
+    }
+   ]
+  },
+  {
+   "sfondo": "parco_giorno",
+   "durata": 4.5,
+   "testo": "Così ho detto: ne ho uno anch'io!",
+   "attori": [
+    {
+     "chi": "cleo",
+     "x": 0.28,
+     "azione": "wave",
+     "faccia": "smile"
+    },
+    {
+     "chi": "ada",
+     "x": 0.66,
+     "azione": "idle",
+     "faccia": "shock",
+     "verso": -1
+    }
+   ],
+   "chat": [
+    [
+     "Ada",
+     "come si chiama?!",
+     "#80cbc4"
+    ]
+   ]
+  },
+  {
+   "sfondo": "scuola",
+   "durata": 5,
+   "testo": "Ho guardato il libro di italiano. E ho improvvisato.",
+   "attori": [
+    {
+     "chi": "cleo",
+     "x": 0.32,
+     "azione": "idle",
+     "faccia": "shock"
+    },
+    {
+     "chi": "ada",
+     "x": 0.7,
+     "azione": "idle",
+     "faccia": "smile",
+     "verso": -1
+    }
+   ],
+   "effetti": [
+    "zoom"
+   ],
+   "chat": [
+    [
+     "Cleo",
+     "si chiama… Dante.",
+     "#f06292"
+    ]
+   ]
+  },
+  {
+   "sfondo": "scuola",
+   "durata": 4.5,
+   "testo": "Alto, gentile, vive lontano. Perfetto. E inesistente.",
+   "attori": [
+    {
+     "chi": "cleo",
+     "x": 0.45,
+     "azione": "jump",
+     "faccia": "smile"
+    }
+   ]
+  },
+  {
+   "sfondo": "scuola",
+   "durata": 5,
+   "testo": "Lunedì è arrivato un nuovo compagno.",
+   "attori": [
+    {
+     "chi": "cleo",
+     "x": 0.2,
+     "azione": "idle",
+     "faccia": "shock"
+    },
+    {
+     "chi": "dante",
+     "x": 0.95,
+     "azione": "walk",
+     "faccia": "smile",
+     "x_fine": 0.6,
+     "verso": -1
+    }
+   ],
+   "chat": [
+    [
+     "Prof",
+     "vi presento Dante.",
+     "#ffd54f"
+    ]
+   ]
+  },
+  {
+   "sfondo": "scuola",
+   "durata": 4.5,
+   "testo": "Si sono girati tutti verso di me.",
+   "attori": [
+    {
+     "chi": "cleo",
+     "x": 0.25,
+     "azione": "scared",
+     "faccia": "shock"
+    },
+    {
+     "chi": "ada",
+     "x": 0.52,
+     "azione": "idle",
+     "faccia": "shock",
+     "verso": -1
+    },
+    {
+     "chi": "dante",
+     "x": 0.8,
+     "azione": "idle",
+     "faccia": "neutral",
+     "verso": -1
+    }
+   ],
+   "effetti": [
+    "tremore",
+    "zoom"
+   ]
+  },
+  {
+   "sfondo": "scuola",
+   "durata": 5,
+   "testo": "Stavo per confessare. Ma lui ha parlato prima.",
+   "attori": [
+    {
+     "chi": "cleo",
+     "x": 0.3,
+     "azione": "idle",
+     "faccia": "shock"
+    },
+    {
+     "chi": "dante",
+     "x": 0.7,
+     "azione": "wave",
+     "faccia": "smile",
+     "verso": -1
+    }
+   ],
+   "chat": [
+    [
+     "Dante",
+     "sì, è la mia ragazza.",
+     "#81c784"
+    ]
+   ],
+   "testo_colore": "#ffd54f"
+  },
+  {
+   "sfondo": "interno_buio",
+   "durata": 3.5,
+   "testo": "Perché l'ha detto?! Iscriviti per la parte 2!",
+   "attori": [],
+   "effetti": [
+    "buio"
+   ],
+   "testo_y": 960
+  }
+ ]
+}

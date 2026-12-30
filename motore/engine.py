@@ -345,6 +345,51 @@ def _(c):
         c.set_source_rgba(0, 0, 0, 0.15); c.rectangle(x, GROUND_Y, 6, H - GROUND_Y); c.fill()
     box(c, 140, GROUND_Y + 40, 620, 90, rgb('#ef9a9a'), 30, shade=False)  # tappeto
 
+@bg('grotta_vuota')
+def _(c):
+    # aggiunto il 30/12: nido senza uovo (serie J)
+    _grotta(c, False)
+
+def _stazione(c, treno=False):
+    # aggiunto il 30/12: vecchia stazione di notte con pensilina, orologio fermo alle 3:33 e (variante) treno illuminato
+    sky(c, '#070b1c', '#2b3560', stars=True, seed=33); moon(c, 170, 480, 60)
+    if treno:
+        box(c, 330, GROUND_Y - 560, 800, 500, (0.55, 0.12, 0.14), 16)
+        c.set_source_rgb(*rgb('#e0c36a')); c.rectangle(330, GROUND_Y - 220, 750, 22); c.fill()
+        for x in (380, 780, 960):
+            c.set_source_rgba(1, 0.85, 0.4, 0.25); c.rectangle(x - 24, GROUND_Y - 514, 178, 218); c.fill()
+            box(c, x, GROUND_Y - 490, 130, 170, (1, 0.88, 0.5), 10, shade=False)
+        box(c, 560, GROUND_Y - 500, 170, 440, (0.35, 0.07, 0.09), 8)  # porta
+        box(c, 595, GROUND_Y - 460, 100, 150, (1, 0.88, 0.5), 8, shade=False)
+        for x in range(360, W, 150):
+            box(c, x, GROUND_Y - 70, 90, 70, (0.12, 0.12, 0.14), 30, shade=False)
+    else:
+        box(c, 420, GROUND_Y - 470, 700, 470, (0.42, 0.34, 0.33), 6)
+        for x in (470, 880):
+            box(c, x, GROUND_Y - 360, 150, 170, (0.08, 0.09, 0.14), 6, shade=False)
+            c.set_source_rgb(0.3, 0.2, 0.12); c.rectangle(x - 10, GROUND_Y - 300, 170, 24); c.fill()
+        box(c, 680, GROUND_Y - 330, 150, 330, (0.22, 0.14, 0.1), 6)
+    box(c, -20, GROUND_Y - 660, W + 40, 50, (0.2, 0.22, 0.27), 4, shade=False)  # pensilina
+    for x in range(0, W, 90):
+        box(c, x, GROUND_Y - 612, 46, 26, (0.27, 0.3, 0.36), 4, shade=False)
+    box(c, 60, GROUND_Y - 612, 34, 612, (0.2, 0.22, 0.27), 4)
+    c.set_source_rgb(0.2, 0.22, 0.27); c.rectangle(236, GROUND_Y - 612, 8, 60); c.fill()
+    box(c, 165, GROUND_Y - 560, 150, 84, (0.05, 0.05, 0.07), 10, shade=False)  # orologio
+    c.select_font_face(FONT, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD); c.set_font_size(48)
+    c.set_source_rgb(1, 0.65, 0.2); c.move_to(182, GROUND_Y - 500); c.show_text('3:33')
+    c.set_source_rgb(*rgb('#4a4f5c')); c.rectangle(0, GROUND_Y, W, H - GROUND_Y); c.fill()
+    c.set_source_rgb(*rgb('#e6c229')); c.rectangle(0, GROUND_Y + 24, W, 18); c.fill()
+    for x in range(0, W, 135):
+        c.set_source_rgba(0, 0, 0, 0.18); c.rectangle(x, GROUND_Y + 42, 5, H - GROUND_Y); c.fill()
+
+@bg('stazione')
+def _(c):
+    _stazione(c, False)
+
+@bg('stazione_treno')
+def _(c):
+    _stazione(c, True)
+
 # ---------------- personaggi ----------------
 def avatar(c, x, scale, shirt, pants, t, action='idle', face='smile', facing=1, alpha=1.0, skin=SKIN, hair=None):
     s = scale

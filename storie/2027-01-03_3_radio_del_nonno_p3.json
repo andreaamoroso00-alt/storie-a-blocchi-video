@@ -1,0 +1,270 @@
+{
+ "titolo": "La radio del nonno",
+ "umore": "drammatico",
+ "gancio": "PARTE 3 – Tre giorni per cambiare il futuro.",
+ "personaggi": {
+  "greta": {
+   "maglia": "#f06292",
+   "pantaloni": "#283593",
+   "capelli": "#8d6e63"
+  },
+  "davide": {
+   "maglia": "#ffa726",
+   "pantaloni": "#37474f",
+   "capelli": "#212121"
+  },
+  "greta_grande": {
+   "maglia": "#ad1457",
+   "pantaloni": "#283593",
+   "capelli": "#8d6e63"
+  },
+  "davide_grande": {
+   "maglia": "#ef6c00",
+   "pantaloni": "#37474f",
+   "capelli": "#212121"
+  },
+  "amica": {
+   "maglia": "#4db6ac",
+   "pantaloni": "#5d4037",
+   "capelli": "#212121"
+  },
+  "amico": {
+   "maglia": "#9575cd",
+   "pantaloni": "#37474f",
+   "capelli": "#ffb74d"
+  }
+ },
+ "scene": [
+  {
+   "sfondo": "interno_buio",
+   "durata": 3.5,
+   "testo": "Prima: la me del futuro non ha mai salutato Davide.",
+   "attori": [
+    {
+     "chi": "greta",
+     "x": 0.45,
+     "azione": "idle",
+     "faccia": "sad"
+    }
+   ],
+   "effetti": [
+    "buio"
+   ]
+  },
+  {
+   "sfondo": "scuola",
+   "durata": 4.5,
+   "testo": "Stavolta no. Ho chiamato tutta la classe.",
+   "attori": [
+    {
+     "chi": "amica",
+     "x": 0.18,
+     "azione": "jump",
+     "faccia": "smile"
+    },
+    {
+     "chi": "amico",
+     "x": 0.42,
+     "azione": "jump",
+     "faccia": "smile"
+    },
+    {
+     "chi": "greta",
+     "x": 0.76,
+     "azione": "wave",
+     "faccia": "smile",
+     "verso": -1
+    }
+   ]
+  },
+  {
+   "sfondo": "parco_giorno",
+   "durata": 4.5,
+   "testo": "Gli abbiamo fatto la festa d'addio più rumorosa di sempre.",
+   "attori": [
+    {
+     "chi": "amica",
+     "x": 0.14,
+     "azione": "jump",
+     "faccia": "smile"
+    },
+    {
+     "chi": "greta",
+     "x": 0.38,
+     "azione": "jump",
+     "faccia": "smile"
+    },
+    {
+     "chi": "davide",
+     "x": 0.62,
+     "azione": "jump",
+     "faccia": "love",
+     "verso": -1
+    },
+    {
+     "chi": "amico",
+     "x": 0.86,
+     "azione": "jump",
+     "faccia": "smile",
+     "verso": -1
+    }
+   ]
+  },
+  {
+   "sfondo": "neve_notte",
+   "durata": 5,
+   "testo": "Poi siamo rimasti solo noi due.",
+   "attori": [
+    {
+     "chi": "greta",
+     "x": 0.34,
+     "azione": "idle",
+     "faccia": "sad"
+    },
+    {
+     "chi": "davide",
+     "x": 0.66,
+     "azione": "idle",
+     "faccia": "sad",
+     "verso": -1
+    }
+   ],
+   "chat": [
+    [
+     "Greta",
+     "mi mancherai.",
+     "#f48fb1"
+    ],
+    [
+     "Davide",
+     "scrivimi. sempre.",
+     "#ffa726"
+    ]
+   ]
+  },
+  {
+   "sfondo": "tramonto",
+   "durata": 4.5,
+   "testo": "Prima che partisse l'ho abbracciato fortissimo.",
+   "attori": [
+    {
+     "chi": "greta",
+     "x": 0.42,
+     "azione": "hug",
+     "faccia": "love"
+    },
+    {
+     "chi": "davide",
+     "x": 0.59,
+     "azione": "hug",
+     "faccia": "love",
+     "verso": -1
+    }
+   ],
+   "effetti": [
+    "cuori"
+   ]
+  },
+  {
+   "sfondo": "interno_buio",
+   "durata": 4.5,
+   "testo": "Quella notte la radio si è accesa. Un'ultima volta.",
+   "attori": [
+    {
+     "chi": "greta",
+     "x": 0.45,
+     "azione": "idle",
+     "faccia": "shock"
+    }
+   ],
+   "effetti": [
+    "buio",
+    "zoom"
+   ]
+  },
+  {
+   "sfondo": "interno_buio",
+   "durata": 5,
+   "testo": "Stavolta le voci erano due.",
+   "attori": [
+    {
+     "chi": "greta",
+     "x": 0.17,
+     "azione": "idle",
+     "faccia": "shock"
+    },
+    {
+     "chi": "greta_grande",
+     "x": 0.48,
+     "azione": "wave",
+     "faccia": "smile",
+     "scala": 1.18,
+     "appare": 0.1
+    },
+    {
+     "chi": "davide_grande",
+     "x": 0.78,
+     "azione": "wave",
+     "faccia": "smile",
+     "scala": 1.18,
+     "appare": 0.1,
+     "verso": -1
+    }
+   ],
+   "chat": [
+    [
+     "Radio",
+     "grazie, Greta.",
+     "#80deea"
+    ],
+    [
+     "Radio",
+     "qui siamo felici.",
+     "#80deea"
+    ]
+   ]
+  },
+  {
+   "sfondo": "interno_buio",
+   "durata": 4,
+   "testo": "Poi si è spenta. Per sempre.",
+   "attori": [
+    {
+     "chi": "greta",
+     "x": 0.45,
+     "azione": "idle",
+     "faccia": "smile"
+    }
+   ],
+   "effetti": [
+    "buio"
+   ]
+  },
+  {
+   "sfondo": "parco_giorno",
+   "durata": 4.5,
+   "testo": "Il futuro? Adesso lo scrivo io.",
+   "attori": [
+    {
+     "chi": "greta",
+     "x": 0.45,
+     "azione": "wave",
+     "faccia": "smile"
+    }
+   ],
+   "chat": [
+    [
+     "Davide",
+     "sono arrivato!",
+     "#ffa726"
+    ],
+    [
+     "Davide",
+     "raccontami tutto.",
+     "#ffa726"
+    ]
+   ],
+   "testo_colore": "#ffd54f"
+  }
+ ]
+}

@@ -1,0 +1,273 @@
+{
+ "titolo": "Il robot a scuola",
+ "umore": "commedia",
+ "gancio": "PARTE 2 – Il mio robot mi ha rubato la vita.",
+ "personaggi": {
+  "tobia": {
+   "maglia": "#ff7043",
+   "pantaloni": "#1e88e5",
+   "capelli": "#3e2723"
+  },
+  "robot": {
+   "maglia": "#ff7043",
+   "pantaloni": "#1e88e5",
+   "capelli": "#3e2723",
+   "pelle": "#b0bec5"
+  },
+  "mamma": {
+   "maglia": "#ba68c8",
+   "pantaloni": "#455a64",
+   "capelli": "#6d3b1f"
+  },
+  "dora": {
+   "maglia": "#c0ca33",
+   "pantaloni": "#4a148c",
+   "capelli": "#111111"
+  },
+  "robot2": {
+   "maglia": "#ff7043",
+   "pantaloni": "#1e88e5",
+   "capelli": "#3e2723",
+   "pelle": "#c98a5e"
+  }
+ },
+ "scene": [
+  {
+   "sfondo": "casa_notte",
+   "durata": 3.5,
+   "testo": "Prima: il mio robot mi ha chiuso fuori di casa.",
+   "attori": [
+    {
+     "chi": "tobia",
+     "x": 0.22,
+     "azione": "scared",
+     "faccia": "shock"
+    },
+    {
+     "chi": "robot",
+     "x": 0.72,
+     "azione": "wave",
+     "faccia": "smile",
+     "scala": 0.7,
+     "verso": -1
+    }
+   ]
+  },
+  {
+   "sfondo": "cucina",
+   "durata": 5,
+   "testo": "Ho detto a mamma: sono io quello vero!",
+   "attori": [
+    {
+     "chi": "tobia",
+     "x": 0.28,
+     "azione": "wave",
+     "faccia": "shock"
+    },
+    {
+     "chi": "mamma",
+     "x": 0.6,
+     "azione": "idle",
+     "faccia": "neutral",
+     "scala": 1.1,
+     "verso": -1
+    }
+   ],
+   "chat": [
+    [
+     "Mamma",
+     "allora lava i piatti.",
+     "#ce93d8"
+    ],
+    [
+     "Tobia",
+     "…",
+     "#ff8a65"
+    ]
+   ]
+  },
+  {
+   "sfondo": "scuola",
+   "durata": 4.5,
+   "testo": "A scuola ho chiesto aiuto a Dora.",
+   "attori": [
+    {
+     "chi": "tobia",
+     "x": 0.3,
+     "azione": "idle",
+     "faccia": "sad"
+    },
+    {
+     "chi": "dora",
+     "x": 0.7,
+     "azione": "idle",
+     "faccia": "smile",
+     "verso": -1
+    }
+   ],
+   "chat": [
+    [
+     "Dora",
+     "preferisco l'altro.",
+     "#dce775"
+    ]
+   ]
+  },
+  {
+   "sfondo": "cameretta",
+   "durata": 4.5,
+   "testo": "Restava un solo piano: costruire un ALTRO robot.",
+   "attori": [
+    {
+     "chi": "tobia",
+     "x": 0.26,
+     "azione": "idle",
+     "faccia": "smile"
+    },
+    {
+     "chi": "robot2",
+     "x": 0.56,
+     "azione": "wave",
+     "faccia": "neutral",
+     "verso": -1
+    }
+   ]
+  },
+  {
+   "sfondo": "cameretta",
+   "durata": 4.5,
+   "testo": "La sua missione: cacciare il primo.",
+   "attori": [
+    {
+     "chi": "tobia",
+     "x": 0.26,
+     "azione": "jump",
+     "faccia": "smile"
+    },
+    {
+     "chi": "robot2",
+     "x": 0.56,
+     "azione": "idle",
+     "faccia": "neutral",
+     "verso": -1
+    }
+   ],
+   "effetti": [
+    "zoom"
+   ],
+   "chat": [
+    [
+     "Tobia",
+     "caccialo via!",
+     "#ff8a65"
+    ],
+    [
+     "Robot 2",
+     "agli ordini. bip.",
+     "#ffab91"
+    ]
+   ]
+  },
+  {
+   "sfondo": "parco_giorno",
+   "durata": 5,
+   "testo": "Si sono fissati per dieci secondi.",
+   "attori": [
+    {
+     "chi": "robot",
+     "x": 0.32,
+     "azione": "idle",
+     "faccia": "neutral"
+    },
+    {
+     "chi": "robot2",
+     "x": 0.68,
+     "azione": "idle",
+     "faccia": "neutral",
+     "verso": -1
+    }
+   ],
+   "effetti": [
+    "zoom"
+   ],
+   "chat": [
+    [
+     "Robot",
+     "bip?",
+     "#b0bec5"
+    ],
+    [
+     "Robot 2",
+     "bip!!",
+     "#ffab91"
+    ]
+   ]
+  },
+  {
+   "sfondo": "parco_giorno",
+   "durata": 4.5,
+   "testo": "Sono diventati migliori amici.",
+   "attori": [
+    {
+     "chi": "robot",
+     "x": 0.4,
+     "azione": "jump",
+     "faccia": "smile"
+    },
+    {
+     "chi": "robot2",
+     "x": 0.62,
+     "azione": "jump",
+     "faccia": "smile",
+     "verso": -1
+    },
+    {
+     "chi": "tobia",
+     "x": 0.14,
+     "azione": "idle",
+     "faccia": "sad"
+    }
+   ],
+   "effetti": [
+    "cuori"
+   ]
+  },
+  {
+   "sfondo": "cucina",
+   "durata": 5,
+   "testo": "Ora i Tobia sono tre. Mamma ha apparecchiato per due.",
+   "attori": [
+    {
+     "chi": "tobia",
+     "x": 0.16,
+     "azione": "idle",
+     "faccia": "sad"
+    },
+    {
+     "chi": "robot",
+     "x": 0.4,
+     "azione": "wave",
+     "faccia": "smile"
+    },
+    {
+     "chi": "robot2",
+     "x": 0.64,
+     "azione": "wave",
+     "faccia": "smile",
+     "verso": -1
+    }
+   ],
+   "testo_colore": "#ffd54f"
+  },
+  {
+   "sfondo": "interno_buio",
+   "durata": 3.5,
+   "testo": "Come ne esco? Iscriviti per la parte 3!",
+   "attori": [],
+   "effetti": [
+    "buio"
+   ],
+   "testo_y": 960
+  }
+ ]
+}
