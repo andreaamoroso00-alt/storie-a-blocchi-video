@@ -389,9 +389,10 @@
      "data": "2026-12-30",
      "ora": "21:00",
      "file": "2026-12-30_3_pupazzo_di_neve_p3",
-     "video_id": null,
+     "video_id": "UolYA5lTyOM",
      "riassunto": "Lo spirito del pupazzo è dentro Lia perché voleva vedere il Natale da dentro; lei diventa di ghiaccio. Pietro costruisce un pupazzo nuovo, Lia lo abbraccia e lo spirito torna nella neve; il giorno dopo in giardino ci sono DUE pupazzi.",
-     "titolo_yt": "☃️ Dovevo salvare mia sorella dal gelo (Parte 3) #shorts"
+     "titolo_yt": "☃️ Dovevo salvare mia sorella dal gelo (Parte 3) #shorts",
+     "caricamento": "Caricato il 30/12 da YouTube Studio, programmato con Windsor"
     }
    ],
    "stato": "conclusa",
@@ -443,9 +444,10 @@
      "data": "2026-12-30",
      "ora": "18:00",
      "file": "2026-12-30_2_amico_di_penna_p2",
-     "video_id": null,
+     "video_id": "VkxhrVALtAI",
      "riassunto": "Matteo bussa alla casa di fronte: Kai è un ragazzo timidissimo appena arrivato con la mamma nella casa della nonna; diventano inseparabili, ma compare il cartello VENDESI: Kai partirà tra 7 giorni.",
-     "titolo_yt": "✉️ Ho bussato alla casa vuota (Parte 2) #shorts"
+     "titolo_yt": "✉️ Ho bussato alla casa vuota (Parte 2) #shorts",
+     "caricamento": "Caricato il 30/12 da YouTube Studio, programmato con Windsor"
     }
    ],
    "stato": "in corso",
@@ -637,9 +639,10 @@
      "data": "2026-12-30",
      "ora": "13:00",
      "file": "2026-12-30_1_robot_a_scuola_p1",
-     "video_id": null,
+     "video_id": "DZseFY0ZBzI",
      "riassunto": "Il robot identico a Tobia va a scuola al posto suo, piace a tutti, si rifiuta di smettere e chiude Tobia fuori casa in pigiama.",
-     "titolo_yt": "🤖 Ho mandato un robot a scuola (Parte 1) #shorts"
+     "titolo_yt": "🤖 Ho mandato un robot a scuola (Parte 1) #shorts",
+     "caricamento": "Caricato il 30/12 da YouTube Studio, programmato con Windsor"
     }
    ],
    "stato": "in corso",
@@ -806,5 +809,6 @@
  "nota_25_12_sera": "Andrea ha rifatto l'accesso a Google nel browser integrato: verifica risolta. Arretrati (B p3, C p3, letterina, babbo) caricati e pubblicati subito; aggiunti i link 'Parte successiva' su B p2 e C p2.",
  "nota_27_12": "Il giro del 27/12 (lanciato alle 9:57) ha prodotto G p1, E p2, F p2, D p3 ma non ha potuto fare push (permesso GitHub mancante nell'attività programmata); recuperati dalla patch nel progetto e caricati a mano dalla chat. Su richiesta di Andrea il 27/12 escono 6 Short: G p1 13:00, E p2 15:00, H p1 16:30 (serie del 26/12), F p2 18:00, autoconclusiva cane 19:30, D p3 21:00.",
  "nota_28_12": "Giro del 28/12: push su GitHub di nuovo rifiutato (repo non autorizzato per l'attività programmata). Lavoro salvato come patch nel progetto claude.ai 'Andrea' (claude/storie-a-blocchi/arretrati_2026-12-28.patch). Senza push i video non hanno URL pubblico: caricamento non eseguito, da recuperare. RISOLTO: patch applicata dalla chat il 28/12 mattina, i 3 Short caricati e programmati alle 13:00, 18:00 e 21:00; attività programmata ricreata.",
- "nota_29_12": "Giro del 29/12 completato: push ok, 3 video caricati da Studio. Attenzione: chiudere la finestra di caricamento SOLO quando compare il link youtube.com/shorts (altrimenti resta una bozza senza l'impostazione 'non destinato ai bambini', da completare nella pagina del video)."
+ "nota_29_12": "Giro del 29/12 completato: push ok, 3 video caricati da Studio. Attenzione: chiudere la finestra di caricamento SOLO quando compare il link youtube.com/shorts (altrimenti resta una bozza senza l'impostazione 'non destinato ai bambini', da completare nella pagina del video).",
+ "nota_30_12": "Giro del 30/12 completato: push ok, 3 video caricati da Studio e programmati. Prima di chiudere la finestra di caricamento attendere SIA il link youtube.com/shorts SIA la scritta 'Salvato come privato' (possono servire 1-2 minuti). Il 31/12 lo slot 21:00 è libero: storia autoconclusiva."
 }
