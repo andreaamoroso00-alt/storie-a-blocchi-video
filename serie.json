@@ -532,9 +532,9 @@
           "data": "2027-01-01",
           "ora": "21:00",
           "file": "2027-01-01_3_zaino_scambiato_p3",
-          "video_id": null,
+          "video_id": "OmE0UWGkmCY",
           "titolo_yt": "🎒 Lo sanno tutti, tranne noi due (Parte 3) #shorts",
-          "caricamento": "Prodotto il 30/12, da caricare",
+          "caricamento": "Caricato in anticipo il 30/12 dalla chat (YouTube Studio), programmato con Windsor",
           "riassunto": "La classe scambia di nuovo gli zaini con dentro due biglietti 'al tramonto, alla panchina'; Sofia si dichiara e Leo risponde 'finalmente'; ora ogni zaino ha mezzo cuore."
         }
       ],
@@ -591,9 +591,9 @@
           "data": "2026-12-31",
           "ora": "18:00",
           "file": "2026-12-31_2_radio_del_nonno_p2",
-          "video_id": null,
+          "video_id": "UhegYxVFl_o",
           "titolo_yt": "📻 La voce nella radio è la mia (Parte 2) #shorts",
-          "caricamento": "Prodotto il 30/12, da caricare",
+          "caricamento": "Caricato in anticipo il 30/12 dalla chat (YouTube Studio), programmato con Windsor",
           "riassunto": "La voce della radio è Greta tra 20 anni: rimpiange di non aver salutato Davide, che tra tre giorni si trasferirà."
         },
         {
@@ -666,9 +666,9 @@
           "data": "2027-01-01",
           "ora": "18:00",
           "file": "2027-01-01_2_uovo_sotto_la_scuola_p2",
-          "video_id": null,
+          "video_id": "1Fc4_QsF4Uc",
           "titolo_yt": "🐉 Nascondo un drago in classe (Parte 2) #shorts",
-          "caricamento": "Prodotto il 30/12, da caricare",
+          "caricamento": "Caricato in anticipo il 30/12 dalla chat (YouTube Studio), programmato con Windsor",
           "riassunto": "Zeno e Ambra nascondono in classe il draghetto Brace, che cresce ogni giorno; la scuola diventa gelida e da sotto bussa la mamma drago che lo cerca."
         },
         {
@@ -797,9 +797,9 @@
           "data": "2026-12-31",
           "ora": "13:00",
           "file": "2026-12-31_1_messaggio_sbagliato_p1",
-          "video_id": null,
+          "video_id": "gFYcRFhZ4jE",
           "titolo_yt": "💬 Ho scritto “mi piaci” al gruppo classe (Parte 1) #shorts",
-          "caricamento": "Prodotto il 30/12, da caricare",
+          "caricamento": "Caricato in anticipo il 30/12 dalla chat (YouTube Studio), programmato con Windsor",
           "riassunto": "Livia scrive 'mi piaci' a Ettore ma lo invia al gruppo della classe; Ettore inizia a scrivere e smette; risponde Ruben: 'anche tu mi piaci!!'."
         },
         {
@@ -848,9 +848,9 @@
           "data": "2027-01-01",
           "ora": "13:00",
           "file": "2027-01-01_1_giocatore_2_p1",
-          "video_id": null,
+          "video_id": "JBo4oUKtkRs",
           "titolo_yt": "🎮 Il giocatore 2 si muove da solo (Parte 1) #shorts",
-          "caricamento": "Prodotto il 30/12, da caricare",
+          "caricamento": "Caricato in anticipo il 30/12 dalla chat (YouTube Studio), programmato con Windsor",
           "riassunto": "Igor compra un vecchio videogioco; il giocatore 2 si muove da solo, dice di essere lì dal 1998 e lo schermo spento mostra la stanza di Igor."
         },
         {
@@ -908,9 +908,9 @@
           "data": "2027-01-02",
           "ora": "13:00",
           "file": "2027-01-02_1_nel_corpo_della_prof_p1",
-          "video_id": null,
+          "video_id": "evz9YpEcVbU",
           "titolo_yt": "😱 Sono nel corpo della mia prof (Parte 1) #shorts",
-          "caricamento": "Prodotto il 30/12, da caricare",
+          "caricamento": "Caricato in anticipo il 30/12 dalla chat (YouTube Studio), programmato con Windsor",
           "riassunto": "Ivo dice che fare la prof è facile e si risveglia nel corpo della prof davanti a 25 alunni; al suo posto è seduta lei, nel corpo di Ivo."
         }
       ],
@@ -1147,9 +1147,9 @@
       "data": "2026-12-31",
       "ora": "21:00",
       "file": "2026-12-31_3_conto_alla_rovescia",
-      "video_id": null,
+      "video_id": "gdMxkrLDVlM",
       "titolo_yt": "⏰ Il conto alla rovescia è ricominciato da solo #shorts",
-      "caricamento": "Prodotto il 30/12, da caricare",
+      "caricamento": "Caricato in anticipo il 30/12 dalla chat (YouTube Studio), programmato con Windsor",
       "titolo": "Il conto alla rovescia",
       "genere": "horror",
       "trama": "A Capodanno il conto alla rovescia ricomincia da dieci e solo Viola se ne accorge; a ogni giro un invitato sconosciuto è più vicino; per gli altri arriva l'anno nuovo, lei resta alle 23:59 con lui.",
@@ -1185,5 +1185,5 @@
   "nota_28_12": "Giro del 28/12: push su GitHub di nuovo rifiutato (repo non autorizzato per l'attività programmata). Lavoro salvato come patch nel progetto claude.ai 'Andrea' (claude/storie-a-blocchi/arretrati_2026-12-28.patch). Senza push i video non hanno URL pubblico: caricamento non eseguito, da recuperare. RISOLTO: patch applicata dalla chat il 28/12 mattina, i 3 Short caricati e programmati alle 13:00, 18:00 e 21:00; attività programmata ricreata.",
   "nota_29_12": "Giro del 29/12 completato: push ok, 3 video caricati da Studio. Attenzione: chiudere la finestra di caricamento SOLO quando compare il link youtube.com/shorts (altrimenti resta una bozza senza l'impostazione 'non destinato ai bambini', da completare nella pagina del video).",
   "nota_30_12": "Giro del 30/12 completato: push ok, 3 video caricati da Studio e programmati. Prima di chiudere la finestra di caricamento attendere SIA il link youtube.com/shorts SIA la scritta 'Salvato come privato' (possono servire 1-2 minuti). Il 31/12 lo slot 21:00 è libero: storia autoconclusiva.",
-  "nota_30_12_anticipo": "Andrea assente fino al 4/1: su sua richiesta il 30/12 sono stati prodotti dalla chat i 15 Short dal 31/12 al 4/1, caricati e programmati in anticipo. Il giro automatico riparte il 5/1: slot 13:00 nuova serie, 18:00 N p2, 21:00 K p3. NON ricaricare i video dal 31/12 al 4/1."
+  "nota_30_12_anticipo": "Andrea assente fino al 4/1: su sua richiesta il 30/12 la chat ha prodotto i 15 Short dal 31/12 al 4/1. STATO alle 10:30 del 30/12: caricati 7 (fino a 2027-01-02_1 compreso), programmati i primi 5; YouTube ha bloccato i caricamenti (limite di 10 al giorno) e Windsor le modifiche (10 al giorno, si azzera alle 9:00). DA FARE dalla chat: programmare 2027-01-01_3 e 2027-01-02_1; caricare e programmare gli 8 con video_id null (da 2027-01-02_2 a 2027-01-04_3). Il giro automatico riparte il 5/1: 13:00 nuova serie, 18:00 N p2, 21:00 K p3; prima di tutto verifica che i 15 siano usciti e recupera gli eventuali mancanti."
 }
