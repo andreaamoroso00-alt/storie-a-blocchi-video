@@ -1,0 +1,229 @@
+{
+ "titolo": "L'amico di penna - Parte 2",
+ "umore": "mistero",
+ "gancio": "PARTE 2 – Ho bussato alla casa vuota.",
+ "personaggi": {
+  "matteo": {
+   "maglia": "#00897b",
+   "pantaloni": "#424242",
+   "capelli": "#212121"
+  },
+  "kai": {
+   "maglia": "#b0bec5",
+   "pantaloni": "#1b5e20",
+   "capelli": "#fff176"
+  },
+  "mamma": {
+   "maglia": "#7986cb",
+   "pantaloni": "#4e342e",
+   "capelli": "#fdd835"
+  }
+ },
+ "scene": [
+  {
+   "sfondo": "casa_notte",
+   "durata": 3.5,
+   "testo": "Prima: dalla casa vuota di fronte, Kai mi salutava.",
+   "attori": [
+    {
+     "chi": "matteo",
+     "x": 0.22,
+     "azione": "idle",
+     "faccia": "shock"
+    },
+    {
+     "chi": "kai",
+     "x": 0.7,
+     "azione": "wave",
+     "faccia": "smile",
+     "scala": 0.7,
+     "verso": -1
+    }
+   ]
+  },
+  {
+   "sfondo": "casa_notte",
+   "durata": 4.5,
+   "testo": "Ho attraversato la strada. E ho bussato.",
+   "attori": [
+    {
+     "chi": "matteo",
+     "x": 0.15,
+     "azione": "walk",
+     "faccia": "neutral",
+     "x_fine": 0.36
+    }
+   ],
+   "effetti": [
+    "zoom"
+   ]
+  },
+  {
+   "sfondo": "casa_notte",
+   "durata": 5,
+   "testo": "Ha aperto un ragazzo della mia età.",
+   "attori": [
+    {
+     "chi": "matteo",
+     "x": 0.3,
+     "azione": "idle",
+     "faccia": "shock"
+    },
+    {
+     "chi": "kai",
+     "x": 0.65,
+     "azione": "idle",
+     "faccia": "sad",
+     "verso": -1,
+     "appare": 0.1
+    }
+   ],
+   "chat": [
+    [
+     "Kai",
+     "ciao… sono Kai.",
+     "#fff176"
+    ],
+    [
+     "Kai",
+     "scusa, ho mentito.",
+     "#fff176"
+    ]
+   ]
+  },
+  {
+   "sfondo": "interno_buio",
+   "durata": 4.5,
+   "testo": "Era appena arrivato con la mamma: era la casa della nonna.",
+   "attori": [
+    {
+     "chi": "kai",
+     "x": 0.35,
+     "azione": "idle",
+     "faccia": "neutral"
+    },
+    {
+     "chi": "mamma",
+     "x": 0.64,
+     "azione": "wave",
+     "faccia": "smile",
+     "verso": -1,
+     "scala": 1.1
+    }
+   ]
+  },
+  {
+   "sfondo": "interno_buio",
+   "durata": 4.5,
+   "testo": "Era così timido che riusciva solo a scrivere.",
+   "attori": [
+    {
+     "chi": "kai",
+     "x": 0.6,
+     "azione": "idle",
+     "faccia": "sad",
+     "verso": -1
+    },
+    {
+     "chi": "matteo",
+     "x": 0.32,
+     "azione": "idle",
+     "faccia": "smile"
+    }
+   ],
+   "effetti": [
+    "zoom"
+   ]
+  },
+  {
+   "sfondo": "parco_giorno",
+   "durata": 4.5,
+   "testo": "Da quel giorno siamo diventati inseparabili.",
+   "attori": [
+    {
+     "chi": "matteo",
+     "x": 0.36,
+     "azione": "jump",
+     "faccia": "smile"
+    },
+    {
+     "chi": "kai",
+     "x": 0.64,
+     "azione": "jump",
+     "faccia": "smile",
+     "verso": -1
+    }
+   ]
+  },
+  {
+   "sfondo": "tramonto",
+   "durata": 4.5,
+   "testo": "Poi, davanti a casa sua, è comparso un cartello.",
+   "attori": [
+    {
+     "chi": "matteo",
+     "x": 0.32,
+     "azione": "idle",
+     "faccia": "shock"
+    },
+    {
+     "chi": "kai",
+     "x": 0.66,
+     "azione": "idle",
+     "faccia": "sad",
+     "verso": -1
+    }
+   ],
+   "effetti": [
+    "zoom"
+   ]
+  },
+  {
+   "sfondo": "tramonto",
+   "durata": 5,
+   "testo": "VENDESI.",
+   "attori": [
+    {
+     "chi": "matteo",
+     "x": 0.32,
+     "azione": "idle",
+     "faccia": "sad"
+    },
+    {
+     "chi": "kai",
+     "x": 0.66,
+     "azione": "idle",
+     "faccia": "sad",
+     "verso": -1
+    }
+   ],
+   "effetti": [
+    "tremore"
+   ],
+   "chat": [
+    [
+     "Kai",
+     "la mamma vende casa.",
+     "#fff176"
+    ],
+    [
+     "Kai",
+     "partiamo tra 7 giorni.",
+     "#fff176"
+    ]
+   ],
+   "testo_size": 130,
+   "testo_colore": "#ff6e6e"
+  },
+  {
+   "sfondo": "interno_buio",
+   "durata": 3.5,
+   "testo": "Come faccio a farlo restare? Iscriviti per la parte 3!",
+   "attori": [],
+   "effetti": [
+    "buio"
+   ],
+   "testo_y": 960
+  }
+ ]
+}

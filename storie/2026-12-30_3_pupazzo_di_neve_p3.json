@@ -1,0 +1,272 @@
+{
+ "titolo": "Il pupazzo di neve - Parte 3",
+ "umore": "horror",
+ "gancio": "PARTE 3 – Lo spirito è dentro mia sorella.",
+ "personaggi": {
+  "pietro": {
+   "maglia": "#d84315",
+   "pantaloni": "#263238",
+   "capelli": "#4e342e"
+  },
+  "lia": {
+   "maglia": "#ff8a65",
+   "pantaloni": "#6a1b9a",
+   "capelli": "#ffb300"
+  },
+  "pupazzo": {
+   "maglia": "#fafafa",
+   "pantaloni": "#eeeeee",
+   "pelle": "#ffffff",
+   "capelli": "#212121"
+  },
+  "lia_ghiaccio": {
+   "maglia": "#ff8a65",
+   "pantaloni": "#6a1b9a",
+   "capelli": "#ffb300",
+   "pelle": "#b3e5fc"
+  }
+ },
+ "scene": [
+  {
+   "sfondo": "interno_buio",
+   "durata": 3.5,
+   "testo": "Prima: gli occhi di mia sorella Lia sono diventati rossi.",
+   "attori": [
+    {
+     "chi": "lia",
+     "x": 0.5,
+     "azione": "idle",
+     "faccia": "glow",
+     "scala": 0.85
+    }
+   ]
+  },
+  {
+   "sfondo": "cucina",
+   "durata": 5,
+   "testo": "Non era Lia a parlare. Era il pupazzo di neve.",
+   "attori": [
+    {
+     "chi": "pietro",
+     "x": 0.25,
+     "azione": "scared",
+     "faccia": "shock"
+    },
+    {
+     "chi": "lia",
+     "x": 0.6,
+     "azione": "idle",
+     "faccia": "glow",
+     "scala": 0.75,
+     "verso": -1
+    }
+   ],
+   "chat": [
+    [
+     "???",
+     "non ho mai visto",
+     "#ff6e6e"
+    ],
+    [
+     "???",
+     "il Natale da dentro.",
+     "#ff6e6e"
+    ]
+   ]
+  },
+  {
+   "sfondo": "cucina",
+   "durata": 4.5,
+   "testo": "Ma più restava, più Lia diventava di ghiaccio.",
+   "attori": [
+    {
+     "chi": "pietro",
+     "x": 0.25,
+     "azione": "idle",
+     "faccia": "shock"
+    },
+    {
+     "chi": "lia_ghiaccio",
+     "x": 0.6,
+     "azione": "scared",
+     "faccia": "glow",
+     "scala": 0.75,
+     "verso": -1
+    }
+   ],
+   "effetti": [
+    "zoom",
+    "tremore"
+   ]
+  },
+  {
+   "sfondo": "neve_notte",
+   "durata": 4.5,
+   "testo": "Dovevo ridargli un corpo di neve. Prima di mezzanotte.",
+   "attori": [
+    {
+     "chi": "pietro",
+     "x": 0.2,
+     "azione": "run",
+     "faccia": "shock",
+     "x_fine": 0.45
+    },
+    {
+     "chi": "lia_ghiaccio",
+     "x": 0.7,
+     "azione": "idle",
+     "faccia": "glow",
+     "scala": 0.75,
+     "verso": -1
+    }
+   ]
+  },
+  {
+   "sfondo": "neve_notte",
+   "durata": 4.5,
+   "testo": "Ho costruito un pupazzo nuovo. Lia lo ha abbracciato.",
+   "attori": [
+    {
+     "chi": "pietro",
+     "x": 0.18,
+     "azione": "idle",
+     "faccia": "neutral"
+    },
+    {
+     "chi": "lia_ghiaccio",
+     "x": 0.45,
+     "azione": "hug",
+     "faccia": "glow",
+     "scala": 0.75
+    },
+    {
+     "chi": "pupazzo",
+     "x": 0.68,
+     "azione": "idle",
+     "faccia": "neutral",
+     "scala": 1.1,
+     "verso": -1
+    }
+   ],
+   "effetti": [
+    "zoom"
+   ]
+  },
+  {
+   "sfondo": "neve_notte",
+   "durata": 4.5,
+   "testo": "La luce rossa è tornata nella neve.",
+   "attori": [
+    {
+     "chi": "pietro",
+     "x": 0.18,
+     "azione": "idle",
+     "faccia": "shock"
+    },
+    {
+     "chi": "lia",
+     "x": 0.42,
+     "azione": "idle",
+     "faccia": "smile",
+     "scala": 0.75
+    },
+    {
+     "chi": "pupazzo",
+     "x": 0.68,
+     "azione": "idle",
+     "faccia": "glow",
+     "scala": 1.1,
+     "verso": -1
+    }
+   ],
+   "effetti": [
+    "tremore",
+    "flash_rosso"
+   ]
+  },
+  {
+   "sfondo": "neve_notte",
+   "durata": 5,
+   "testo": "Ha sorriso. Poi si è sciolto in mille fiocchi.",
+   "attori": [
+    {
+     "chi": "pietro",
+     "x": 0.2,
+     "azione": "idle",
+     "faccia": "smile"
+    },
+    {
+     "chi": "lia",
+     "x": 0.42,
+     "azione": "wave",
+     "faccia": "smile",
+     "scala": 0.75
+    },
+    {
+     "chi": "pupazzo",
+     "x": 0.7,
+     "azione": "wave",
+     "faccia": "smile",
+     "scala": 1.1,
+     "verso": -1,
+     "sparisce": 0.6
+    }
+   ],
+   "chat": [
+    [
+     "Pupazzo",
+     "grazie.",
+     "#ffffff"
+    ]
+   ]
+  },
+  {
+   "sfondo": "neve_notte",
+   "durata": 4.5,
+   "testo": "Il giorno dopo, in giardino, c'erano DUE pupazzi.",
+   "attori": [
+    {
+     "chi": "pupazzo",
+     "x": 0.33,
+     "azione": "idle",
+     "faccia": "smile",
+     "scala": 1.1
+    },
+    {
+     "chi": "pupazzo",
+     "x": 0.67,
+     "azione": "idle",
+     "faccia": "smile",
+     "scala": 1.1,
+     "verso": -1
+    }
+   ],
+   "effetti": [
+    "zoom"
+   ]
+  },
+  {
+   "sfondo": "neve_notte",
+   "durata": 4.5,
+   "testo": "Noi non li abbiamo fatti. Ma ora non è più solo.",
+   "attori": [
+    {
+     "chi": "pupazzo",
+     "x": 0.33,
+     "azione": "wave",
+     "faccia": "smile",
+     "scala": 1.1
+    },
+    {
+     "chi": "pupazzo",
+     "x": 0.67,
+     "azione": "wave",
+     "faccia": "smile",
+     "scala": 1.1,
+     "verso": -1
+    }
+   ],
+   "testo_colore": "#ffd54f"
+  }
+ ]
+}

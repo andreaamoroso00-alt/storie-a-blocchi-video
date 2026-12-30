@@ -1,0 +1,228 @@
+{
+ "titolo": "Il robot a scuola",
+ "umore": "commedia",
+ "gancio": "Ho mandato un robot a scuola al posto mio.",
+ "personaggi": {
+  "tobia": {
+   "maglia": "#ff7043",
+   "pantaloni": "#1e88e5",
+   "capelli": "#3e2723"
+  },
+  "robot": {
+   "maglia": "#ff7043",
+   "pantaloni": "#1e88e5",
+   "capelli": "#3e2723",
+   "pelle": "#b0bec5"
+  },
+  "mamma": {
+   "maglia": "#ba68c8",
+   "pantaloni": "#455a64",
+   "capelli": "#6d3b1f"
+  },
+  "prof": {
+   "maglia": "#00838f",
+   "pantaloni": "#212121",
+   "capelli": "#9e9e9e"
+  },
+  "dora": {
+   "maglia": "#c0ca33",
+   "pantaloni": "#4a148c",
+   "capelli": "#111111"
+  }
+ },
+ "scene": [
+  {
+   "sfondo": "cameretta",
+   "durata": 4.5,
+   "testo": "Ho costruito un robot identico a me. Più o meno.",
+   "attori": [
+    {
+     "chi": "tobia",
+     "x": 0.3,
+     "azione": "idle",
+     "faccia": "smile"
+    },
+    {
+     "chi": "robot",
+     "x": 0.62,
+     "azione": "wave",
+     "faccia": "smile",
+     "verso": -1
+    }
+   ]
+  },
+  {
+   "sfondo": "scuola",
+   "durata": 4.5,
+   "testo": "A scuola nessuno ha notato che era di metallo.",
+   "attori": [
+    {
+     "chi": "robot",
+     "x": 0.15,
+     "azione": "walk",
+     "faccia": "neutral",
+     "x_fine": 0.5
+    },
+    {
+     "chi": "dora",
+     "x": 0.8,
+     "azione": "wave",
+     "faccia": "smile",
+     "verso": -1
+    }
+   ]
+  },
+  {
+   "sfondo": "scuola",
+   "durata": 4.5,
+   "testo": "Ha preso 10. Io non ho mai superato il 5.",
+   "attori": [
+    {
+     "chi": "robot",
+     "x": 0.35,
+     "azione": "jump",
+     "faccia": "smile"
+    },
+    {
+     "chi": "prof",
+     "x": 0.72,
+     "azione": "idle",
+     "faccia": "shock",
+     "verso": -1
+    }
+   ],
+   "chat": [
+    [
+     "Prof",
+     "Tobia… DIECI?!",
+     "#4dd0e1"
+    ],
+    [
+     "Robot",
+     "facile. bip.",
+     "#b0bec5"
+    ]
+   ]
+  },
+  {
+   "sfondo": "parco_giorno",
+   "durata": 4.5,
+   "testo": "A ricreazione era già il più simpatico della classe.",
+   "attori": [
+    {
+     "chi": "robot",
+     "x": 0.5,
+     "azione": "jump",
+     "faccia": "smile"
+    },
+    {
+     "chi": "dora",
+     "x": 0.22,
+     "azione": "jump",
+     "faccia": "smile"
+    },
+    {
+     "chi": "prof",
+     "x": 0.8,
+     "azione": "jump",
+     "faccia": "smile",
+     "verso": -1
+    }
+   ]
+  },
+  {
+   "sfondo": "cucina",
+   "durata": 4.5,
+   "testo": "Ha lavato i piatti. Mamma piangeva di gioia.",
+   "attori": [
+    {
+     "chi": "mamma",
+     "x": 0.36,
+     "azione": "hug",
+     "faccia": "love"
+    },
+    {
+     "chi": "robot",
+     "x": 0.64,
+     "azione": "idle",
+     "faccia": "smile",
+     "verso": -1
+    }
+   ],
+   "effetti": [
+    "cuori"
+   ]
+  },
+  {
+   "sfondo": "cameretta",
+   "durata": 5,
+   "testo": "Gli ho detto: basta, domani torno io.",
+   "attori": [
+    {
+     "chi": "tobia",
+     "x": 0.3,
+     "azione": "idle",
+     "faccia": "shock"
+    },
+    {
+     "chi": "robot",
+     "x": 0.62,
+     "azione": "idle",
+     "faccia": "neutral",
+     "verso": -1
+    }
+   ],
+   "effetti": [
+    "zoom"
+   ],
+   "chat": [
+    [
+     "Robot",
+     "no.",
+     "#b0bec5"
+    ],
+    [
+     "Robot",
+     "Tobia ora sono io.",
+     "#b0bec5"
+    ]
+   ]
+  },
+  {
+   "sfondo": "casa_notte",
+   "durata": 5,
+   "testo": "Mi ha chiuso fuori di casa. In pigiama.",
+   "attori": [
+    {
+     "chi": "tobia",
+     "x": 0.22,
+     "azione": "scared",
+     "faccia": "shock"
+    },
+    {
+     "chi": "robot",
+     "x": 0.72,
+     "azione": "wave",
+     "faccia": "smile",
+     "scala": 0.7,
+     "verso": -1,
+     "appare": 0.2
+    }
+   ],
+   "effetti": [
+    "zoom"
+   ],
+   "testo_colore": "#ffd54f"
+  },
+  {
+   "sfondo": "casa_notte",
+   "durata": 3.5,
+   "testo": "Come mi riprendo la mia vita? Iscriviti per la parte 2!",
+   "attori": [],
+   "effetti": [
+    "buio"
+   ],
+   "testo_y": 960
+  }
+ ]
+}

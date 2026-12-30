@@ -321,6 +321,30 @@ def _(c):
     # aggiunto il 29/12
     _grotta(c, True)
 
+@bg('cameretta')
+def _(c):
+    # aggiunto il 30/12: cameretta di giorno con letto, finestra col sole, scaffale e tappeto
+    c.set_source_rgb(*rgb('#8ec9d6')); c.rectangle(0, 0, W, GROUND_Y); c.fill()
+    for x in range(0, W, 120):  # carta da parati a righe
+        c.set_source_rgba(1, 1, 1, 0.13); c.rectangle(x, 0, 60, GROUND_Y); c.fill()
+    box(c, 110, 560, 320, 320, (1, 1, 1), 8, shade=False)  # finestra
+    box(c, 130, 580, 280, 280, rgb('#bfe6ff'), 4, shade=False)
+    box(c, 300, 610, 76, 76, (1, 0.85, 0.2), 10, shade=False)
+    box(c, 150, 760, 130, 44, (1, 1, 1), 16, shade=False)
+    c.set_source_rgb(1, 1, 1); c.rectangle(264, 580, 12, 280); c.fill(); c.rectangle(130, 714, 280, 12); c.fill()
+    box(c, 600, 720, 380, 26, (0.6, 0.4, 0.22), 4, shade=False)  # scaffale con libri e cubo
+    for i, col in enumerate(('#e53935', '#fdd835', '#43a047', '#3949ab', '#fb8c00')):
+        box(c, 620 + i*42, 720 - 110 - (i % 3)*14, 38, 110 + (i % 3)*14, rgb(col), 4)
+    box(c, 870, 640, 80, 80, rgb('#ab47bc'), 8)
+    box(c, 640, GROUND_Y - 330, 40, 330, (0.5, 0.32, 0.17), 6)  # letto
+    box(c, 660, GROUND_Y - 150, 440, 110, (0.55, 0.36, 0.2), 6)
+    box(c, 680, GROUND_Y - 215, 420, 80, rgb('#5c6bc0'), 14)
+    box(c, 690, GROUND_Y - 255, 130, 60, (1, 1, 1), 18, shade=False)
+    c.set_source_rgb(*rgb('#c69462')); c.rectangle(0, GROUND_Y, W, H - GROUND_Y); c.fill()
+    for x in range(0, W, 180):
+        c.set_source_rgba(0, 0, 0, 0.15); c.rectangle(x, GROUND_Y, 6, H - GROUND_Y); c.fill()
+    box(c, 140, GROUND_Y + 40, 620, 90, rgb('#ef9a9a'), 30, shade=False)  # tappeto
+
 # ---------------- personaggi ----------------
 def avatar(c, x, scale, shirt, pants, t, action='idle', face='smile', facing=1, alpha=1.0, skin=SKIN, hair=None):
     s = scale
